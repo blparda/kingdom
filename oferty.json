@@ -1,3 +1,58 @@
 {
-  "oferty": []
+  "oferty": [
+    {
+      "id": "runowo-334-6",
+      "typ": "dzialka",
+      "tytul": "Działka rolna 0,62 ha, klasa IIIb – Runowo",
+      "lokalizacja": "Runowo, gm. Trzcianka",
+      "cena": 115000,
+      "powierzchnia": 6191,
+      "status": "Nowość",
+      "opis": "Działka rolna nr 334/6 o powierzchni 6 191 m² (0,62 ha) w miejscowości Runowo, gmina Trzcianka.\n\n• w całości grunt orny klasy IIIb, dobra jakość gleby\n• regularny, prostokątny kształt\n• położona przy zabudowie wsi, w sąsiedztwie zabudowy zagrodowej\n• w pobliskiej drodze we wsi przebiegają sieci wodociągowa, kanalizacyjna i energetyczna\n• dojazd drogą gruntową\n\nDziałka dobrze sprawdzi się do powiększenia gospodarstwa rolnego.\n\nTeren był przeznaczony pod wielofunkcyjną zabudowę wiejską, w tym zagrodową (MR). Od 1 września 2026 r. obowiązuje plan ogólny gminy, w którym działka leży w strefie otwartej. W Sejmie trwają prace nad poselskim projektem ustawy (druk nr 2883) – jeśli zostanie uchwalony, rolnicy indywidualni prowadzący gospodarstwo większe od średniej w gminie mogliby realizować zabudowę zagrodową także poza obszarami uzupełnienia zabudowy.\n\nW sprzedaży jest również druga działka w Runowie (nr 390/4, 0,52 ha). Możliwy zakup obu działek razem lub osobno.",
+      "parametry": {
+        "Numer działki": "334/6",
+        "Przeznaczenie": "rolna",
+        "Klasa gruntu": "IIIb (grunt orny)",
+        "Kształt": "prostokątny",
+        "Media": "wodociąg, kanalizacja, prąd w drodze we wsi",
+        "Dojazd": "droga gruntowa",
+        "Województwo": "wielkopolskie, pow. czarnkowsko-trzcianecki"
+      },
+      "zdjecia": [
+        "/zdjecia/runowo-334-6/1.jpg",
+        "/zdjecia/runowo-334-6/2.jpg",
+        "/zdjecia/runowo-334-6/3.jpg",
+        "/zdjecia/runowo-334-6/4.jpg"
+      ],
+      "linki": [
+        "https://www.olx.pl/d/oferta/dzialka-rolna-0-62-ha-klasa-iiib-runowo-gm-trzcianka-CID3-ID1dauV2.html"
+      ]
+    },
+    {
+      "id": "runowo-390-4",
+      "typ": "dzialka",
+      "tytul": "Działka rolna 0,52 ha – Runowo",
+      "lokalizacja": "Runowo, gm. Trzcianka",
+      "cena": 45000,
+      "powierzchnia": 5200,
+      "status": "Nowość",
+      "opis": "Działka rolna nr 390/4 o powierzchni 5 200 m² (0,52 ha) w miejscowości Runowo, gmina Trzcianka.\n\n• klasy gruntu: ok. 38% klasy IIIb, ok. 18% klasy IVa i ok. 44% klasy V\n• wydłużony, regularny kształt\n• dojazd od drogi polnej\n\nW sprzedaży jest również druga działka w Runowie (nr 334/6, 0,62 ha, klasa IIIb). Możliwy zakup obu działek razem lub osobno.",
+      "parametry": {
+        "Numer działki": "390/4",
+        "Przeznaczenie": "rolna",
+        "Klasa gruntu": "IIIb ~38%, IVa ~18%, V ~44%",
+        "Dojazd": "droga polna",
+        "Województwo": "wielkopolskie, pow. czarnkowsko-trzcianecki"
+      },
+      "zdjecia": [
+        "/zdjecia/runowo-390-4/1.jpg",
+        "/zdjecia/runowo-390-4/2.jpg",
+        "/zdjecia/runowo-390-4/3.jpg",
+        "/zdjecia/runowo-390-4/4.jpg"
+      ],
+      "linki": [
+        "https://www.olx.pl/d/oferta/dzialka-rolna-0-62-ha-klasa-iiib-runowo-gm-trzcianka-CID3-ID1dauV2.html"
+      ]
+    }
+  ]
 }

@@ -10,6 +10,7 @@ let filtr = "";
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const zl = (n) => (n == null || n === "" ? "Cena do uzgodnienia" : Number(n).toLocaleString("pl-PL") + " zł");
+const zlm2 = (c, p) => { const v = c / p; return v.toLocaleString("pl-PL", { maximumFractionDigits: v < 100 ? 2 : 0 }) + " zł/m²"; };
 const m2 = (n) => (n ? Number(n).toLocaleString("pl-PL") + " m²" : "");
 
 function portal(url) {
@@ -33,7 +34,7 @@ function cechy(o) {
 }
 
 function karta(o) {
-  const za = o.powierzchnia && o.cena ? `<small> · ${Math.round(o.cena / o.powierzchnia).toLocaleString("pl-PL")} zł/m²</small>` : "";
+  const za = o.powierzchnia && o.cena ? `<small> · ${zlm2(o.cena, o.powierzchnia)}</small>` : "";
   return `<a class="karta" href="#/oferta/${encodeURIComponent(o.id)}">
     <div class="foto" style="background-image:url('${esc(zdjecie(o))}')">
       <span class="znaczek">${esc(TYPY[o.typ] || o.typ)}</span>
@@ -74,7 +75,7 @@ function pokazOferte(id) {
     ["Powierzchnia", m2(o.powierzchnia)],
     ["Działka", o.typ !== "dzialka" ? m2(o.dzialka) : ""],
     ["Pokoje", o.pokoje],
-    ["Cena za m²", o.powierzchnia && o.cena ? Math.round(o.cena / o.powierzchnia).toLocaleString("pl-PL") + " zł" : ""],
+    ["Cena za m²", o.powierzchnia && o.cena ? zlm2(o.cena, o.powierzchnia) : ""],
     ...Object.entries(o.parametry || {}),
   ].filter(([, v]) => v);
   const linki = (o.linki || []).map((u) => `<a class="przycisk drugi" href="${esc(u)}" target="_blank" rel="noopener">Zobacz ogłoszenie na ${esc(portal(u))}</a>`).join("");
