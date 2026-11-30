@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kingdom Nieruchomości – działki, domy, mieszkania</title>
+  <meta name="description" content="Kingdom Nieruchomości – lokalne biuro nieruchomości. Aktualne oferty działek, domów i mieszkań.">
+  <meta property="og:title" content="Kingdom Nieruchomości">
+  <meta property="og:description" content="Aktualne oferty działek, domów i mieszkań.">
+  <meta property="og:image" content="/assets/logo-ciemny.png">
+  <link rel="icon" type="image/png" href="/assets/znak.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styl.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-in">
+      <a href="#/" class="brand" aria-label="Kingdom Nieruchomości – strona główna">
+        <img src="/assets/logo-jasny.png" alt="Kingdom Nieruchomości" width="220" height="71">
+      </a>
+      <nav class="menu">
+        <a href="#/">Oferty</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Działki, domy i mieszkania <span>w Twojej okolicy</span></h1>
+        <p>Lokalne biuro nieruchomości. Pomagamy kupić i sprzedać – szybko, uczciwie i bez zbędnych formalności.</p>
+      </div>
+    </section>
+
+    <section class="wrap" id="lista">
+      <div class="filtry" role="tablist" aria-label="Rodzaj nieruchomości">
+        <button class="filtr aktywny" data-typ="">Wszystkie</button>
+        <button class="filtr" data-typ="dzialka">Działki</button>
+        <button class="filtr" data-typ="dom">Domy</button>
+        <button class="filtr" data-typ="mieszkanie">Mieszkania</button>
+        <button class="filtr" data-typ="lokal">Lokale</button>
+      </div>
+      <div class="siatka" id="siatka"><p class="pusto">Wczytywanie ofert…</p></div>
+    </section>
+
+    <section class="wrap" id="szczegoly" hidden></section>
+  </main>
+
+  <footer class="stopka" id="kontakt">
+    <div class="wrap stopka-in">
+      <img src="/assets/logo-jasny.png" alt="Kingdom Nieruchomości" width="200" height="65">
+      <div>
+        <h2>Kontakt</h2>
+        <p id="kontakt-dane"></p>
+      </div>
+    </div>
+    <p class="wrap copy">© <span id="rok"></span> Kingdom Nieruchomości</p>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
