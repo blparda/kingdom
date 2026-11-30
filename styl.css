@@ -96,9 +96,9 @@ a { color: inherit; }
 .stopka-in { display: flex; gap: 48px; align-items: center; flex-wrap: wrap; }
 .stopka img { height: 60px; width: auto; }
 .stopka h2 { margin: 0 0 6px; color: var(--zolty); font-size: 1.1rem; }
-.stopka p { margin: 0; color: #d6d6dc; }
+.stopka-in p { margin: 0; color: #d6d6dc; }
 .stopka a { color: #fff; }
-.copy { color: #8b8b95 !important; font-size: .85rem; margin-top: 32px !important; }
+.copy { color: #8b8b95; font-size: .85rem; margin-top: 32px; margin-bottom: 0; }
 
 @media (max-width: 820px) {
   .szcz { grid-template-columns: 1fr; }
