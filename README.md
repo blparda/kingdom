@@ -41,3 +41,9 @@ Dane kontaktowe firmy są w `firma.json`.
 
 W `assets/`: `logo-jasny.png` (białe litery, na ciemne tło), `logo-ciemny.png` (czarne litery, na jasne tło),
 `logo-pion-*` (wersja pionowa), `znak.png` (sam znak – favicon). Wszystkie z żółtym wypełnieniem.
+
+## Narzędzie: logo na zdjęcia
+
+`/logo/` (np. kingdom-nieruchomosci.pl/logo) – nie jest podlinkowane na stronie głównej i nie jest indeksowane.
+Przeciągasz zdjęcia, logo dodaje się w wybranym rogu, pobierasz pojedynczo albo wszystkie jako ZIP.
+Wszystko działa w przeglądarce – zdjęcia nie są nigdzie wysyłane.

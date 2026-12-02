@@ -2,3 +2,5 @@
   Cache-Control: no-cache
 /firma.json
   Cache-Control: no-cache
+/logo/*
+  X-Robots-Tag: noindex, nofollow
