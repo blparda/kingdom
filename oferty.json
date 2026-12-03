@@ -1,6 +1,43 @@
 {
   "oferty": [
     {
+      "id": "kaczory-sloneczna-3a",
+      "typ": "mieszkanie",
+      "tytul": "Mieszkanie 83 m² – całe piętro domu, ogród 360 m², garaż – Kaczory",
+      "lokalizacja": "Kaczory, ul. Słoneczna 3a",
+      "cena": 436000,
+      "powierzchnia": 83,
+      "pokoje": 4,
+      "dzialka": 360,
+      "status": "Nowość",
+      "opis": "Na sprzedaż mieszkanie o powierzchni 83 m², zajmujące całe piętro domu dwulokalowego przy ul. Słonecznej 3a w Kaczorach. To rozwiązanie zbliżone do bliźniaka: sąsiad zajmuje parter, a każdy z właścicieli ma własne, osobne wejście do domu oraz własne podwórko, garaż i budynki gospodarcze oddzielone ogrodzeniem.\n\nDo mieszkania przynależy działka o powierzchni 360 m².\n\nCo obejmuje oferta:\n• mieszkanie 83 m², 4 pokoje\n• piwnica ok. 24 m²\n• garaż i pomieszczenia gospodarcze ok. 35 m²\n• dodatkowe ok. 35 m² na piętrze budynku gospodarczego, idealne jako magazyn lub warsztat\n• własne, ogrodzone podwórko\n\nNajważniejsze informacje:\n• w budynku wszystkie media, w tym gaz\n• obecnie centralne ogrzewanie na drewno/węgiel; gaz jest w budynku, więc można rozważyć zmianę ogrzewania\n• w mieszkaniu zostają praktycznie wszystkie meble\n• mieszkanie nadaje się do odświeżenia\n\nOferta także dla inwestora: mieszkanie jest obecnie wynajęte, a najemcy są zainteresowani przedłużeniem umowy z nowym właścicielem. To gotowy przychód od pierwszego dnia.\n\nLokalizacja: spokojna ulica w Kaczorach, blisko basenu, szkoły, sklepu Dino i terenów zielonych.\n\nPo więcej zdjęć i informacji zapraszam do kontaktu.",
+      "parametry": {
+        "Budynek": "dom dwulokalowy, całe piętro, osobne wejście",
+        "Piwnica": "ok. 24 m²",
+        "Garaż i budynek gospodarczy": "ok. 35 m² + ok. 35 m² na piętrze",
+        "Ogrzewanie": "centralne, drewno/węgiel (gaz w budynku)",
+        "Media": "wszystkie, w tym gaz",
+        "Stan": "do odświeżenia",
+        "Umeblowanie": "meble zostają",
+        "Najem": "wynajęte, najemcy chcą kontynuować",
+        "Rynek": "wtórny",
+        "Województwo": "wielkopolskie, pow. pilski"
+      },
+      "zdjecia": [
+        "https://ireland.apollo.olxcdn.com/v1/files/w18wkh9beewi2-PL/image;s=1600x1600",
+        "https://ireland.apollo.olxcdn.com/v1/files/7ndppfk154rt3-PL/image;s=1600x1600",
+        "https://ireland.apollo.olxcdn.com/v1/files/grnh2z6o3r132-PL/image;s=1600x1600",
+        "https://ireland.apollo.olxcdn.com/v1/files/y5hw6vmgvw963-PL/image;s=1600x1600",
+        "https://ireland.apollo.olxcdn.com/v1/files/fj5vz5f042u91-PL/image;s=1600x1600",
+        "https://ireland.apollo.olxcdn.com/v1/files/bunwydq1pa7v2-PL/image;s=1600x1600",
+        "https://ireland.apollo.olxcdn.com/v1/files/pxcpsory51jd3-PL/image;s=1600x1600",
+        "https://ireland.apollo.olxcdn.com/v1/files/enecrh2kbrju2-PL/image;s=1600x1600"
+      ],
+      "linki": [
+        "https://www.olx.pl/d/oferta/mieszkanie-83-m-cale-pietro-domu-ogrod-360-m-garaz-kaczory-CID3-ID1dyzYx.html"
+      ]
+    },
+    {
       "id": "runowo-334-6",
       "typ": "dzialka",
       "tytul": "Działka rolna 0,62 ha, klasa IIIb – Runowo",
