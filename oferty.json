@@ -38,6 +38,52 @@
       ]
     },
     {
+      "id": "poznan-jezyce-wawrzyniaka",
+      "typ": "mieszkanie",
+      "tytul": "Klimatyczne 2 pokoje 56,9 m² w ceglanej kamienicy – Poznań, Jeżyce",
+      "lokalizacja": "Poznań, Jeżyce, ul. Wawrzyniaka",
+      "cena": 739000,
+      "powierzchnia": 56.9,
+      "pokoje": 2,
+      "dzialka": null,
+      "status": "Nowość",
+      "opis": "Mieszkanie o powierzchni 56,9 m² na pierwszym piętrze ceglanej kamienicy przy ul. Wawrzyniaka na poznańskich Jeżycach. Dwa pokoje i oddzielna kuchnia.\n\n• gotowe do zamieszkania od zaraz\n• sprzedawane z meblami i sprzętem AGD\n• piwnica oraz pomieszczenie użytkowe\n• ogrzewanie gazowe\n• czynsz ok. 510 zł miesięcznie\n• pełna własność\n\nOkolica: sklepy, punkty usługowe, przystanki tramwajowe i autobusowe. Rynek Jeżycki ok. 240 m, Stare Zoo ok. 450 m. W pobliżu szkoły, przychodnie i restauracje.\n\nZapraszam do kontaktu i na prezentację mieszkania.",
+      "parametry": {
+        "Piętro": "1",
+        "Budynek": "kamienica, cegła",
+        "Kuchnia": "oddzielna",
+        "Ogrzewanie": "gazowe",
+        "Czynsz": "ok. 510 zł/mies.",
+        "Dodatkowo": "piwnica, pomieszczenie użytkowe",
+        "Umeblowanie": "meble i AGD zostają",
+        "Forma własności": "pełna własność",
+        "Rynek": "wtórny"
+      },
+      "zdjecia": [
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InowdzRwcjRueG5zNjEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.WyjxUiqXMGLR5DWiufpWl4uq4u7YCq-qlaOYDKZ9lxQ/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJlMXdtcjdoaHR5YzItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8ZXUqY_CR0y804XCNQIvrCOPPOi42e0DnhuNudzFolU/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImV1eWtqbmFyM3l5bjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.e9g2k1x5qoJjT0jqrNonv7wI08RD-MVy0V0VslyVKGA/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImQ5M2hzYzAwa29kaS1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.Nyz7Y0Gt3cFVvG_qA53CjjWF1-wA_nub04GpbDNi0s8/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNtZnB1M2pvcGU0OTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.SYNAheuGA3fl3a4KG-U_Nax70kEnKh3bHlGOshpCCVg/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ino3djdsOGJjeGk5cC1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.MDjGF0Kf2P5njF5DehjLS3iCcD0kes1M8lNvoerMupw/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjV5dmpuc3htcjR5bjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.l3D5MyfgdVSwKAfr3spPYx0VaBj71OGqrEA0ElqA99Y/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjR1dXp3dnV2MDFndjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.QfmzXRf2OeKgX_lvtOlBBvTGKHgfExRLHC6qf6dgLLw/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlvOHJleDJyMGVqcjEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.2GKnAaJPpOUHcczg27_uoe3SL4TS56YhMtF6IoshzzM/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZqa2MxYnl4NDh2dDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Xyk9w3qzkxwMSKO6igkHGdY48d4mOc_bWZVsrlK6g2s/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjBxcmQyMWhrajAyMjEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.grgRAKCcabrXLpV_5Pshm0tUjon6VtABeE0rYn4Nqeg/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImxvZWc3c3psZWcwZC1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.DqcKGvOJnOVhmDT1OV9za1C5wHVzmEIHAIvnvJDApVU/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjBoNHFqeTFpdGgzdDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.P4bAwr_obO3Rlu497hTr2DJo4dWX2e8ComGug2piRAk/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZ6MDV5eG1wYTRyazItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Elo5k9ZuBzYooqExYH9vTf-ScyA5BZcn2myU776DWT8/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im9pMjFlamxhcnVkMzEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.XpNM2Omikg7RvJfoEzMcTuv6K3TiltsqFZ7_VDE4hEM/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjRmdmI5bXNzaXhjcTMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.q1BJoCdkVdNYmoZMZRi09uSp40EYdYd5FDwMta4GxUg/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRuMTA0cGp3Y2R5ZTItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.H4DZMpcr2Mxz8LT8WYE4D7vtVTy5bwD3dlQuPQbyx3M/image",
+        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im13bnRyYXRtejl4ejItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.jeRYbjh945urorGSR_tilWwrtqQGTBWPkmb-RoBEhjc/image"
+      ],
+      "linki": [
+        "https://www.otodom.pl/pl/oferta/klimatyczne-2-pokoje-56-9m-w-kamienicy-cegla-bez-prowizji-jezyce-ID45AcM"
+      ]
+    },
+    {
       "id": "runowo-334-6",
       "typ": "dzialka",
       "tytul": "Działka rolna 0,62 ha, klasa IIIb – Runowo",
