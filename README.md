@@ -1,7 +1,16 @@
 # Kingdom Nieruchomości – strona z ofertami
 
-Prosta, statyczna strona (HTML + CSS + JS, bez backendu). Hostowana na Cloudflare Pages –
-każdy commit do gałęzi `main` publikuje stronę automatycznie.
+Statyczna strona (HTML + CSS, bez backendu), hostowana na Cloudflare Workers – każdy commit do `main`
+publikuje stronę automatycznie.
+
+**Jak to działa:** jedynym źródłem danych jest `oferty.json` (+ `firma.json`). Przy wdrożeniu Cloudflare
+uruchamia `node narzedzia/generuj.mjs` (patrz `wrangler.jsonc`), który buduje katalog `dist/`:
+stronę główną, osobną stronę każdej oferty (`/oferty/<id>/`), strony lokalne
+(`/nieruchomosci-pila/`, `/nieruchomosci-trzcianka/`, `/nieruchomosci-kaczory/`), `sitemap.xml` i `robots.txt`.
+Nie edytuj HTML-a ręcznie – zmieniaj `oferty.json` albo szablony w generatorze.
+Podgląd lokalnie: `node narzedzia/generuj.mjs && npx serve dist`.
+
+Zdjęcia najlepiej trzymać w repo (`zdjecia/<id>/`), a nie linkować z OLX – po wygaśnięciu ogłoszenia linki z OLX przestają działać.
 
 ## Jak dodać ofertę
 

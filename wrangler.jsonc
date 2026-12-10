@@ -1,0 +1,12 @@
+// Konfiguracja Cloudflare Workers (tylko pliki statyczne).
+// Przed wdrożeniem Cloudflare uruchamia generator, który buduje dist/ z oferty.json.
+{
+  "name": "kingdom",
+  "compatibility_date": "2026-11-27",
+  "build": { "command": "node narzedzia/generuj.mjs" },
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
