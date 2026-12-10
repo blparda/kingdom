@@ -128,7 +128,7 @@ ${tresc}
       </div>
       <div>
         <h2>Sprzedajesz?</h2>
-        <p><a href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><br><a href="/dodaj-ogloszenie/#zdjecia">Zdjęcia wnętrz i z drona</a><br><a href="/oznacz-zdjecia/">Logo na zdjęcia za darmo</a><br><a href="/poradnik/">Poradnik dla sprzedających</a><br><a href="/polityka-prywatnosci/">Polityka prywatności</a></p>
+        <p><a href="/sprzedaj-bez-posrednika/">Sprzedaj bez pośrednika</a><br><a href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><br><a href="/dodaj-ogloszenie/#zdjecia">Zdjęcia wnętrz i z drona</a><br><a href="/oznacz-zdjecia/">Logo na zdjęcia za darmo</a><br><a href="/poradnik/">Poradnik dla sprzedających</a><br><a href="/polityka-prywatnosci/">Polityka prywatności</a></p>
       </div>
     </div>
     <p class="wrap copy">© ${new Date().getFullYear()} Kingdom Nieruchomości – nieruchomości Piła, Trzcianka, Kaczory i okolice</p>
@@ -245,6 +245,7 @@ function poradnik() {
         <nav class="okruszki"><a href="/">Strona główna</a> › Poradnik</nav>
         <h1>Poradnik <span>dla sprzedających samodzielnie</span></h1>
         <p>Sprzedajesz bez pośrednika? Prostym językiem: jakie są zasady, jak sprawdzić nieruchomość w internecie, ile zaoszczędzisz i jak uniknąć nachalnych telefonów od biur.</p>
+        <p><a href="/sprzedaj-bez-posrednika/" style="color:var(--zolty)">Zobacz, jak pomagamy sprzedającym samodzielnie →</a></p>
       </div>
     </section>
     ${[...new Set(ARTYKULY.map((a) => a.seria))].reverse().map((se) => `<section class="wrap" style="padding:28px 0 8px">
@@ -278,10 +279,75 @@ function artykul(a) {
         <a class="przycisk" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a>
         <a class="przycisk drugi" href="/oznacz-zdjecia/">Oznacz zdjęcia logo</a>
       </div>
+      <p class="maly" style="margin-top:14px">Sprzedajesz sam w Pile lub okolicy? Zobacz, <a href="/sprzedaj-bez-posrednika/">jak pomagamy sprzedać bez pośrednika i bez prowizji</a>.</p>
     </article>
     <section class="wrap" style="padding:8px 0 48px">
       <h2 class="naglowek">Czytaj też</h2>
       ${listaArt(inne)}
+    </section>`,
+  });
+}
+
+const FAQ = [
+  ["Ile kosztuje dodanie ogłoszenia?", "Nic. Publikacja ogłoszenia w Kingdom Nieruchomości jest bezpłatna. Nie podpisujesz umowy pośrednictwa i nie płacisz prowizji od sprzedaży."],
+  ["Czy muszę podpisać umowę na wyłączność?", "Nie. Nie podpisujesz z nami żadnej umowy. Możesz sprzedawać sam, przez inne portale, a nawet przez inne biuro."],
+  ["Kto odbiera telefony od kupujących?", "Ty. Przy ogłoszeniu pokazujemy Twój numer, chyba że w formularzu wybierzesz kontakt przez nas. Sam ustalasz cenę, terminy oglądania i warunki sprzedaży."],
+  ["Po co logo Kingdom na moich zdjęciach?", "Agenci nieruchomości szukają ogłoszeń prywatnych, których nie obsługuje jeszcze żadne biuro. Logo na zdjęciach pokazuje, że Twoje ogłoszenie jest już opublikowane w Kingdom Nieruchomości, więc większość z nich przestaje dzwonić. To prawda, a nie udawanie – ogłoszenie naprawdę jest u nas."],
+  ["Czy logo całkowicie zatrzyma telefony od biur?", "Nie w stu procentach, ale wyraźnie je ogranicza. Gdy ktoś jednak zadzwoni, wystarczy powiedzieć, że ogłoszenie jest już opublikowane w Kingdom Nieruchomości."],
+  ["Jak zmienić lub usunąć ogłoszenie?", "Napisz na adres ogloszenia@kingdom-nieruchomosci.pl z adresu e-mail podanego w zgłoszeniu. Zmienimy cenę, opis lub zdjęcia albo zarchiwizujemy ogłoszenie po sprzedaży."],
+  ["Jakie nieruchomości przyjmujecie?", "Domy, mieszkania, działki i lokale z Piły, Trzcianki, Kaczor i okolic. Każde zgłoszenie sprawdzamy przed publikacją."],
+  ["Czy pomożecie ze zdjęciami?", "Tak. Robimy profesjonalne zdjęcia wnętrz i z drona. Koszt od 800 zł, zależnie od wielkości nieruchomości i dojazdu."],
+];
+
+function usluga() {
+  const art = (re) => ARTYKULY.filter((a) => re.test(a.slug));
+  return strona({
+    tytul: "Sprzedaj nieruchomość bez pośrednika i bez prowizji – Piła i okolice | Kingdom",
+    opis: "Sprzedajesz dom, mieszkanie lub działkę sam? Darmowe ogłoszenie, bez umowy i bez prowizji, logo na zdjęcia przeciw telefonom od biur, zdjęcia z drona od 800 zł. Piła, Trzcianka, Kaczory.",
+    sciezka: "/sprzedaj-bez-posrednika/",
+    jsonld: [
+      ORG,
+      { "@context": "https://schema.org", "@type": "Service", name: "Bezpłatna publikacja ogłoszeń prywatnych sprzedaży nieruchomości", serviceType: "Ogłoszenia nieruchomości bez pośrednika", provider: { "@id": DOMENA + "/#biuro" }, areaServed: ORG.areaServed, offers: { "@type": "Offer", price: 0, priceCurrency: "PLN" }, url: DOMENA + "/sprzedaj-bez-posrednika/" },
+      { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+      okruszki([["Strona główna", "/"], ["Sprzedaj bez pośrednika", "/sprzedaj-bez-posrednika/"]]),
+    ],
+    tresc: `    <section class="hero hero-maly">
+      <div class="wrap">
+        <nav class="okruszki"><a href="/">Strona główna</a> › Sprzedaj bez pośrednika</nav>
+        <h1>Sprzedaj sam. <span>My dajemy Ci spokój.</span></h1>
+        <p>Sprzedajesz dom, mieszkanie lub działkę w Pile, Trzciance, Kaczorach lub okolicy bez biura? Opublikujemy Twoje ogłoszenie <strong>za darmo, bez umowy i bez prowizji</strong>, a nasze logo na Twoich zdjęciach pomoże ograniczyć telefony od biur nieruchomości.</p>
+        <a class="przycisk" style="display:inline-block;margin-top:14px" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a>
+      </div>
+    </section>
+    <section class="wrap tekst artykul" style="max-width:980px">
+      <div class="filary">
+        <div><h2>0 zł</h2><p>Publikacja ogłoszenia jest bezpłatna. Nie płacisz prowizji od sprzedaży i nie podpisujesz umowy.</p></div>
+        <div><h2>Twój kontakt</h2><p>Kupujący dzwonią prosto do Ciebie. Ty ustalasz cenę, oglądania i warunki.</p></div>
+        <div><h2>Mniej telefonów od biur</h2><p>Logo Kingdom na zdjęciach pokazuje agentom, że ogłoszenie jest już opublikowane w biurze.</p></div>
+      </div>
+      <div class="art-tresc">
+        <h2>Jak to działa</h2>
+        <ol>
+          <li><strong>Wklejasz link</strong> do swojego ogłoszenia z OLX, Otodom lub innego portalu na stronie <a href="/dodaj-ogloszenie/">Dodaj ogłoszenie</a>.</li>
+          <li><strong>Sprawdzamy i publikujemy</strong> je na kingdom-nieruchomosci.pl – zwykle w 1–2 dni robocze.</li>
+          <li><strong>Oznaczasz zdjęcia</strong> naszym logo w <a href="/oznacz-zdjecia/">darmowym narzędziu</a> i podmieniasz je w swoich ogłoszeniach.</li>
+          <li><strong>Sprzedajesz sam</strong>, a umowę podpisujesz u notariusza. Zmiany i usunięcie ogłoszenia zgłaszasz mailem.</li>
+        </ol>
+        <h2>Ile możesz zaoszczędzić</h2>
+        <p>Prowizja biura to zwykle 2–3% ceny plus VAT. Przy domu za 800 000 zł to nawet <strong>29 520 zł</strong>, przy 1 500 000 zł – ponad <strong>55 000 zł</strong>. <a href="/poradnik/ile-zaoszczedzisz-sprzedajac-bez-posrednika/">Zobacz tabelę</a>.</p>
+        <h2 id="zdjecia">Zdjęcia wnętrz i z drona – od 800 zł</h2>
+        <p>Dobre zdjęcia sprzedają szybciej. Jeśli chcesz, zrobimy profesjonalną sesję wnętrz i ujęcia z drona z zaznaczonymi granicami działki. Zaznacz to w <a href="/dodaj-ogloszenie/">formularzu</a> albo zadzwoń${tel ? `: <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}.</p>
+        <h2>Najczęstsze pytania</h2>
+        ${FAQ.map(([q, a]) => `<details class="faq"><summary>${esc(q)}</summary><p>${esc(a).replace("ogloszenia@kingdom-nieruchomosci.pl", '<a href="mailto:ogloszenia@kingdom-nieruchomosci.pl">ogloszenia@kingdom-nieruchomosci.pl</a>')}</p></details>`).join("\n        ")}
+      </div>
+      <div class="art-cta">
+        <a class="przycisk" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a>
+        <a class="przycisk drugi" href="/oznacz-zdjecia/">Oznacz zdjęcia logo</a>
+      </div>
+    </section>
+    <section class="wrap" style="padding:8px 0 48px">
+      <h2 class="naglowek">Poradnik: sprzedaż bez pośrednika</h2>
+      ${listaArt(art(/^(czy-mozna|sprzedaz-nieruchomosci-krok|jak-sprawdzic|jak-uniknac|jak-wypromowac|mam-klienta)/))}
     </section>`,
   });
 }
@@ -319,7 +385,7 @@ function oznacz() {
 const CTA = `<section class="wrap cta">
       <div>
         <h2>Sprzedajesz dom, mieszkanie lub działkę w Pile i okolicy?</h2>
-        <p>Dodaj swoje ogłoszenie do naszej bazy – <strong>bezpłatnie</strong>. Wystarczy wkleić link do ogłoszenia z innego portalu, resztę zrobimy my.</p>
+        <p>Dodaj swoje ogłoszenie do naszej bazy – <strong>bezpłatnie, bez umowy i bez prowizji</strong>. Wystarczy wkleić link do ogłoszenia z innego portalu, resztę zrobimy my. <a href="/sprzedaj-bez-posrednika/">Jak to działa?</a></p>
       </div>
       <a class="przycisk" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a>
     </section>`;
@@ -353,6 +419,7 @@ function dodaj() {
         <h2 id="zdjecia">Potrzebujesz zdjęć nieruchomości z wnętrza lub z drona?</h2>
         <p>Dobre zdjęcia sprzedają szybciej. Zrobimy profesjonalną sesję wnętrz i ujęcia z drona – <strong>koszt od 800 zł</strong>. Zaznacz to w formularzu albo zadzwoń${tel ? ` <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}.</p>
         <p class="maly">Ogłoszenia sprawdzamy przed publikacją i możemy odmówić publikacji ogłoszenia niezgodnego z prawem, nieaktualnego lub spoza naszego obszaru. Szczegóły: <a href="/polityka-prywatnosci/">polityka prywatności</a>.</p>
+        <p class="maly" style="margin-top:12px">Pierwszy raz sprzedajesz sam? Zajrzyj do <a href="/poradnik/">poradnika</a> albo przeczytaj, <a href="/sprzedaj-bez-posrednika/">na czym polega nasza usługa</a>.</p>
       </div>
     </section>`,
     skrypty: `<script>
@@ -391,7 +458,7 @@ function glowna() {
   const lokalne = OBSZARY.map((ob) => `<a href="/${ob.slug}/">${esc(ob.nazwa)}</a>`).join(" · ");
   return strona({
     tytul: "Nieruchomości Piła, Trzcianka, Kaczory – działki, domy, mieszkania | Kingdom",
-    opis: "Kingdom Nieruchomości – lokalne biuro nieruchomości. Działki, domy i mieszkania na sprzedaż w Pile, Trzciance, Kaczorach i okolicach. Zadzwoń: " + (firma.telefon || ""),
+    opis: "Działki, domy i mieszkania na sprzedaż w Pile, Trzciance, Kaczorach i okolicach. Sprzedajesz sam? Dodaj ogłoszenie za darmo – bez umowy i bez prowizji. Tel. " + (firma.telefon || ""),
     sciezka: "/",
     jsonld: [ORG, { "@context": "https://schema.org", "@type": "WebSite", name: "Kingdom Nieruchomości", url: DOMENA + "/" }],
     tresc: `    <section class="hero">
@@ -434,10 +501,14 @@ function lokalna(ob) {
     </section>
     <section class="wrap" id="oferty">
       <h2 class="naglowek">Oferty ${esc(ob.miejscownik)} i okolicy</h2>
-      ${siatka(tu, `Obecnie nie mamy ofert ${esc(ob.miejscownik)}. Chcesz sprzedać nieruchomość w tej okolicy? Zadzwoń${tel ? `: <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}.`)}
+      ${siatka(tu, `Obecnie nie mamy ofert ${esc(ob.miejscownik)}. Sprzedajesz nieruchomość w tej okolicy? <a href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a>.`)}
       <p class="dopisek">Zobacz też: ${inne} oraz <a href="/">wszystkie oferty</a>.</p>
     </section>
-    ${CTA}`,
+    ${CTA}
+    <section class="wrap" style="padding-bottom:48px">
+      <h2 class="naglowek">Sprzedajesz sam ${esc(ob.miejscownik)}? Przeczytaj</h2>
+      ${listaArt(ARTYKULY.filter((a) => /^(sprzedaz-nieruchomosci-krok|jak-sprawdzic|jak-uniknac)/.test(a.slug)))}
+    </section>`,
   });
 }
 
@@ -505,6 +576,10 @@ function oferta(o) {
         </aside>
       </div>
       <p class="dopisek"><a href="${ob ? `/${ob.slug}/` : "/"}">← ${ob ? `Więcej nieruchomości: ${esc(ob.nazwa)} i okolice` : "Wszystkie oferty"}</a></p>
+      <div class="sprzedajacy">
+        <strong>Sprzedajesz ${esc((TYPY[o.typ] || "nieruchomość").toLowerCase())} ${ob ? `w okolicy: ${esc(ob.nazwa)}` : ""}?</strong>
+        Dodaj ogłoszenie do Kingdom Nieruchomości za darmo, bez umowy i bez prowizji. <a href="/sprzedaj-bez-posrednika/">Jak to działa</a> · <a href="/poradnik/ile-zaoszczedzisz-sprzedajac-bez-posrednika/">Ile zaoszczędzisz bez pośrednika</a>
+      </div>
     </section>`,
     skrypty: `<script>
 document.querySelectorAll(".miniatury img").forEach(function (im) {
@@ -528,6 +603,7 @@ zapisz("index.html", glowna());
 for (const ob of OBSZARY) zapisz(`${ob.slug}/index.html`, lokalna(ob));
 zapisz("dodaj-ogloszenie/index.html", dodaj());
 zapisz("oznacz-zdjecia/index.html", oznacz());
+zapisz("sprzedaj-bez-posrednika/index.html", usluga());
 zapisz("poradnik/index.html", poradnik());
 for (const a of ARTYKULY) zapisz(`poradnik/${a.slug}/index.html`, artykul(a));
 zapisz("polityka-prywatnosci/index.html", polityka());
@@ -536,7 +612,7 @@ zapisz("404.html", strona({ tytul: "Nie znaleziono strony | Kingdom Nieruchomoś
   tresc: `    <section class="wrap" style="padding:60px 0"><h1>Nie znaleziono strony</h1><p>Ta oferta mogła zostać już sprzedana. <a href="/">Zobacz aktualne oferty</a>.</p></section>` }));
 
 const dzis = new Date().toISOString().slice(0, 10);
-const adresy = ["/", "/dodaj-ogloszenie/", "/oznacz-zdjecia/", "/poradnik/", ...ARTYKULY.map((a) => `/poradnik/${a.slug}/`), ...OBSZARY.map((ob) => `/${ob.slug}/`), ...oferty.map((o) => `/oferty/${encodeURIComponent(o.id)}/`)];
+const adresy = ["/", "/sprzedaj-bez-posrednika/", "/dodaj-ogloszenie/", "/oznacz-zdjecia/", "/poradnik/", ...ARTYKULY.map((a) => `/poradnik/${a.slug}/`), ...OBSZARY.map((ob) => `/${ob.slug}/`), ...oferty.map((o) => `/oferty/${encodeURIComponent(o.id)}/`)];
 zapisz("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${adresy.map((u) => `  <url><loc>${DOMENA}${u}</loc><lastmod>${dzis}</lastmod></url>`).join("\n")}
