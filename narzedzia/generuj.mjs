@@ -43,6 +43,27 @@ const OBSZARY = [
       "Kingdom Nieruchomości pomaga kupić i sprzedać nieruchomości w Kaczorach oraz w pobliskich miejscowościach gminy, m.in. Rzadkowie, Dziembowie, Krzewinie, Morzewie czy Śmiłowie.",
     ],
   },
+  {
+    slug: "nieruchomosci-walcz", nazwa: "Wałcz", miejscownik: "w Wałczu", slowa: ["wałcz", "wałczu", "wałecki", "wałeckim"],
+    tekst: [
+      "Domy, mieszkania i działki w Wałczu i powiecie wałeckim – bez biur i bez prowizji. Kingdom Nieruchomości publikuje za darmo ogłoszenia osób, które sprzedają same, a kupującym daje bezpośredni kontakt z właścicielem.",
+      "Sprzedajesz nieruchomość w Wałczu, Człopie, Mirosławcu, Tucznie albo w gminie Wałcz? Dodaj ogłoszenie u nas – możesz wkleić link z innego portalu albo dodać pełne ogłoszenie ze zdjęciami tylko u nas. Bez umowy, bez wyłączności i bez telefonów z biur.",
+    ],
+  },
+  {
+    slug: "nieruchomosci-chodziez", nazwa: "Chodzież", miejscownik: "w Chodzieży", slowa: ["chodzież", "chodzieży", "chodzieski", "chodzieskim"],
+    tekst: [
+      "Nieruchomości w Chodzieży i powiecie chodzieskim: domy, mieszkania i działki od właścicieli, bez pośredników. Kupujesz bezpośrednio od sprzedającego, więc nie płacisz prowizji biuru.",
+      "Mieszkasz w Chodzieży, Margoninie, Szamocinie, Budzyniu albo w gminie Chodzież i chcesz sprzedać sam? Dodaj ogłoszenie za darmo – podlinkuj swoje ogłoszenie z portalu albo dodaj pełny opis i zdjęcia tylko u nas.",
+    ],
+  },
+  {
+    slug: "nieruchomosci-zlotow", nazwa: "Złotów", miejscownik: "w Złotowie", slowa: ["złotów", "złotowie", "złotowski", "złotowskim"],
+    tekst: [
+      "Działki, domy i mieszkania w Złotowie i powiecie złotowskim – prosto od właścicieli, bez prowizji. Kingdom Nieruchomości nie jest biurem: pomagamy ludziom sprzedawać samodzielnie.",
+      "Sprzedajesz nieruchomość w Złotowie, Jastrowiu, Krajence, Okonku, Lipce czy Zakrzewie? Dodaj bezpłatne ogłoszenie – z linkiem z innego portalu albo pełne ogłoszenie ze zdjęciami tylko u nas. Bez umowy i bez wyłączności.",
+    ],
+  },
 ];
 
 // ---------- pomocnicze ----------
@@ -133,7 +154,7 @@ ${tresc}
         <p><a href="/manifest/">Nasz manifest</a><br><a href="/sprzedaj-bez-posrednika/">Sprzedaj bez pośrednika</a><br><a href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><br><a href="/dodaj-ogloszenie/#zdjecia">Zdjęcia wnętrz i z drona</a><br><a href="/oznacz-zdjecia/">Logo na zdjęcia za darmo</a><br><a href="/kalkulator-prowizji/">Kalkulator prowizji</a><br><a href="/kalkulator-podatku-od-sprzedazy/">Czy zapłacę podatek?</a><br><a href="/druki/">Druki do pobrania</a><br><a href="/poradnik/">Poradnik dla sprzedających</a><br><a href="/polityka-prywatnosci/">Polityka prywatności</a></p>
       </div>
     </div>
-    <p class="wrap copy">© ${new Date().getFullYear()} Kingdom Nieruchomości – nie jesteśmy biurem, pomagamy sprzedawać bez pośredników. Piła, Trzcianka, Kaczory i okolice</p>
+    <p class="wrap copy">© ${new Date().getFullYear()} Kingdom Nieruchomości – nie jesteśmy biurem, pomagamy sprzedawać bez pośredników. Piła, Wałcz, Chodzież, Złotów, Trzcianka, Kaczory i okolice</p>
   </footer>
   ${skrypty}
 </body>
@@ -171,7 +192,7 @@ const ORG = {
   ...(tel ? { telephone: "+48" + tel } : {}),
   ...(firma.email ? { email: firma.email } : {}),
   address: { "@type": "PostalAddress", addressLocality: "Piła", addressRegion: "wielkopolskie", addressCountry: "PL" },
-  areaServed: ["Piła", "Trzcianka", "Kaczory", "powiat pilski", "powiat czarnkowsko-trzcianecki"].map((n) => ({ "@type": "Place", name: n })),
+  areaServed: ["Piła", "Trzcianka", "Kaczory", "Wałcz", "Chodzież", "Złotów", "powiat pilski", "powiat czarnkowsko-trzcianecki", "powiat wałecki", "powiat chodzieski", "powiat złotowski"].map((n) => ({ "@type": "Place", name: n })),
 };
 
 function okruszki(lista) {
@@ -284,7 +305,7 @@ function artykul(a) {
       </div>
       <h2 class="naglowek">Darmowe narzędzia dla sprzedających</h2>
       ${kafelkiNarzedzi(esc, "", (u) => /oznacz|kalkulator-prowizji|generator/.test(u))}
-      <p class="maly" style="margin-top:14px">Sprzedajesz sam w Pile lub okolicy? Zobacz, <a href="/sprzedaj-bez-posrednika/">jak pomagamy sprzedać bez pośrednika i bez prowizji</a>.</p>
+      <p class="maly" style="margin-top:14px">Sprzedajesz sam w Pile, Wałczu, Chodzieży, Złotowie lub okolicy? Zobacz, <a href="/sprzedaj-bez-posrednika/">jak pomagamy sprzedać bez pośrednika i bez prowizji</a>.</p>
     </article>
     <section class="wrap" style="padding:8px 0 48px">
       <h2 class="naglowek">Czytaj też</h2>
@@ -310,7 +331,7 @@ function usluga() {
   const art = (re) => ARTYKULY.filter((a) => re.test(a.slug));
   return strona({
     tytul: "Sprzedaj nieruchomość bez pośrednika i bez prowizji – Piła i okolice | Kingdom",
-    opis: "Sprzedajesz dom, mieszkanie lub działkę sam? Darmowe ogłoszenie, bez umowy i bez prowizji, logo na zdjęcia przeciw telefonom od biur, zdjęcia z drona od 800 zł. Piła, Trzcianka, Kaczory.",
+    opis: "Sprzedajesz dom, mieszkanie lub działkę sam? Darmowe ogłoszenie, bez umowy i bez prowizji, logo na zdjęcia przeciw telefonom od biur, zdjęcia z drona od 800 zł. Piła, Wałcz, Chodzież, Złotów, Trzcianka.",
     sciezka: "/sprzedaj-bez-posrednika/",
     jsonld: [
       ORG,
@@ -425,7 +446,7 @@ function oznacz() {
 
 const CTA = `<section class="wrap cta">
       <div>
-        <h2>Sprzedajesz dom, mieszkanie lub działkę w Pile i okolicy?</h2>
+        <h2>Sprzedajesz dom, mieszkanie lub działkę sam?</h2>
         <p>Dodaj swoje ogłoszenie do naszej bazy – <strong>bezpłatnie, bez umowy i bez prowizji</strong>. Wystarczy wkleić link do ogłoszenia z innego portalu, resztę zrobimy my. <a href="/sprzedaj-bez-posrednika/">Jak to działa?</a></p>
       </div>
       <a class="przycisk" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a>
@@ -434,21 +455,21 @@ const CTA = `<section class="wrap cta">
 function dodaj() {
   return strona({
     tytul: "Dodaj ogłoszenie nieruchomości za darmo – Piła i okolice | Kingdom",
-    opis: "Sprzedajesz dom, mieszkanie lub działkę w Pile, Trzciance, Kaczorach lub okolicy? Wklej link do swojego ogłoszenia z OLX, Otodom lub innego portalu – opublikujemy je bezpłatnie.",
+    opis: "Sprzedajesz dom, mieszkanie lub działkę w Pile, Wałczu, Chodzieży, Złotowie, Trzciance lub okolicy? Wklej link do ogłoszenia z innego portalu albo dodaj pełne ogłoszenie ze zdjęciami tylko u nas – bezpłatnie.",
     sciezka: "/dodaj-ogloszenie/",
     jsonld: [ORG, okruszki([["Strona główna", "/"], ["Dodaj ogłoszenie", "/dodaj-ogloszenie/"]])],
     tresc: `    <section class="hero hero-maly">
       <div class="wrap">
         <nav class="okruszki"><a href="/">Strona główna</a> › Dodaj ogłoszenie</nav>
         <h1>Dodaj swoje ogłoszenie <span>– Piła i okolice</span></h1>
-        <p>Sprzedajesz dom, mieszkanie albo działkę? Dodaj ogłoszenie do naszej bazy nieruchomości z Piły, Trzcianki, Kaczor i okolic. <strong>Bez opłat za wystawienie.</strong></p>
+        <p>Sprzedajesz dom, mieszkanie albo działkę? Dodaj ogłoszenie do naszej bazy nieruchomości z Piły, Wałcza, Chodzieży, Złotowa, Trzcianki i okolic. <strong>Bez opłat, bez umowy i bez prowizji.</strong></p>
       </div>
     </section>
     <section class="wrap dodaj">
       <ol class="kroki">
-        <li><strong>Wklej link</strong> do swojego ogłoszenia z OLX, Otodom, Gratki, Facebooka lub innego portalu.</li>
-        <li><strong>Potwierdź</strong>, że to Twoje ogłoszenie i zgadzasz się na jego publikację.</li>
-        <li><strong>Gotowe</strong> – przeniesiemy opis, parametry i zdjęcia i opublikujemy ogłoszenie, zwykle w ciągu 1–2 dni roboczych.</li>
+        <li><strong>Wybierz sposób:</strong> wklej link do ogłoszenia z OLX, Otodom, Gratki lub Facebooka <em>albo</em> dodaj pełne ogłoszenie tylko u nas – tytuł, cenę, opis i zdjęcia.</li>
+        <li><strong>Potwierdź</strong>, że to Twoja nieruchomość i zgadzasz się na publikację.</li>
+        <li><strong>Gotowe</strong> – sprawdzimy zgłoszenie i opublikujemy ogłoszenie, zwykle w ciągu 1–2 dni roboczych.</li>
       </ol>
       <div class="formularz">
         <iframe data-tally-src="https://tally.so/embed/Vp0gDJ?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="1600" frameborder="0" marginheight="0" marginwidth="0" title="Dodaj swoje ogłoszenie – Piła i okolice"></iframe>
@@ -498,14 +519,14 @@ function polityka() {
 function glowna() {
   const lokalne = OBSZARY.map((ob) => `<a href="/${ob.slug}/">${esc(ob.nazwa)}</a>`).join(" · ");
   return strona({
-    tytul: "Nieruchomości Piła, Trzcianka, Kaczory bez pośrednika – sprzedaj sam, bez prowizji | Kingdom",
-    opis: "Działki, domy i mieszkania na sprzedaż w Pile, Trzciance, Kaczorach i okolicach. Sprzedajesz sam? Dodaj ogłoszenie za darmo – bez umowy i bez prowizji. Tel. " + (firma.telefon || ""),
+    tytul: "Nieruchomości Piła, Wałcz, Chodzież, Złotów bez pośrednika – sprzedaj sam, bez prowizji | Kingdom",
+    opis: "Działki, domy i mieszkania na sprzedaż w Pile, Wałczu, Chodzieży, Złotowie, Trzciance i okolicach. Sprzedajesz sam? Dodaj ogłoszenie za darmo – bez umowy i bez prowizji. Tel. " + (firma.telefon || ""),
     sciezka: "/",
     jsonld: [ORG, { "@context": "https://schema.org", "@type": "WebSite", name: "Kingdom Nieruchomości", url: DOMENA + "/" }],
     tresc: `    <section class="hero">
       <div class="wrap">
-        <h1>Nieruchomości Piła, Trzcianka, Kaczory <span>– bez biur i bez prowizji</span></h1>
-        <p>Nie jesteśmy biurem nieruchomości. Jesteśmy po stronie ludzi, którzy sprzedają sami. Publikujemy ogłoszenia za darmo, dajemy narzędzia i wiedzę, a do tego spokój od natrętnych telefonów z biur.</p>
+        <h1>Nieruchomości Piła i okolice <span>– bez biur i bez prowizji</span></h1>
+        <p>Nie jesteśmy biurem nieruchomości. Jesteśmy po stronie ludzi, którzy sprzedają sami – w Pile, Wałczu, Chodzieży, Złotowie, Trzciance i okolicach. Publikujemy ogłoszenia za darmo, dajemy narzędzia i wiedzę, a do tego spokój od natrętnych telefonów z biur.</p>
         <p><a class="przycisk" style="display:inline-block;margin:6px 10px 0 0" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><a href="/manifest/" style="color:var(--zolty);font-weight:700">Przeczytaj nasz manifest →</a></p>
         <p class="lokalne">Oferty według miejscowości: ${lokalne}</p>
       </div>
