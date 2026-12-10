@@ -106,6 +106,7 @@ function strona({ tytul, opis, sciezka, obraz, tresc, jsonld = [], skrypty = "",
       </a>
       <nav class="menu">
         <a href="/#oferty">Oferty</a>
+        <a href="/poradnik/">Poradnik</a>
         <a href="/dodaj-ogloszenie/" class="menu-cta">Dodaj ogłoszenie</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
@@ -127,7 +128,7 @@ ${tresc}
       </div>
       <div>
         <h2>Sprzedajesz?</h2>
-        <p><a href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><br><a href="/dodaj-ogloszenie/#zdjecia">Zdjęcia wnętrz i z drona</a><br><a href="/polityka-prywatnosci/">Polityka prywatności</a></p>
+        <p><a href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><br><a href="/dodaj-ogloszenie/#zdjecia">Zdjęcia wnętrz i z drona</a><br><a href="/oznacz-zdjecia/">Logo na zdjęcia za darmo</a><br><a href="/poradnik/">Poradnik dla sprzedających</a><br><a href="/polityka-prywatnosci/">Polityka prywatności</a></p>
       </div>
     </div>
     <p class="wrap copy">© ${new Date().getFullYear()} Kingdom Nieruchomości – nieruchomości Piła, Trzcianka, Kaczory i okolice</p>
@@ -183,6 +184,126 @@ const FILTRY = `<div class="filtry" aria-label="Rodzaj nieruchomości">
         <button class="filtr aktywny" data-typ="">Wszystkie</button>
         ${Object.entries(TYPY_MN).map(([k, v]) => `<button class="filtr" data-typ="${k}">${v}</button>`).join("\n        ")}
       </div>`;
+
+// ---------- poradnik (artykuly/*.md) ----------
+function inline(t) {
+  return esc(t)
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, a, u) => `<a href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ""}>${a}</a>`);
+}
+function md(src) {
+  const out = []; let lista = null, akapit = [];
+  const zamknij = () => {
+    if (akapit.length) { out.push(`<p>${inline(akapit.join(" "))}</p>`); akapit = []; }
+    if (lista) { out.push(`<${lista.t}>${lista.el.map((x) => `<li>${inline(x)}</li>`).join("")}</${lista.t}>`); lista = null; }
+  };
+  for (const l of src.split("\n")) {
+    let m;
+    if (!l.trim()) { zamknij(); continue; }
+    if ((m = l.match(/^(#{2,3}) (.+)/))) { zamknij(); out.push(`<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`); continue; }
+    if ((m = l.match(/^> (.+)/))) { zamknij(); out.push(`<blockquote>${inline(m[1])}</blockquote>`); continue; }
+    if ((m = l.match(/^(- |\d+\. )(.+)/))) {
+      const t = m[1] === "- " ? "ul" : "ol";
+      if (akapit.length || (lista && lista.t !== t)) zamknij();
+      (lista ||= { t, el: [] }).el.push(m[2]); continue;
+    }
+    if (lista) zamknij();
+    akapit.push(l.trim());
+  }
+  zamknij();
+  return out.join("\n        ");
+}
+const ARTYKULY = fs.existsSync(path.join(ROOT, "artykuly")) ? fs.readdirSync(path.join(ROOT, "artykuly")).filter((f) => f.endsWith(".md")).sort().map((f) => {
+  const [glowa, ...reszta] = fs.readFileSync(path.join(ROOT, "artykuly", f), "utf8").split(/^---$/m);
+  const meta = Object.fromEntries(glowa.trim().split("\n").map((l) => { const i = l.indexOf(":"); return [l.slice(0, i).trim(), l.slice(i + 1).trim()]; }));
+  return { ...meta, slug: f.replace(/^\d+-/, "").replace(/\.md$/, ""), html: md(reszta.join("---")) };
+}) : [];
+const dataPL = (d) => new Date(d + "T12:00:00").toLocaleDateString("pl-PL", { day: "numeric", month: "long", year: "numeric" });
+
+function listaArt(lista) {
+  return `<div class="artykuly">${lista.map((a) => `<a class="art" href="/poradnik/${a.slug}/"><h3>${esc(a.krotki || a.tytul)}</h3><p>${esc(a.opis)}</p><span>Czytaj →</span></a>`).join("\n      ")}</div>`;
+}
+
+function poradnik() {
+  return strona({
+    tytul: "Poradnik dla sprzedających nieruchomość bez pośrednika | Kingdom",
+    opis: "Sprzedajesz dom, mieszkanie lub działkę samodzielnie? Poradniki: jak uniknąć telefonów od biur nieruchomości, jak przygotować ogłoszenie i zdjęcia.",
+    sciezka: "/poradnik/",
+    jsonld: [ORG, okruszki([["Strona główna", "/"], ["Poradnik", "/poradnik/"]])],
+    tresc: `    <section class="hero hero-maly">
+      <div class="wrap">
+        <nav class="okruszki"><a href="/">Strona główna</a> › Poradnik</nav>
+        <h1>Poradnik <span>dla sprzedających samodzielnie</span></h1>
+        <p>Sprzedajesz bez pośrednika? Podpowiadamy, jak przygotować ogłoszenie i jak uniknąć nachalnych telefonów od biur nieruchomości.</p>
+      </div>
+    </section>
+    <section class="wrap" style="padding:32px 0 8px">
+      ${listaArt(ARTYKULY)}
+    </section>
+    ${CTA}`,
+  });
+}
+
+function artykul(a) {
+  const sciezka = `/poradnik/${a.slug}/`;
+  const inne = ARTYKULY.filter((x) => x !== a);
+  return strona({
+    tytul: `${a.tytul} | Kingdom`,
+    opis: a.opis,
+    sciezka,
+    jsonld: [
+      { "@context": "https://schema.org", "@type": "Article", headline: a.tytul, description: a.opis, datePublished: a.data, dateModified: a.zmiana || a.data, mainEntityOfPage: DOMENA + sciezka, image: DOMENA + "/assets/logo-ciemny.png", author: { "@type": "Organization", name: "Kingdom Nieruchomości", url: DOMENA + "/" }, publisher: { "@id": DOMENA + "/#biuro" } },
+      ORG,
+      okruszki([["Strona główna", "/"], ["Poradnik", "/poradnik/"], [a.krotki || a.tytul, sciezka]]),
+    ],
+    tresc: `    <article class="wrap tekst artykul">
+      <nav class="okruszki"><a href="/">Strona główna</a> › <a href="/poradnik/">Poradnik</a></nav>
+      <h1>${esc(a.tytul)}</h1>
+      <p class="maly">Kingdom Nieruchomości · ${dataPL(a.data)}</p>
+      <div class="art-tresc">
+        ${a.html}
+      </div>
+      <div class="art-cta">
+        <a class="przycisk" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a>
+        <a class="przycisk drugi" href="/oznacz-zdjecia/">Oznacz zdjęcia logo</a>
+      </div>
+    </article>
+    <section class="wrap" style="padding:8px 0 48px">
+      <h2 class="naglowek">Czytaj też</h2>
+      ${listaArt(inne)}
+    </section>`,
+  });
+}
+
+// publiczna wersja narzędzia /logo/ (to samo narzędzie, indeksowane, z opisem)
+function oznacz() {
+  let h = fs.readFileSync(path.join(ROOT, "logo", "index.html"), "utf8");
+  const zamien = (a, b) => { if (!h.includes(a)) throw new Error("oznacz-zdjecia: brak " + a); h = h.replace(a, b); };
+  const opis = "Darmowe narzędzie: dodaj logo do wszystkich zdjęć nieruchomości jednym kliknięciem. Mniej telefonów od biur, gdy sprzedajesz bez pośrednika. Zdjęcia nie opuszczają Twojego urządzenia.";
+  zamien('<meta name="robots" content="noindex, nofollow">', `<meta name="description" content="${esc(opis)}">
+  <link rel="canonical" href="${DOMENA}/oznacz-zdjecia/">
+  <meta property="og:title" content="Logo na zdjęcia nieruchomości – za darmo, jednym kliknięciem">
+  <meta property="og:description" content="${esc(opis)}">
+  <meta property="og:image" content="${DOMENA}/assets/logo-ciemny.png">`);
+  zamien("<title>Logo na zdjęcia – Kingdom Nieruchomości</title>", "<title>Logo na zdjęcia nieruchomości za darmo – jednym kliknięciem | Kingdom</title>");
+  zamien(' (jak na OLX)', "");
+  zamien(`<img src="/assets/logo-jasny.png" alt="Kingdom Nieruchomości">
+    <span>Narzędzie: logo na zdjęcia</span>`, `<a href="/"><img src="/assets/logo-jasny.png" alt="Kingdom Nieruchomości"></a>
+    <span>Logo na zdjęcia za darmo</span>`);
+  zamien("  <main>", `  <section class="wstep">
+    <h1>Oznacz zdjęcia nieruchomości logo – za darmo</h1>
+    <p>Sprzedajesz bez pośrednika i masz dość telefonów od biur? Agenci szukają ogłoszeń prywatnych, a logo biura na zdjęciach mówi im, że oferta jest już obsługiwana. Wrzuć wszystkie zdjęcia naraz, wybierz róg i pobierz gotową paczkę. <a href="/poradnik/jak-uniknac-telefonow-od-biur-nieruchomosci/">Dlaczego to działa?</a></p>
+    <p>Uczciwie wobec kupujących: <a href="/dodaj-ogloszenie/">dodaj swoje ogłoszenie do Kingdom Nieruchomości</a> – bez opłat, bez umowy i bez prowizji. Kontakt zostaje do Ciebie.</p>
+  </section>
+  <main>`);
+  zamien("</style>", `    .wstep { width: min(1200px, 100% - 32px); margin: 24px auto 0; }
+    .wstep h1 { font-size: clamp(1.4rem, 3vw, 2rem); margin: 0 0 10px; }
+    .wstep p { margin: 0 0 8px; max-width: 80ch; line-height: 1.55; }
+    .wstep a { color: #8a6d00; font-weight: 600; }
+  </style>`);
+  zamien("<h1>Ustawienia</h1>", "<h2 style=\"font-size:1.2rem;margin:0 0 14px\">Ustawienia</h2>");
+  return h;
+}
 
 const CTA = `<section class="wrap cta">
       <div>
@@ -274,7 +395,11 @@ function glowna() {
       ${FILTRY}
       ${siatka(oferty, "Nowe oferty pojawią się wkrótce. Zapraszamy do kontaktu!")}
     </section>
-    ${CTA}`,
+    ${CTA}
+    <section class="wrap" style="padding-bottom:48px">
+      <h2 class="naglowek">Sprzedajesz samodzielnie? Poradnik</h2>
+      ${listaArt(ARTYKULY.slice(0, 3))}
+    </section>`,
     skrypty: `<script src="/app.js" defer></script>`,
   });
 }
@@ -384,20 +509,23 @@ document.querySelectorAll(".miniatury img").forEach(function (im) {
 // ---------- budowanie ----------
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
-const POMIN = new Set(["dist", "narzedzia", "node_modules", ".git", ".github", "wrangler.jsonc", "README.md", "index.html", ".gitignore", ".assetsignore"]);
+const POMIN = new Set(["dist", "narzedzia", "artykuly", "node_modules", ".git", ".github", "wrangler.jsonc", "README.md", "index.html", ".gitignore", ".assetsignore"]);
 for (const f of fs.readdirSync(ROOT)) if (!POMIN.has(f) && !f.startsWith(".")) fs.cpSync(path.join(ROOT, f), path.join(DIST, f), { recursive: true });
 
 const zapisz = (p, html) => { const f = path.join(DIST, p); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 zapisz("index.html", glowna());
 for (const ob of OBSZARY) zapisz(`${ob.slug}/index.html`, lokalna(ob));
 zapisz("dodaj-ogloszenie/index.html", dodaj());
+zapisz("oznacz-zdjecia/index.html", oznacz());
+zapisz("poradnik/index.html", poradnik());
+for (const a of ARTYKULY) zapisz(`poradnik/${a.slug}/index.html`, artykul(a));
 zapisz("polityka-prywatnosci/index.html", polityka());
 for (const o of oferty) zapisz(`oferty/${o.id}/index.html`, oferta(o));
 zapisz("404.html", strona({ tytul: "Nie znaleziono strony | Kingdom Nieruchomości", opis: "Nie znaleziono strony.", sciezka: "/404", robots: "noindex",
   tresc: `    <section class="wrap" style="padding:60px 0"><h1>Nie znaleziono strony</h1><p>Ta oferta mogła zostać już sprzedana. <a href="/">Zobacz aktualne oferty</a>.</p></section>` }));
 
 const dzis = new Date().toISOString().slice(0, 10);
-const adresy = ["/", "/dodaj-ogloszenie/", ...OBSZARY.map((ob) => `/${ob.slug}/`), ...oferty.map((o) => `/oferty/${encodeURIComponent(o.id)}/`)];
+const adresy = ["/", "/dodaj-ogloszenie/", "/oznacz-zdjecia/", "/poradnik/", ...ARTYKULY.map((a) => `/poradnik/${a.slug}/`), ...OBSZARY.map((ob) => `/${ob.slug}/`), ...oferty.map((o) => `/oferty/${encodeURIComponent(o.id)}/`)];
 zapisz("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${adresy.map((u) => `  <url><loc>${DOMENA}${u}</loc><lastmod>${dzis}</lastmod></url>`).join("\n")}
