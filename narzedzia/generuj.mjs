@@ -228,7 +228,8 @@ function lokalna(ob) {
 
 function oferta(o) {
   const zdj = o.zdjecia && o.zdjecia.length ? o.zdjecia : ["/assets/znak.png"];
-  const ob = OBSZARY.find((x) => wObszarze(o, x));
+  // najpierw konkretna miejscowość, Piła (cały powiat) na końcu
+  const ob = [...OBSZARY.slice(1), OBSZARY[0]].find((x) => wObszarze(o, x));
   const wiersze = [
     ["Rodzaj", TYPY[o.typ] || o.typ],
     ["Lokalizacja", o.lokalizacja],
