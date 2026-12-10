@@ -217,7 +217,7 @@ function dodaj() {
       </div>
       <div class="info">
         <h2>Zmiana, edycja lub usunięcie ogłoszenia</h2>
-        <p>Sprzedałeś nieruchomość, zmieniła się cena albo chcesz poprawić opis? Zadzwoń${tel ? ` <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}${firma.email ? ` lub napisz: <a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a>` : ""} – zmienimy lub zarchiwizujemy ogłoszenie.</p>
+        <p>Sprzedałeś nieruchomość, zmieniła się cena albo chcesz poprawić opis? Napisz na <a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a> z adresu podanego w zgłoszeniu – zmienimy lub zarchiwizujemy ogłoszenie.</p>
         <h2 id="zdjecia">Potrzebujesz zdjęć nieruchomości z wnętrza lub z drona?</h2>
         <p>Dobre zdjęcia sprzedają szybciej. Zrobimy profesjonalną sesję wnętrz i ujęcia z drona – <strong>koszt od 800 zł</strong>. Zaznacz to w formularzu albo zadzwoń${tel ? ` <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}.</p>
         <p class="maly">Ogłoszenia sprawdzamy przed publikacją i możemy odmówić publikacji ogłoszenia niezgodnego z prawem, nieaktualnego lub spoza naszego obszaru. Szczegóły: <a href="/polityka-prywatnosci/">polityka prywatności</a>.</p>
@@ -248,7 +248,7 @@ function polityka() {
       <h2>Komu przekazujemy dane</h2>
       <p>Formularz działa w serwisie Tally (Tally BV, Belgia), a strona jest hostowana przez Cloudflare. Firmy te przetwarzają dane w naszym imieniu. Nie sprzedajemy danych innym podmiotom.</p>
       <h2>Twoje prawa</h2>
-      <p>Masz prawo dostępu do danych, ich poprawienia, usunięcia, ograniczenia przetwarzania, przeniesienia oraz wycofania zgody w dowolnym momencie (bez wpływu na wcześniejsze przetwarzanie). Wystarczy kontakt telefoniczny lub mailowy. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.</p>
+      <p>Masz prawo dostępu do danych, ich poprawienia, usunięcia, ograniczenia przetwarzania, przeniesienia oraz wycofania zgody w dowolnym momencie (bez wpływu na wcześniejsze przetwarzanie). Wystarczy napisać na ${firma.email ? `<a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a>` : "nasz adres e-mail"}. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.</p>
       <h2>Pliki cookies</h2>
       <p>Strona nie używa własnych plików cookies do śledzenia ani reklam. Formularz Tally może używać plików niezbędnych do jego działania.</p>
     </section>`,
