@@ -1,0 +1,7 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Kingdom – wysyłka</title></head>
+<body style="background:#1c1c22;color:#ffd42a;font:20px system-ui"><p id="s">wysyłam…</p><script>
+const N=["11-12-mam-klienta","14-12-ile-zaoszczedzisz","15-12-logo-na-zdjeciach","16-12-czy-mozna-bez-posrednika","17-12-ceny-pila","18-12-oszustwa","21-12-prowizja-od-obu-stron","22-12-podatek","23-12-spadek","24-12-swieta"];
+(async()=>{const s=document.getElementById('s');try{const out=[];for(const n of N){out.push({n,b:await fetch(n+'.png').then(r=>r.blob())})}
+if(!window.opener){s.textContent='brak opener';return}
+window.opener.postMessage({kingdom:out},'*');s.textContent='wysłano '+out.length}catch(e){s.textContent='błąd '+e.message}})();
+</script></body></html>
