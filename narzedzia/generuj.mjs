@@ -566,7 +566,7 @@ function kontakt(o) {
           <p class="maly">Ogłoszenie dodane bezpłatnie przez właściciela.</p>`;
   }
   const b = tel ? `<a class="przycisk" href="tel:${tel}">Zadzwoń: ${esc(firma.telefon)}</a>` : `<a class="przycisk" href="#kontakt">Zapytaj o ofertę</a>`;
-  return o.prywatne ? b + `\n          <p class="maly">Ogłoszenie prywatne – kontakt ze sprzedającym przez Kingdom Nieruchomości.</p>` : b;
+  return o.prywatne ? b + `\n          <p class="maly">Ogłoszenie prywatne – kupujesz bezpośrednio od właściciela, <strong>bez prowizji</strong>. Kontakt ze sprzedającym przez Kingdom Nieruchomości.</p>` : b;
 }
 
 function oferta(o) {

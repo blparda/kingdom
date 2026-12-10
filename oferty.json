@@ -35,7 +35,8 @@
       ],
       "linki": [
         "https://www.olx.pl/d/oferta/mieszkanie-83-m-cale-pietro-domu-ogrod-360-m-garaz-kaczory-CID3-ID1dyzYx.html"
-      ]
+      ],
+      "prywatne": true
     },
     {
       "id": "poznan-jezyce-wawrzyniaka",
@@ -81,7 +82,8 @@
       ],
       "linki": [
         "https://www.otodom.pl/pl/oferta/klimatyczne-2-pokoje-56-9m-w-kamienicy-cegla-bez-prowizji-jezyce-ID45AcM"
-      ]
+      ],
+      "prywatne": true
     },
     {
       "id": "runowo-334-6",
@@ -109,7 +111,8 @@
       ],
       "linki": [
         "https://www.olx.pl/d/oferta/dzialka-rolna-0-62-ha-klasa-iiib-runowo-gm-trzcianka-CID3-ID1dauV2.html"
-      ]
+      ],
+      "prywatne": true
     },
     {
       "id": "runowo-390-4",
@@ -135,7 +138,8 @@
       ],
       "linki": [
         "https://www.olx.pl/d/oferta/dzialka-rolna-0-62-ha-klasa-iiib-runowo-gm-trzcianka-CID3-ID1dauV2.html"
-      ]
+      ],
+      "prywatne": true
     }
   ]
 }
