@@ -447,7 +447,7 @@ function oznacz() {
 const CTA = `<section class="wrap cta">
       <div>
         <h2>Sprzedajesz dom, mieszkanie lub działkę sam?</h2>
-        <p>Dodaj swoje ogłoszenie do naszej bazy – <strong>bezpłatnie, bez umowy i bez prowizji</strong>. Wystarczy wkleić link do ogłoszenia z innego portalu, resztę zrobimy my. <a href="/sprzedaj-bez-posrednika/">Jak to działa?</a></p>
+        <p>Dodaj swoje ogłoszenie do naszej bazy – <strong>bezpłatnie, bez umowy i bez prowizji</strong>. Wklej link do ogłoszenia z innego portalu albo dodaj pełne ogłoszenie ze zdjęciami tylko u nas. <a href="/sprzedaj-bez-posrednika/">Jak to działa?</a></p>
       </div>
       <a class="przycisk" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a>
     </section>`;
