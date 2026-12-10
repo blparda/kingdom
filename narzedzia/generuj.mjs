@@ -143,7 +143,7 @@ ${tresc}
       <img src="/assets/logo-jasny.png" alt="Kingdom Nieruchomości" width="200" height="65" loading="lazy">
       <div>
         <h2>Kontakt</h2>
-        <p>${tel ? `tel. <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}${firma.email ? `<br><a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a>` : ""}${firma.adres ? `<br>${esc(firma.adres)}` : ""}</p>
+        <p>${tel ? `tel. <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}${firma.email ? `<br><a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a>` : ""}${firma.adres ? `<br>${esc(firma.adres)}` : ""}${firma.facebook ? `<br><a href="${esc(firma.facebook)}" rel="noopener">Facebook</a>` : ""}</p>
       </div>
       <div>
         <h2>Obszar działania</h2>
@@ -191,6 +191,7 @@ const ORG = {
   image: DOMENA + "/assets/logo-ciemny.png",
   ...(tel ? { telephone: "+48" + tel } : {}),
   ...(firma.email ? { email: firma.email } : {}),
+  ...(firma.facebook ? { sameAs: [firma.facebook] } : {}),
   address: { "@type": "PostalAddress", addressLocality: "Piła", addressRegion: "wielkopolskie", addressCountry: "PL" },
   areaServed: ["Piła", "Trzcianka", "Kaczory", "Wałcz", "Chodzież", "Złotów", "powiat pilski", "powiat czarnkowsko-trzcianecki", "powiat wałecki", "powiat chodzieski", "powiat złotowski"].map((n) => ({ "@type": "Place", name: n })),
 };
