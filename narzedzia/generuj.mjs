@@ -8,6 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { strefa, kafelkiNarzedzi } from "./strefa.mjs";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = path.join(ROOT, "dist");
 const DOMENA = "https://kingdom-nieruchomosci.pl";
@@ -106,6 +107,7 @@ function strona({ tytul, opis, sciezka, obraz, tresc, jsonld = [], skrypty = "",
       </a>
       <nav class="menu">
         <a href="/#oferty">Oferty</a>
+        <a href="/sprzedaj-bez-posrednika/" class="m-strefa">Sprzedajesz sam?</a>
         <a href="/poradnik/">Poradnik</a>
         <a href="/dodaj-ogloszenie/" class="menu-cta">Dodaj ogłoszenie</a>
         <a href="#kontakt">Kontakt</a>
@@ -128,7 +130,7 @@ ${tresc}
       </div>
       <div>
         <h2>Sprzedajesz?</h2>
-        <p><a href="/sprzedaj-bez-posrednika/">Sprzedaj bez pośrednika</a><br><a href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><br><a href="/dodaj-ogloszenie/#zdjecia">Zdjęcia wnętrz i z drona</a><br><a href="/oznacz-zdjecia/">Logo na zdjęcia za darmo</a><br><a href="/poradnik/">Poradnik dla sprzedających</a><br><a href="/polityka-prywatnosci/">Polityka prywatności</a></p>
+        <p><a href="/sprzedaj-bez-posrednika/">Sprzedaj bez pośrednika</a><br><a href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><br><a href="/dodaj-ogloszenie/#zdjecia">Zdjęcia wnętrz i z drona</a><br><a href="/oznacz-zdjecia/">Logo na zdjęcia za darmo</a><br><a href="/kalkulator-prowizji/">Kalkulator prowizji</a><br><a href="/kalkulator-podatku-od-sprzedazy/">Czy zapłacę podatek?</a><br><a href="/druki/">Druki do pobrania</a><br><a href="/poradnik/">Poradnik dla sprzedających</a><br><a href="/polityka-prywatnosci/">Polityka prywatności</a></p>
       </div>
     </div>
     <p class="wrap copy">© ${new Date().getFullYear()} Kingdom Nieruchomości – nieruchomości Piła, Trzcianka, Kaczory i okolice</p>
@@ -189,6 +191,7 @@ const FILTRY = `<div class="filtry" aria-label="Rodzaj nieruchomości">
 function inline(t) {
   return esc(t)
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[^*\w])\*([^*\n]+?)\*(?![*\w])/g, "$1<em>$2</em>")
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, a, u) => `<a href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ""}>${a}</a>`);
 }
 function md(src) {
@@ -279,6 +282,8 @@ function artykul(a) {
         <a class="przycisk" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a>
         <a class="przycisk drugi" href="/oznacz-zdjecia/">Oznacz zdjęcia logo</a>
       </div>
+      <h2 class="naglowek">Darmowe narzędzia dla sprzedających</h2>
+      ${kafelkiNarzedzi(esc, "", (u) => /oznacz|kalkulator-prowizji|generator/.test(u))}
       <p class="maly" style="margin-top:14px">Sprzedajesz sam w Pile lub okolicy? Zobacz, <a href="/sprzedaj-bez-posrednika/">jak pomagamy sprzedać bez pośrednika i bez prowizji</a>.</p>
     </article>
     <section class="wrap" style="padding:8px 0 48px">
@@ -296,6 +301,7 @@ const FAQ = [
   ["Czy logo całkowicie zatrzyma telefony od biur?", "Nie w stu procentach, ale wyraźnie je ogranicza. Gdy ktoś jednak zadzwoni, wystarczy powiedzieć, że ogłoszenie jest już opublikowane w Kingdom Nieruchomości."],
   ["Jak zmienić lub usunąć ogłoszenie?", "Napisz na adres ogloszenia@kingdom-nieruchomosci.pl z adresu e-mail podanego w zgłoszeniu. Zmienimy cenę, opis lub zdjęcia albo zarchiwizujemy ogłoszenie po sprzedaży."],
   ["Jakie nieruchomości przyjmujecie?", "Domy, mieszkania, działki i lokale z Piły, Trzcianki, Kaczor i okolic. Każde zgłoszenie sprawdzamy przed publikacją."],
+  ["Czym Kingdom różni się od zwykłego biura nieruchomości?", "Zwykłe biuro pobiera prowizję i zwykle chce umowy, często na wyłączność. U nas publikacja jest bezpłatna, nie podpisujesz umowy, kontakt prowadzi do Ciebie, a do tego dostajesz darmowe narzędzia: logo na zdjęcia, kalkulatory, generator ogłoszenia i druki. To unikatowe połączenie dla osób, które chcą sprzedać same."],
   ["Czy pomożecie ze zdjęciami?", "Tak. Robimy profesjonalne zdjęcia wnętrz i z drona. Koszt od 800 zł, zależnie od wielkości nieruchomości i dojazdu."],
 ];
 
@@ -315,11 +321,18 @@ function usluga() {
       <div class="wrap">
         <nav class="okruszki"><a href="/">Strona główna</a> › Sprzedaj bez pośrednika</nav>
         <h1>Sprzedaj sam. <span>My dajemy Ci spokój.</span></h1>
+        <p class="unikat">Unikatowa usługa dla osób, które nie chcą pośredników</p>
         <p>Sprzedajesz dom, mieszkanie lub działkę w Pile, Trzciance, Kaczorach lub okolicy bez biura? Opublikujemy Twoje ogłoszenie <strong>za darmo, bez umowy i bez prowizji</strong>, a nasze logo na Twoich zdjęciach pomoże ograniczyć telefony od biur nieruchomości.</p>
         <a class="przycisk" style="display:inline-block;margin-top:14px" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a>
       </div>
     </section>
+    <section class="wrap" style="padding:32px 0 0">
+      <h2 class="naglowek" style="margin-top:0">Wszystko dla sprzedających samodzielnie – w jednym miejscu</h2>
+      ${kafelkiNarzedzi(esc)}
+    </section>
     <section class="wrap tekst artykul" style="max-width:980px">
+      <h2 class="naglowek">Dlaczego Kingdom to unikatowa usługa</h2>
+      <p>Zwykłe biuro nieruchomości zarabia na prowizji, więc chce podpisać z Tobą umowę. My robimy odwrotnie: <strong>publikujemy Twoje ogłoszenie za darmo, bez umowy i bez prowizji</strong>, dajemy Ci narzędzia i wiedzę, żebyś sprzedał sam, i chronimy Cię przed nachalnymi telefonami. Zarabiamy tylko wtedy, gdy sam zamówisz u nas coś dodatkowego – np. zdjęcia z drona.</p>
       <div class="filary">
         <div><h2>0 zł</h2><p>Publikacja ogłoszenia jest bezpłatna. Nie płacisz prowizji od sprzedaży i nie podpisujesz umowy.</p></div>
         <div><h2>Twój kontakt</h2><p>Kupujący dzwonią prosto do Ciebie. Ty ustalasz cenę, oglądania i warunki.</p></div>
@@ -347,7 +360,8 @@ function usluga() {
     </section>
     <section class="wrap" style="padding:8px 0 48px">
       <h2 class="naglowek">Poradnik: sprzedaż bez pośrednika</h2>
-      ${listaArt(art(/^(czy-mozna|sprzedaz-nieruchomosci-krok|jak-sprawdzic|jak-uniknac|jak-wypromowac|mam-klienta)/))}
+      ${listaArt(art(/^(czy-mozna|sprzedaz-nieruchomosci-krok|ceny-nieruchomosci|podatek|jak-uniknac|umowa-przedwstepna)/))}
+      <p class="dopisek" style="margin-top:16px;padding-bottom:0"><a href="/poradnik/">Wszystkie artykuły w poradniku →</a></p>
     </section>`,
   });
 }
@@ -475,8 +489,10 @@ function glowna() {
     </section>
     ${CTA}
     <section class="wrap" style="padding-bottom:48px">
-      <h2 class="naglowek">Sprzedajesz samodzielnie? Poradnik</h2>
-      ${listaArt([...ARTYKULY.filter((a) => /^(czy-mozna|ile-zaoszczedzisz|jak-uniknac)/.test(a.slug))])}
+      <h2 class="naglowek">Sprzedajesz samodzielnie? Darmowe narzędzia</h2>
+      ${kafelkiNarzedzi(esc)}
+      <h2 class="naglowek">Poradnik dla sprzedających</h2>
+      ${listaArt([...ARTYKULY.filter((a) => /^(czy-mozna|ceny-nieruchomosci|jak-uniknac)/.test(a.slug))])}
     </section>`,
     skrypty: `<script src="/app.js" defer></script>`,
   });
@@ -604,6 +620,8 @@ for (const ob of OBSZARY) zapisz(`${ob.slug}/index.html`, lokalna(ob));
 zapisz("dodaj-ogloszenie/index.html", dodaj());
 zapisz("oznacz-zdjecia/index.html", oznacz());
 zapisz("sprzedaj-bez-posrednika/index.html", usluga());
+const STREFA = strefa({ strona, esc, tel, firma, ORG, okruszki, listaArt, ARTYKULY, DOMENA });
+for (const [sc, html] of STREFA) zapisz(sc.slice(1) + "index.html", html);
 zapisz("poradnik/index.html", poradnik());
 for (const a of ARTYKULY) zapisz(`poradnik/${a.slug}/index.html`, artykul(a));
 zapisz("polityka-prywatnosci/index.html", polityka());
@@ -612,7 +630,7 @@ zapisz("404.html", strona({ tytul: "Nie znaleziono strony | Kingdom Nieruchomoś
   tresc: `    <section class="wrap" style="padding:60px 0"><h1>Nie znaleziono strony</h1><p>Ta oferta mogła zostać już sprzedana. <a href="/">Zobacz aktualne oferty</a>.</p></section>` }));
 
 const dzis = new Date().toISOString().slice(0, 10);
-const adresy = ["/", "/sprzedaj-bez-posrednika/", "/dodaj-ogloszenie/", "/oznacz-zdjecia/", "/poradnik/", ...ARTYKULY.map((a) => `/poradnik/${a.slug}/`), ...OBSZARY.map((ob) => `/${ob.slug}/`), ...oferty.map((o) => `/oferty/${encodeURIComponent(o.id)}/`)];
+const adresy = ["/", "/sprzedaj-bez-posrednika/", ...STREFA.map(([sc]) => sc), "/dodaj-ogloszenie/", "/oznacz-zdjecia/", "/poradnik/", ...ARTYKULY.map((a) => `/poradnik/${a.slug}/`), ...OBSZARY.map((ob) => `/${ob.slug}/`), ...oferty.map((o) => `/oferty/${encodeURIComponent(o.id)}/`)];
 zapisz("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${adresy.map((u) => `  <url><loc>${DOMENA}${u}</loc><lastmod>${dzis}</lastmod></url>`).join("\n")}
