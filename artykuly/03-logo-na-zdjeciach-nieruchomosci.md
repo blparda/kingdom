@@ -1,3 +1,4 @@
+seria: Telefony od biur – jak ich uniknąć
 tytul: Logo na zdjęciach ogłoszenia nieruchomości – jak dodać je do wszystkich zdjęć jednym kliknięciem
 krotki: Logo na zdjęciach nieruchomości jednym kliknięciem
 opis: Darmowe narzędzie online: dodaj logo do wszystkich zdjęć domu, mieszkania lub działki naraz. Bez instalowania programów, bez wysyłania zdjęć na serwer.

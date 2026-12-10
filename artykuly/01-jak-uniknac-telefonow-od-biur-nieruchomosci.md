@@ -1,3 +1,4 @@
+seria: Telefony od biur – jak ich uniknąć
 tytul: Sprzedajesz sam? Jak uniknąć nachalnych telefonów od biur nieruchomości
 krotki: Jak uniknąć telefonów od biur nieruchomości
 opis: Wystawiłeś dom, mieszkanie lub działkę bez pośrednika i telefon nie milknie? Sprawdzone sposoby, jak ograniczyć telefony od biur nieruchomości – i jeden, który działa najlepiej.

@@ -201,6 +201,16 @@ function md(src) {
     let m;
     if (!l.trim()) { zamknij(); continue; }
     if ((m = l.match(/^(#{2,3}) (.+)/))) { zamknij(); out.push(`<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`); continue; }
+    if (/^\|/.test(l)) {
+      if (lista) zamknij();
+      if (akapit.length) zamknij();
+      const kom = l.trim().replace(/^\||\|$/g, "").split("|").map((x) => x.trim());
+      if (kom.every((k) => /^-+$/.test(k))) continue;
+      const ost = out[out.length - 1];
+      if (ost && ost.startsWith("<table") && !ost.endsWith("</table>!")) out[out.length - 1] = ost.replace("</tbody></table>", `<tr>${kom.map((k) => `<td>${inline(k)}</td>`).join("")}</tr></tbody></table>`);
+      else out.push(`<table class="tab-art"><thead><tr>${kom.map((k) => `<th>${inline(k)}</th>`).join("")}</tr></thead><tbody></tbody></table>`);
+      continue;
+    }
     if ((m = l.match(/^> (.+)/))) { zamknij(); out.push(`<blockquote>${inline(m[1])}</blockquote>`); continue; }
     if ((m = l.match(/^(- |\d+\. )(.+)/))) {
       const t = m[1] === "- " ? "ul" : "ol";
@@ -234,19 +244,20 @@ function poradnik() {
       <div class="wrap">
         <nav class="okruszki"><a href="/">Strona główna</a> › Poradnik</nav>
         <h1>Poradnik <span>dla sprzedających samodzielnie</span></h1>
-        <p>Sprzedajesz bez pośrednika? Podpowiadamy, jak przygotować ogłoszenie i jak uniknąć nachalnych telefonów od biur nieruchomości.</p>
+        <p>Sprzedajesz bez pośrednika? Prostym językiem: jakie są zasady, jak sprawdzić nieruchomość w internecie, ile zaoszczędzisz i jak uniknąć nachalnych telefonów od biur.</p>
       </div>
     </section>
-    <section class="wrap" style="padding:32px 0 8px">
-      ${listaArt(ARTYKULY)}
-    </section>
+    ${[...new Set(ARTYKULY.map((a) => a.seria))].reverse().map((se) => `<section class="wrap" style="padding:28px 0 8px">
+      <h2 class="naglowek" style="margin-top:0">${esc(se)}</h2>
+      ${listaArt(ARTYKULY.filter((a) => a.seria === se))}
+    </section>`).join("\n    ")}
     ${CTA}`,
   });
 }
 
 function artykul(a) {
   const sciezka = `/poradnik/${a.slug}/`;
-  const inne = ARTYKULY.filter((x) => x !== a);
+  const inne = [...ARTYKULY.filter((x) => x !== a && x.seria === a.seria), ...ARTYKULY.filter((x) => x.seria !== a.seria)].slice(0, 3);
   return strona({
     tytul: `${a.tytul} | Kingdom`,
     opis: a.opis,
@@ -398,7 +409,7 @@ function glowna() {
     ${CTA}
     <section class="wrap" style="padding-bottom:48px">
       <h2 class="naglowek">Sprzedajesz samodzielnie? Poradnik</h2>
-      ${listaArt(ARTYKULY.slice(0, 3))}
+      ${listaArt([...ARTYKULY.filter((a) => /^(czy-mozna|ile-zaoszczedzisz|jak-uniknac)/.test(a.slug))])}
     </section>`,
     skrypty: `<script src="/app.js" defer></script>`,
   });

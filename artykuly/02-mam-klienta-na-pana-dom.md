@@ -1,3 +1,4 @@
+seria: Telefony od biur – jak ich uniknąć
 tytul: „Mam klienta na Pana dom” – co naprawdę oznacza ten telefon z biura
 krotki: „Mam klienta na Pana dom” – co oznacza ten telefon
 opis: Agent dzwoni i mówi, że ma klienta na Twoją nieruchomość? Wyjaśniamy, o co zwykle chodzi, o co zapytać i jak odmówić, nie zamykając sobie drogi do sprzedaży.

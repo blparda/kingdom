@@ -1,3 +1,4 @@
+seria: Telefony od biur – jak ich uniknąć
 tytul: Sprzedaż domu bez pośrednika – jak napisać ogłoszenie, przy którym dzwonią kupujący, a nie biura
 krotki: Ogłoszenie sprzedaży bez pośrednika – poradnik
 opis: Praktyczny poradnik dla sprzedających samodzielnie: zdjęcia, tytuł, opis, cena i kontakt. Jak przyciągnąć kupujących i ograniczyć telefony od biur nieruchomości.
