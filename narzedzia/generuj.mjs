@@ -96,6 +96,10 @@ const miejscowosc = (o) => String(o.lokalizacja || "").split(",")[0].trim();
 // ---------- szablon ----------
 function strona({ tytul, opis, sciezka, obraz, tresc, jsonld = [], skrypty = "", robots = "" }) {
   const url = DOMENA + sciezka;
+  if (opis && opis.length > 160) {
+    const kropka = opis.slice(0, 160).search(/[.!?](?=[^.!?]*$)/);
+    opis = kropka > 90 ? opis.slice(0, kropka + 1) : opis.slice(0, 157).replace(/[\s,;:–-]+\S*$/, "") + "…";
+  }
   return `<!DOCTYPE html>
 <html lang="pl">
 <head>
@@ -162,11 +166,19 @@ ${tresc}
 `;
 }
 
+// mniejsza wersja zdjęcia (zdjecia/<id>/m/<n>.jpg), jeśli istnieje
+function mini(u) {
+  const m = /^\/zdjecia\/([^/]+)\/([^/]+)$/.exec(u || "");
+  if (!m) return u;
+  const alt = `/zdjecia/${m[1]}/m/${m[2]}`;
+  return fs.existsSync(path.join(ROOT, alt)) ? alt : u;
+}
+
 function karta(o) {
   const za = o.powierzchnia && o.cena ? `<small> · ${zlm2(o.cena, o.powierzchnia)}</small>` : "";
   const zdj = (o.zdjecia && o.zdjecia[0]) || "/assets/znak.png";
   return `<a class="karta" href="/oferty/${encodeURIComponent(o.id)}/" data-typ="${esc(o.typ)}">
-        <div class="foto"><img src="${esc(zdj)}" alt="${esc(o.tytul)}" loading="lazy">
+        <div class="foto"><img src="${esc(mini(zdj))}" alt="${esc(o.tytul)}" loading="lazy">
           <span class="znaczek">${esc(TYPY[o.typ] || o.typ)}</span>
           ${o.status ? `<span class="znaczek status">${esc(o.status)}</span>` : ""}
           ${o.prywatne ? `<span class="znaczek prywatne">Ogłoszenie prywatne</span>` : ""}
@@ -206,7 +218,7 @@ function okruszki(lista) {
 // ---------- strony ----------
 const FILTRY = `<div class="filtry" aria-label="Rodzaj nieruchomości">
         <button class="filtr aktywny" data-typ="">Wszystkie</button>
-        ${Object.entries(TYPY_MN).map(([k, v]) => `<button class="filtr" data-typ="${k}">${v}</button>`).join("\n        ")}
+        ${Object.entries(TYPY_MN).filter(([k]) => oferty.some((o) => o.typ === k)).map(([k, v]) => `<button class="filtr" data-typ="${k}">${v}</button>`).join("\n        ")}
       </div>`;
 
 // ---------- poradnik (artykuly/*.md) ----------
@@ -285,7 +297,7 @@ function artykul(a) {
   const sciezka = `/poradnik/${a.slug}/`;
   const inne = [...ARTYKULY.filter((x) => x !== a && x.seria === a.seria), ...ARTYKULY.filter((x) => x.seria !== a.seria)].slice(0, 3);
   return strona({
-    tytul: `${a.tytul} | Kingdom`,
+    tytul: `${a.krotki || a.tytul} | Kingdom`,
     opis: a.opis,
     sciezka,
     jsonld: [
@@ -520,14 +532,14 @@ function polityka() {
 function glowna() {
   const lokalne = OBSZARY.map((ob) => `<a href="/${ob.slug}/">${esc(ob.nazwa)}</a>`).join(" · ");
   return strona({
-    tytul: "Nieruchomości Piła, Wałcz, Chodzież, Złotów bez pośrednika – sprzedaj sam, bez prowizji | Kingdom",
+    tytul: "Nieruchomości Piła i okolice – sprzedaj sam, bez prowizji | Kingdom",
     opis: "Działki, domy i mieszkania na sprzedaż w Pile, Wałczu, Chodzieży, Złotowie, Trzciance i okolicach. Sprzedajesz sam? Dodaj ogłoszenie za darmo – bez umowy i bez prowizji.",
     sciezka: "/",
     jsonld: [ORG, { "@context": "https://schema.org", "@type": "WebSite", name: "Kingdom Nieruchomości", url: DOMENA + "/" }],
     tresc: `    <section class="hero">
       <div class="wrap">
         <h1>Nieruchomości Piła i okolice <span>– bez biur i bez prowizji</span></h1>
-        <p>Nie jesteśmy biurem nieruchomości. Jesteśmy po stronie ludzi, którzy sprzedają sami – w Pile, Wałczu, Chodzieży, Złotowie, Trzciance i okolicach. Publikujemy ogłoszenia za darmo, dajemy narzędzia i wiedzę, a do tego spokój od natrętnych telefonów z biur.</p>
+        <p>Nie jesteśmy biurem. Publikujemy ogłoszenia za darmo – bez umowy i bez prowizji – i pomagamy sprzedać samemu. Piła, Wałcz, Chodzież, Złotów, Trzcianka i okolice.</p>
         <p><a class="przycisk" style="display:inline-block;margin:6px 10px 0 0" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><a href="/manifest/" style="color:var(--zolty);font-weight:700">Przeczytaj nasz manifest →</a></p>
         <p class="lokalne">Oferty według miejscowości: ${lokalne}</p>
       </div>
@@ -617,7 +629,7 @@ function oferta(o) {
     ...(o.powierzchnia ? { floorSize: { "@type": "QuantitativeValue", value: o.powierzchnia, unitCode: "MTK" } } : {}),
   };
   return strona({
-    tytul: `${o.tytul} | Kingdom Nieruchomości`,
+    tytul: `${o.tytul} | Kingdom`,
     opis: opisMeta,
     sciezka,
     obraz: zdj[0],
@@ -628,7 +640,7 @@ function oferta(o) {
         <div>
           <div class="galeria">
             <img class="glowne" id="glowne" src="${esc(zdj[0])}" alt="${esc(o.tytul)} – zdjęcie 1">
-            ${zdj.length > 1 ? `<div class="miniatury">${zdj.map((z, i) => `<img src="${esc(z)}" class="${i ? "" : "wybrana"}" alt="${esc(o.tytul)} – zdjęcie ${i + 1}" loading="lazy">`).join("")}</div>` : ""}
+            ${zdj.length > 1 ? `<div class="miniatury">${zdj.map((z, i) => `<img src="${esc(mini(z))}" data-pelne="${esc(z)}" class="${i ? "" : "wybrana"}" alt="${esc(o.tytul)} – zdjęcie ${i + 1}" loading="lazy">`).join("")}</div>` : ""}
           </div>
           ${o.opis ? `<div class="tresc"><h2>Opis</h2>${esc(o.opis)}</div>` : ""}
         </div>
@@ -650,7 +662,7 @@ function oferta(o) {
     skrypty: `<script>
 document.querySelectorAll(".miniatury img").forEach(function (im) {
   im.addEventListener("click", function () {
-    document.getElementById("glowne").src = im.src;
+    document.getElementById("glowne").src = im.dataset.pelne || im.src;
     document.querySelectorAll(".miniatury img").forEach(function (x) { x.classList.toggle("wybrana", x === im); });
   });
 });
