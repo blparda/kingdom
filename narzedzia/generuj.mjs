@@ -106,6 +106,7 @@ function strona({ tytul, opis, sciezka, obraz, tresc, jsonld = [], skrypty = "",
       </a>
       <nav class="menu">
         <a href="/#oferty">Oferty</a>
+        <a href="/dodaj-ogloszenie/" class="menu-cta">Dodaj ogłoszenie</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
     </div>
@@ -124,6 +125,10 @@ ${tresc}
         <h2>Obszar działania</h2>
         <p>${OBSZARY.map((ob) => `<a href="/${ob.slug}/">Nieruchomości ${esc(ob.nazwa)}</a>`).join("<br>")}</p>
       </div>
+      <div>
+        <h2>Sprzedajesz?</h2>
+        <p><a href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><br><a href="/dodaj-ogloszenie/#zdjecia">Zdjęcia wnętrz i z drona</a><br><a href="/polityka-prywatnosci/">Polityka prywatności</a></p>
+      </div>
     </div>
     <p class="wrap copy">© ${new Date().getFullYear()} Kingdom Nieruchomości – nieruchomości Piła, Trzcianka, Kaczory i okolice</p>
   </footer>
@@ -140,6 +145,7 @@ function karta(o) {
         <div class="foto"><img src="${esc(zdj)}" alt="${esc(o.tytul)}" loading="lazy">
           <span class="znaczek">${esc(TYPY[o.typ] || o.typ)}</span>
           ${o.status ? `<span class="znaczek status">${esc(o.status)}</span>` : ""}
+          ${o.prywatne ? `<span class="znaczek prywatne">Ogłoszenie prywatne</span>` : ""}
         </div>
         <div class="opis">
           <h3>${esc(o.tytul)}</h3>
@@ -178,6 +184,77 @@ const FILTRY = `<div class="filtry" aria-label="Rodzaj nieruchomości">
         ${Object.entries(TYPY_MN).map(([k, v]) => `<button class="filtr" data-typ="${k}">${v}</button>`).join("\n        ")}
       </div>`;
 
+const CTA = `<section class="wrap cta">
+      <div>
+        <h2>Sprzedajesz dom, mieszkanie lub działkę w Pile i okolicy?</h2>
+        <p>Dodaj swoje ogłoszenie do naszej bazy – <strong>bezpłatnie</strong>. Wystarczy wkleić link do ogłoszenia z innego portalu, resztę zrobimy my.</p>
+      </div>
+      <a class="przycisk" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a>
+    </section>`;
+
+function dodaj() {
+  return strona({
+    tytul: "Dodaj ogłoszenie nieruchomości za darmo – Piła i okolice | Kingdom",
+    opis: "Sprzedajesz dom, mieszkanie lub działkę w Pile, Trzciance, Kaczorach lub okolicy? Wklej link do swojego ogłoszenia z OLX, Otodom lub innego portalu – opublikujemy je bezpłatnie.",
+    sciezka: "/dodaj-ogloszenie/",
+    jsonld: [ORG, okruszki([["Strona główna", "/"], ["Dodaj ogłoszenie", "/dodaj-ogloszenie/"]])],
+    tresc: `    <section class="hero hero-maly">
+      <div class="wrap">
+        <nav class="okruszki"><a href="/">Strona główna</a> › Dodaj ogłoszenie</nav>
+        <h1>Dodaj swoje ogłoszenie <span>– Piła i okolice</span></h1>
+        <p>Sprzedajesz dom, mieszkanie albo działkę? Dodaj ogłoszenie do naszej bazy nieruchomości z Piły, Trzcianki, Kaczor i okolic. <strong>Bez opłat za wystawienie.</strong></p>
+      </div>
+    </section>
+    <section class="wrap dodaj">
+      <ol class="kroki">
+        <li><strong>Wklej link</strong> do swojego ogłoszenia z OLX, Otodom, Gratki, Facebooka lub innego portalu.</li>
+        <li><strong>Potwierdź</strong>, że to Twoje ogłoszenie i zgadzasz się na jego publikację.</li>
+        <li><strong>Gotowe</strong> – przeniesiemy opis, parametry i zdjęcia i opublikujemy ogłoszenie, zwykle w ciągu 1–2 dni roboczych.</li>
+      </ol>
+      <div class="formularz">
+        <iframe data-tally-src="https://tally.so/embed/Vp0gDJ?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="1600" frameborder="0" marginheight="0" marginwidth="0" title="Dodaj swoje ogłoszenie – Piła i okolice"></iframe>
+        <noscript><p><a href="https://tally.so/r/Vp0gDJ">Otwórz formularz zgłoszenia</a></p></noscript>
+      </div>
+      <div class="info">
+        <h2>Zmiana, edycja lub usunięcie ogłoszenia</h2>
+        <p>Sprzedałeś nieruchomość, zmieniła się cena albo chcesz poprawić opis? Zadzwoń${tel ? ` <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}${firma.email ? ` lub napisz: <a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a>` : ""} – zmienimy lub zarchiwizujemy ogłoszenie.</p>
+        <h2 id="zdjecia">Potrzebujesz zdjęć nieruchomości z wnętrza lub z drona?</h2>
+        <p>Dobre zdjęcia sprzedają szybciej. Zrobimy profesjonalną sesję wnętrz i ujęcia z drona – <strong>koszt od 800 zł</strong>. Zaznacz to w formularzu albo zadzwoń${tel ? ` <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}.</p>
+        <p class="maly">Ogłoszenia sprawdzamy przed publikacją i możemy odmówić publikacji ogłoszenia niezgodnego z prawem, nieaktualnego lub spoza naszego obszaru. Szczegóły: <a href="/polityka-prywatnosci/">polityka prywatności</a>.</p>
+      </div>
+    </section>`,
+    skrypty: `<script>
+var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc})};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}
+</script>`,
+  });
+}
+
+function polityka() {
+  const kont = [tel ? `tel. <a href="tel:${tel}">${esc(firma.telefon)}</a>` : "", firma.email ? `e-mail <a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a>` : ""].filter(Boolean).join(", ");
+  return strona({
+    tytul: "Polityka prywatności | Kingdom Nieruchomości",
+    opis: "Informacja o przetwarzaniu danych osobowych przez Kingdom Nieruchomości.",
+    sciezka: "/polityka-prywatnosci/",
+    tresc: `    <section class="wrap tekst">
+      <nav class="okruszki"><a href="/">Strona główna</a> › Polityka prywatności</nav>
+      <h1>Polityka prywatności</h1>
+      <h2>Administrator danych</h2>
+      <p>Administratorem danych osobowych jest ${esc(firma.administrator || firma.nazwa)}${firma.adres ? `, ${esc(firma.adres)}` : ""}. Kontakt: ${kont}.</p>
+      <h2>Jakie dane i w jakim celu</h2>
+      <p>Gdy dodajesz ogłoszenie przez formularz, przetwarzamy podane przez Ciebie dane (imię i nazwisko, telefon, e-mail, link do ogłoszenia i jego treść), aby: sprawdzić i opublikować ogłoszenie, kontaktować się w jego sprawie, a jeśli o to poprosisz – przygotować wycenę sesji zdjęciowej. Podstawą jest Twoja zgoda oraz działania na Twoje żądanie (art. 6 ust. 1 lit. a i b RODO).</p>
+      <p>Numer telefonu publikujemy przy ogłoszeniu tylko wtedy, gdy wybierzesz taką opcję w formularzu.</p>
+      <h2>Jak długo</h2>
+      <p>Dane przechowujemy przez czas publikacji ogłoszenia, a po jego zakończeniu nie dłużej niż 12 miesięcy, chyba że wcześniej poprosisz o ich usunięcie.</p>
+      <h2>Komu przekazujemy dane</h2>
+      <p>Formularz działa w serwisie Tally (Tally BV, Belgia), a strona jest hostowana przez Cloudflare. Firmy te przetwarzają dane w naszym imieniu. Nie sprzedajemy danych innym podmiotom.</p>
+      <h2>Twoje prawa</h2>
+      <p>Masz prawo dostępu do danych, ich poprawienia, usunięcia, ograniczenia przetwarzania, przeniesienia oraz wycofania zgody w dowolnym momencie (bez wpływu na wcześniejsze przetwarzanie). Wystarczy kontakt telefoniczny lub mailowy. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.</p>
+      <h2>Pliki cookies</h2>
+      <p>Strona nie używa własnych plików cookies do śledzenia ani reklam. Formularz Tally może używać plików niezbędnych do jego działania.</p>
+    </section>`,
+  });
+}
+
 function glowna() {
   const lokalne = OBSZARY.map((ob) => `<a href="/${ob.slug}/">${esc(ob.nazwa)}</a>`).join(" · ");
   return strona({
@@ -196,7 +273,8 @@ function glowna() {
       <h2 class="sr">Aktualne oferty</h2>
       ${FILTRY}
       ${siatka(oferty, "Nowe oferty pojawią się wkrótce. Zapraszamy do kontaktu!")}
-    </section>`,
+    </section>
+    ${CTA}`,
     skrypty: `<script src="/app.js" defer></script>`,
   });
 }
@@ -222,8 +300,22 @@ function lokalna(ob) {
       <h2 class="naglowek">Oferty ${esc(ob.miejscownik)} i okolicy</h2>
       ${siatka(tu, `Obecnie nie mamy ofert ${esc(ob.miejscownik)}. Chcesz sprzedać nieruchomość w tej okolicy? Zadzwoń${tel ? `: <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}.`)}
       <p class="dopisek">Zobacz też: ${inne} oraz <a href="/">wszystkie oferty</a>.</p>
-    </section>`,
+    </section>
+    ${CTA}`,
   });
+}
+
+// ogłoszenia prywatne: "prywatne": true, opcjonalnie "kontakt": { "imie": "...", "telefon": "..." }
+function kontakt(o) {
+  const k = o.prywatne && o.kontakt && o.kontakt.telefon;
+  if (k) {
+    const t = String(o.kontakt.telefon).replace(/\s/g, "");
+    return `<a class="przycisk" href="tel:${esc(t)}">Zadzwoń do sprzedającego: ${esc(o.kontakt.telefon)}</a>
+          ${o.kontakt.imie ? `<p class="maly">Sprzedający: ${esc(o.kontakt.imie)}</p>` : ""}
+          <p class="maly">Ogłoszenie dodane bezpłatnie przez właściciela.</p>`;
+  }
+  const b = tel ? `<a class="przycisk" href="tel:${tel}">Zadzwoń: ${esc(firma.telefon)}</a>` : `<a class="przycisk" href="#kontakt">Zapytaj o ofertę</a>`;
+  return o.prywatne ? b + `\n          <p class="maly">Ogłoszenie prywatne – kontakt ze sprzedającym przez Kingdom Nieruchomości.</p>` : b;
 }
 
 function oferta(o) {
@@ -247,7 +339,7 @@ function oferta(o) {
     "@context": "https://schema.org", "@type": "RealEstateListing",
     name: o.tytul, url: DOMENA + sciezka, description: krotko(o.opis, 500), image: zdj.map(abs),
     ...(o.data ? { datePosted: o.data } : {}),
-    offers: { "@type": "Offer", price: o.cena, priceCurrency: "PLN", availability: "https://schema.org/InStock", seller: { "@id": DOMENA + "/#biuro" } },
+    offers: { "@type": "Offer", price: o.cena, priceCurrency: "PLN", availability: "https://schema.org/InStock", ...(o.prywatne ? {} : { seller: { "@id": DOMENA + "/#biuro" } }) },
     contentLocation: { "@type": "Place", name: o.lokalizacja, address: { "@type": "PostalAddress", addressLocality: miejscowosc(o), addressRegion: "wielkopolskie", addressCountry: "PL" } },
     ...(o.powierzchnia ? { floorSize: { "@type": "QuantitativeValue", value: o.powierzchnia, unitCode: "MTK" } } : {}),
   };
@@ -268,11 +360,11 @@ function oferta(o) {
           ${o.opis ? `<div class="tresc"><h2>Opis</h2>${esc(o.opis)}</div>` : ""}
         </div>
         <aside class="panel">
-          <span class="znaczek" style="position:static">${esc(TYPY[o.typ] || o.typ)}</span>
+          <span class="znaczek" style="position:static">${esc(TYPY[o.typ] || o.typ)}</span>${o.prywatne ? ` <span class="znaczek prywatne" style="position:static">Ogłoszenie prywatne</span>` : ""}
           <h1>${esc(o.tytul)}</h1>
           <div class="cena">${zl(o.cena)}</div>
           <table class="tabela">${wiersze.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("")}</table>
-          ${tel ? `<a class="przycisk" href="tel:${tel}">Zadzwoń: ${esc(firma.telefon)}</a>` : `<a class="przycisk" href="#kontakt">Zapytaj o ofertę</a>`}
+          ${kontakt(o)}
           ${linki}
         </aside>
       </div>
@@ -298,12 +390,14 @@ for (const f of fs.readdirSync(ROOT)) if (!POMIN.has(f) && !f.startsWith(".")) f
 const zapisz = (p, html) => { const f = path.join(DIST, p); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 zapisz("index.html", glowna());
 for (const ob of OBSZARY) zapisz(`${ob.slug}/index.html`, lokalna(ob));
+zapisz("dodaj-ogloszenie/index.html", dodaj());
+zapisz("polityka-prywatnosci/index.html", polityka());
 for (const o of oferty) zapisz(`oferty/${o.id}/index.html`, oferta(o));
 zapisz("404.html", strona({ tytul: "Nie znaleziono strony | Kingdom Nieruchomości", opis: "Nie znaleziono strony.", sciezka: "/404", robots: "noindex",
   tresc: `    <section class="wrap" style="padding:60px 0"><h1>Nie znaleziono strony</h1><p>Ta oferta mogła zostać już sprzedana. <a href="/">Zobacz aktualne oferty</a>.</p></section>` }));
 
 const dzis = new Date().toISOString().slice(0, 10);
-const adresy = ["/", ...OBSZARY.map((ob) => `/${ob.slug}/`), ...oferty.map((o) => `/oferty/${encodeURIComponent(o.id)}/`)];
+const adresy = ["/", "/dodaj-ogloszenie/", ...OBSZARY.map((ob) => `/${ob.slug}/`), ...oferty.map((o) => `/oferty/${encodeURIComponent(o.id)}/`)];
 zapisz("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${adresy.map((u) => `  <url><loc>${DOMENA}${u}</loc><lastmod>${dzis}</lastmod></url>`).join("\n")}

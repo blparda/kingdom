@@ -56,3 +56,14 @@ W `assets/`: `logo-jasny.png` (białe litery, na ciemne tło), `logo-ciemny.png`
 `/logo/` (np. kingdom-nieruchomosci.pl/logo) – nie jest podlinkowane na stronie głównej i nie jest indeksowane.
 Przeciągasz zdjęcia, logo dodaje się w wybranym rogu, pobierasz pojedynczo albo wszystkie jako ZIP.
 Wszystko działa w przeglądarce – zdjęcia nie są nigdzie wysyłane.
+
+## Ogłoszenia prywatne (formularz „Dodaj ogłoszenie”)
+
+Strona `/dodaj-ogloszenie/` osadza formularz Tally (https://tally.so/r/Vp0gDJ). Zgłoszenia sprawdzamy ręcznie i dodajemy do `oferty.json` jak zwykłą ofertę, z polami:
+
+```json
+"prywatne": true,
+"kontakt": { "imie": "Jan", "telefon": "600 000 000" }
+```
+
+`kontakt` dodajemy tylko, gdy właściciel wybrał „Pokażcie mój numer”; bez niego przy ofercie jest telefon biura. Edycje i usunięcia – na telefon / e-mail (usunięcie = `"ukryta": true` lub skasowanie wpisu).
