@@ -66,4 +66,4 @@ Strona `/dodaj-ogloszenie/` osadza formularz Tally (https://tally.so/r/Vp0gDJ). 
 "kontakt": { "imie": "Jan", "telefon": "600 000 000" }
 ```
 
-`kontakt` dodajemy tylko, gdy właściciel wybrał „Pokażcie mój numer”; bez niego przy ofercie jest telefon biura. Edycje i usunięcia – na telefon / e-mail (usunięcie = `"ukryta": true` lub skasowanie wpisu).
+`kontakt` dodajemy tylko, gdy właściciel wybrał „Pokażcie mój numer”; bez niego przy ofercie jest przycisk e-mail do Kingdom. Edycje i usunięcia – tylko e-mailem (usunięcie = `"ukryta": true` lub skasowanie wpisu).

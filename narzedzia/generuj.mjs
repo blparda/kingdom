@@ -33,7 +33,7 @@ const OBSZARY = [
     slug: "nieruchomosci-trzcianka", nazwa: "Trzcianka", miejscownik: "w Trzciance", slowa: ["trzcianka", "trzciance", "czarnkowsko-trzcianecki"],
     tekst: [
       "Nieruchomości w Trzciance i gminie Trzcianka: działki budowlane i rolne, domy i mieszkania. Kingdom Nieruchomości działa lokalnie w powiecie czarnkowsko-trzcianeckim.",
-      "Obsługujemy samą Trzciankę oraz okoliczne miejscowości gminy, m.in. Runowo, Siedlisko czy Straduń. Jeśli chcesz sprzedać działkę lub dom w tej okolicy – zadzwoń, wycenimy i przygotujemy ogłoszenie.",
+      "Obsługujemy samą Trzciankę oraz okoliczne miejscowości gminy, m.in. Runowo, Siedlisko czy Straduń. Sprzedajesz działkę lub dom w tej okolicy? Dodaj ogłoszenie za darmo – bez umowy i bez prowizji.",
     ],
   },
   {
@@ -143,7 +143,7 @@ ${tresc}
       <img src="/assets/logo-jasny.png" alt="Kingdom Nieruchomości" width="200" height="65" loading="lazy">
       <div>
         <h2>Kontakt</h2>
-        <p>${tel ? `tel. <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}${firma.email ? `<br><a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a>` : ""}${firma.adres ? `<br>${esc(firma.adres)}` : ""}${firma.facebook ? `<br><a href="${esc(firma.facebook)}" rel="noopener">Facebook</a>` : ""}</p>
+        <p>${tel ? `tel. <a href="tel:${tel}">${esc(firma.telefon)}</a><br>` : ""}${firma.email ? `<a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a>` : ""}${firma.adres ? `<br>${esc(firma.adres)}` : ""}${firma.facebook ? `<br><a href="${esc(firma.facebook)}" rel="noopener">Facebook</a>` : ""}</p>
       </div>
       <div>
         <h2>Obszar działania</h2>
@@ -373,7 +373,7 @@ function usluga() {
         <h2>Ile możesz zaoszczędzić</h2>
         <p>Prowizja biura to zwykle 2–3% ceny plus VAT. Przy domu za 800 000 zł to nawet <strong>29 520 zł</strong>, przy 1 500 000 zł – ponad <strong>55 000 zł</strong>. <a href="/poradnik/ile-zaoszczedzisz-sprzedajac-bez-posrednika/">Zobacz tabelę</a>.</p>
         <h2 id="zdjecia">Zdjęcia wnętrz i z drona – od 800 zł</h2>
-        <p>Dobre zdjęcia sprzedają szybciej. Jeśli chcesz, zrobimy profesjonalną sesję wnętrz i ujęcia z drona z zaznaczonymi granicami działki. Zaznacz to w <a href="/dodaj-ogloszenie/">formularzu</a> albo zadzwoń${tel ? `: <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}.</p>
+        <p>Dobre zdjęcia sprzedają szybciej. Jeśli chcesz, zrobimy profesjonalną sesję wnętrz i ujęcia z drona z zaznaczonymi granicami działki. Zaznacz to w <a href="/dodaj-ogloszenie/">formularzu</a> albo napisz: ${firma.email ? `<a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a>` : ""}.</p>
         <h2>Najczęstsze pytania</h2>
         ${FAQ.map(([q, a]) => `<details class="faq"><summary>${esc(q)}</summary><p>${esc(a).replace("ogloszenia@kingdom-nieruchomosci.pl", '<a href="mailto:ogloszenia@kingdom-nieruchomosci.pl">ogloszenia@kingdom-nieruchomosci.pl</a>')}</p></details>`).join("\n        ")}
       </div>
@@ -480,7 +480,7 @@ function dodaj() {
         <h2>Zmiana, edycja lub usunięcie ogłoszenia</h2>
         <p>Sprzedałeś nieruchomość, zmieniła się cena albo chcesz poprawić opis? Napisz na <a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a> z adresu podanego w zgłoszeniu – zmienimy lub zarchiwizujemy ogłoszenie.</p>
         <h2 id="zdjecia">Potrzebujesz zdjęć nieruchomości z wnętrza lub z drona?</h2>
-        <p>Dobre zdjęcia sprzedają szybciej. Zrobimy profesjonalną sesję wnętrz i ujęcia z drona – <strong>koszt od 800 zł</strong>. Zaznacz to w formularzu albo zadzwoń${tel ? ` <a href="tel:${tel}">${esc(firma.telefon)}</a>` : ""}.</p>
+        <p>Dobre zdjęcia sprzedają szybciej. Zrobimy profesjonalną sesję wnętrz i ujęcia z drona – <strong>koszt od 800 zł</strong>. Zaznacz to w formularzu albo napisz: ${firma.email ? `<a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a>` : ""}.</p>
         <p class="maly">Ogłoszenia sprawdzamy przed publikacją i możemy odmówić publikacji ogłoszenia niezgodnego z prawem, nieaktualnego lub spoza naszego obszaru. Szczegóły: <a href="/polityka-prywatnosci/">polityka prywatności</a>.</p>
         <p class="maly" style="margin-top:12px">Pierwszy raz sprzedajesz sam? Zajrzyj do <a href="/poradnik/">poradnika</a> albo przeczytaj, <a href="/sprzedaj-bez-posrednika/">na czym polega nasza usługa</a>.</p>
       </div>
@@ -521,7 +521,7 @@ function glowna() {
   const lokalne = OBSZARY.map((ob) => `<a href="/${ob.slug}/">${esc(ob.nazwa)}</a>`).join(" · ");
   return strona({
     tytul: "Nieruchomości Piła, Wałcz, Chodzież, Złotów bez pośrednika – sprzedaj sam, bez prowizji | Kingdom",
-    opis: "Działki, domy i mieszkania na sprzedaż w Pile, Wałczu, Chodzieży, Złotowie, Trzciance i okolicach. Sprzedajesz sam? Dodaj ogłoszenie za darmo – bez umowy i bez prowizji. Tel. " + (firma.telefon || ""),
+    opis: "Działki, domy i mieszkania na sprzedaż w Pile, Wałczu, Chodzieży, Złotowie, Trzciance i okolicach. Sprzedajesz sam? Dodaj ogłoszenie za darmo – bez umowy i bez prowizji.",
     sciezka: "/",
     jsonld: [ORG, { "@context": "https://schema.org", "@type": "WebSite", name: "Kingdom Nieruchomości", url: DOMENA + "/" }],
     tresc: `    <section class="hero">
@@ -587,7 +587,7 @@ function kontakt(o) {
           ${o.kontakt.imie ? `<p class="maly">Sprzedający: ${esc(o.kontakt.imie)}</p>` : ""}
           <p class="maly">Ogłoszenie dodane bezpłatnie przez właściciela.</p>`;
   }
-  const b = tel ? `<a class="przycisk" href="tel:${tel}">Zadzwoń: ${esc(firma.telefon)}</a>` : `<a class="przycisk" href="#kontakt">Zapytaj o ofertę</a>`;
+  const b = tel ? `<a class="przycisk" href="tel:${tel}">Zadzwoń: ${esc(firma.telefon)}</a>` : firma.email ? `<a class="przycisk" href="mailto:${esc(firma.email)}?subject=${encodeURIComponent("Pytanie o ofertę: " + (o.tytul || o.id))}">Napisz w sprawie oferty</a>` : `<a class="przycisk" href="#kontakt">Zapytaj o ofertę</a>`;
   return o.prywatne ? b + `\n          <p class="maly">Ogłoszenie prywatne – kupujesz bezpośrednio od właściciela, <strong>bez prowizji</strong>. Kontakt ze sprzedającym przez Kingdom Nieruchomości.</p>` : b;
 }
 
