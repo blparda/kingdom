@@ -226,3 +226,10 @@ a { color: inherit; }
 .podpisy span { flex: 1; border-top: 1px solid #333; text-align: center; padding-top: 6px; font-size: .9rem; }
 @media (max-width: 820px) { .kalk { grid-template-columns: 1fr; } .kalk-wynik { position: static; } }
 @media (max-width: 1000px) { .menu a.m-strefa { display: none; } }
+.manifest .art-tresc { font-size: 1.12rem; }
+.manifest .art-tresc h2 { font-size: 1.6rem; }
+.manifest .art-tresc ul { padding-left: 1.2em; }
+.manifest-hero h1 { max-width: 22ch; }
+.winwin { background: #2b2b33; border-left: 4px solid var(--zolty); border-radius: 0 10px 10px 0; padding: 12px 14px; color: #e6e6ea; margin-top: 10px; line-height: 1.5; }
+.winwin:empty { display: none; }
+.winwin b { color: var(--zolty); }

@@ -27,7 +27,7 @@ Stawki są przykładowe. Każde biuro ustala je samo, czasem jest to kwota minim
 
 ## Kupujący też często płaci prowizję
 
-W wielu biurach prowizję płaci **także kupujący**. Dla niego to dodatkowe 2–3% ceny. Co to oznacza dla Ciebie? Kiedy sprzedajesz bez pośrednika, kupujący oszczędza tę kwotę. Możesz więc:
+W wielu biurach prowizję płaci **także kupujący**. Dla niego to dodatkowe 2–3% ceny. Co to oznacza dla Ciebie? Kiedy sprzedajesz bez pośrednika, kupujący oszczędza tę kwotę. Razem z Twoją prowizją biuro może wziąć od jednej transakcji nawet 5–6% ceny – policzyliśmy to w artykule [Prowizja od obu stron – ile naprawdę bierze biuro](/poradnik/prowizja-od-kupujacego-i-sprzedajacego/). Możesz więc:
 
 - trzymać się swojej ceny, bo i tak jesteś tańszy w całkowitym koszcie dla kupującego,
 - albo dać mały rabat i nadal mieć więcej niż po sprzedaży przez biuro.

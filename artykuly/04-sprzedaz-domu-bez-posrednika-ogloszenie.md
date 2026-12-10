@@ -48,7 +48,7 @@ Sprawdź ceny podobnych nieruchomości w okolicy, najlepiej tych, które faktycz
 
 - Podaj godziny, w których odbierasz telefon.
 - Zaproponuj stałe terminy oglądania, np. sobota 10–14.
-- Dopisek „biura proszę nie dzwonić” możesz dodać, ale nie licz, że wystarczy. Lepiej działa logo biura na zdjęciach, bo agenci widzą je od razu na liście ogłoszeń.
+- Dopisek „biura proszę nie dzwonić” możesz dodać, ale nie licz, że wystarczy. Lepiej działa logo Kingdom na zdjęciach, bo agenci widzą je od razu na liście ogłoszeń i uznają, że ogłoszeniem ktoś już się zajmuje.
 
 ## 6. Wystaw ogłoszenie w kilku miejscach
 

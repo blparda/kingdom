@@ -42,11 +42,11 @@ Nie ma nic złego w pracy z biurem, jeśli tego chcesz. Ważne, żeby to była T
 
 Albo krócej:
 
-> Ogłoszenie jest już opublikowane w Kingdom Nieruchomości, nie szukam kolejnego biura. Dziękuję.
+> Ogłoszenie jest już opublikowane w Kingdom Nieruchomości, sprzedaję sam i nie potrzebuję biura. Dziękuję.
 
 ## Jak sprawić, żeby takich telefonów było mniej
 
-Agenci dzwonią głównie do ogłoszeń, które wyglądają na prywatne i „wolne”. Jeśli na zdjęciach widać logo biura, większość z nich uzna, że oferta jest już obsługiwana, i nie zadzwoni.
+Agenci dzwonią głównie do ogłoszeń, które wyglądają na prywatne i „wolne”. Jeśli na zdjęciach widać logo Kingdom, większość z nich uzna, że oferta jest już obsługiwana, i nie zadzwoni.
 
 W Kingdom Nieruchomości możesz:
 

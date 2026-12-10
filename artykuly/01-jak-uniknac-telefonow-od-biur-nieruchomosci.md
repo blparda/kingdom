@@ -6,7 +6,11 @@ data: 2026-12-10
 ---
 Wystawiasz ogłoszenie sprzedaży domu, mieszkania albo działki. Bez pośrednika, bo nie chcesz płacić prowizji i wolisz sam rozmawiać z kupującymi. Mija godzina i dzwoni pierwszy telefon. Ale nie od kupującego, tylko z biura nieruchomości. Potem drugi, trzeci, a przez następne tygodnie po kilka dziennie.
 
-Jeśli to znasz, nie jesteś sam. To jedna z najczęstszych skarg osób, które sprzedają nieruchomość samodzielnie. W tym artykule wyjaśniamy, skąd biorą się te telefony, co pomaga tylko trochę i co pomaga naprawdę.
+Jeśli to znasz, nie jesteś sam. To jedna z najczęstszych skarg osób, które sprzedają nieruchomość samodzielnie.
+
+**Wiemy, że to wkurza. Nas też.** Dlatego powstał Kingdom: nie jesteśmy biurem, nie chcemy Twojej prowizji i nie będziemy do Ciebie wydzwaniać. Chcemy, żebyś sprzedał sam, spokojnie i za swoje pieniądze. Przeczytaj [nasz manifest](/manifest/).
+
+W tym artykule wyjaśniamy, skąd biorą się te telefony, co pomaga tylko trochę i co pomaga naprawdę.
 
 ## Dlaczego biura dzwonią do prywatnych sprzedających
 
@@ -30,9 +34,9 @@ Nie każdy agent jest nachalny i nie każdy telefon to strata czasu. Problem pol
 
 ## Co działa najlepiej: ogłoszenie, które nie wygląda na „do wzięcia”
 
-Agenci szukają ogłoszeń, które **nie są jeszcze obsługiwane przez żadne biuro**. Jeśli na pierwszy rzut oka widać, że ogłoszenie jest już związane z biurem nieruchomości, większość z nich po prostu przewija dalej. Po co dzwonić, skoro ktoś już tę nieruchomość prowadzi?
+Agenci szukają ogłoszeń, które **nie są jeszcze obsługiwane przez żadne biuro**. Jeśli na pierwszy rzut oka widać, że ogłoszeniem ktoś już się zajmuje, większość z nich po prostu przewija dalej. Po co dzwonić, skoro ktoś już tę nieruchomość prowadzi?
 
-Najprostszy sygnał to **logo biura na zdjęciach**. Agent przeglądający dziesiątki ogłoszeń dziennie patrzy przede wszystkim na zdjęcia. Logo w rogu zdjęcia mówi mu: „tu nie ma czego szukać”.
+Najprostszy sygnał to **logo na zdjęciach**. Agent przeglądający dziesiątki ogłoszeń dziennie patrzy przede wszystkim na zdjęcia. Logo w rogu zdjęcia mówi mu: „tu nie ma czego szukać”.
 
 I tu wchodzi Kingdom Nieruchomości.
 
@@ -44,7 +48,7 @@ I tu wchodzi Kingdom Nieruchomości.
 
 Logo nie wprowadza nikogo w błąd: Twoje ogłoszenie naprawdę jest opublikowane w Kingdom Nieruchomości. Kontakt do Ciebie zostaje bez zmian, kupujący dzwonią bezpośrednio do Ciebie, a Ty sam decydujesz, z kim i na jakich warunkach sprzedajesz.
 
-**Nie pobieramy prowizji i niczego nie musisz z nami podpisywać.** Jeśli kiedyś zechcesz skorzystać z pomocy biura, to Twoja decyzja. Ale nie musisz.
+**Nie pobieramy prowizji i niczego nie musisz z nami podpisywać.** Nie jesteśmy biurem – jesteśmy po Twojej stronie.
 
 ## Kilka uczciwych zastrzeżeń
 
@@ -56,7 +60,7 @@ Logo nie wprowadza nikogo w błąd: Twoje ogłoszenie naprawdę jest opublikowan
 
 Wystarczy krótko i uprzejmie:
 
-> Dziękuję, ogłoszenie jest już opublikowane w Kingdom Nieruchomości i nie szukam kolejnego biura. Jeśli ma Pan kupującego, zapraszam z nim na oglądanie na zwykłych zasadach.
+> Dziękuję, ogłoszenie jest już opublikowane w Kingdom Nieruchomości i sprzedaję sam, bez biura. Jeśli ma Pan kupującego, zapraszam z nim na oglądanie na zwykłych zasadach.
 
 Takie zdanie zamyka rozmowę bez kłótni, a jednocześnie nie odcina Cię od agenta, który rzeczywiście ma klienta.
 

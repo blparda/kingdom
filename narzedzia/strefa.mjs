@@ -53,7 +53,7 @@ export function strefa(h) {
       tytul: "Kalkulator prowizji biura nieruchomości – ile zaoszczędzisz bez pośrednika | Kingdom",
       opis, sciezka: s,
       jsonld: ld(s, "Kalkulator prowizji", [app(s, "Kalkulator prowizji biura nieruchomości", opis)]),
-      tresc: `${naglowek(s, "Kalkulator prowizji", 'Kalkulator prowizji <span>– ile zaoszczędzisz bez pośrednika</span>', "Wpisz cenę nieruchomości i stawkę prowizji. Zobaczysz, ile kosztuje biuro – Ciebie i kupującego.")}
+      tresc: `${naglowek(s, "Kalkulator prowizji", 'Kalkulator prowizji <span>– ile zaoszczędzisz bez pośrednika</span>', "Zobacz, ile biuro zarobiłoby na Twojej nieruchomości – od Ciebie i od kupującego. A potem zatrzymaj te pieniądze.")}
     <section class="wrap kalk">
       <div class="kalk-pola">
         <label>Cena nieruchomości (zł)<input type="text" inputmode="numeric" id="cena" value="500 000"></label>
@@ -69,6 +69,7 @@ export function strefa(h) {
         <p>Zostaje u Ciebie po odjęciu kosztów sprzedaży samodzielnej</p>
         <div class="duza zolta" id="wZysk">–</div>
         <p id="wKup"></p>
+        <div id="winwin" class="winwin"></div>
         <a class="przycisk" href="/dodaj-ogloszenie/">Sprzedaj sam – dodaj ogłoszenie za darmo</a>
         <p class="maly">Stawki są orientacyjne – każde biuro ustala je samo. Kalkulator działa w Twojej przeglądarce i nigdzie nie wysyła danych.</p>
       </div>
@@ -77,7 +78,8 @@ export function strefa(h) {
       <div class="art-tresc">
         <h2>Ile wynosi prowizja biura nieruchomości?</h2>
         <p>Najczęściej 2–3% ceny sprzedaży, do tego 23% VAT. Część biur pobiera prowizję od obu stron transakcji, a niektóre mają kwotę minimalną. Przy mieszkaniu za 500 000 zł prowizja 3% z VAT to 18 450 zł.</p>
-        <p>Więcej przykładów i tabelę znajdziesz w artykule <a href="/poradnik/ile-zaoszczedzisz-sprzedajac-bez-posrednika/">Ile zaoszczędzisz, sprzedając bez pośrednika</a>.</p>
+        <p>Wiele biur bierze prowizję od obu stron. Przy mieszkaniu za 500 000 zł to razem nawet 36 900 zł. Policzyliśmy to w artykule <a href="/poradnik/prowizja-od-kupujacego-i-sprzedajacego/">Prowizja od obu stron – ile naprawdę bierze biuro</a>. Uważamy, że to za dużo – <a href="/manifest/">przeczytaj nasz manifest</a>.</p>
+        <p>Więcej przykładów: <a href="/poradnik/ile-zaoszczedzisz-sprzedajac-bez-posrednika/">Ile zaoszczędzisz, sprzedając bez pośrednika</a>.</p>
       </div>
     </section>
     ${strefaDol(s)}`,
@@ -92,7 +94,12 @@ export function strefa(h) {
     $("kupL").style.display=$("kup").checked?"":"none";
     var prow=c*p/100*v, zysk=prow-num($("koszt").value);
     $("wProw").textContent=zl(prow); $("wZysk").textContent=zl(Math.max(0,zysk));
-    $("wKup").innerHTML=$("kup").checked?"Kupujący zaoszczędzi dodatkowo <b>"+zl(c*k/100*v)+"</b>, bo nie zapłaci prowizji. To mocny argument w negocjacjach.":"";
+    var pk=c*k/100*v;
+    $("wKup").innerHTML=$("kup").checked?"Kupujący zapłaciłby biuru kolejne <b>"+zl(pk)+"</b>. Razem biuro wzięłoby z tej transakcji <b>"+zl(prow+pk)+"</b>.":"";
+    if($("kup").checked&&c>0){
+      var nowa=Math.round((c-pk/2)/1000)*1000;
+      $("winwin").innerHTML="<b>Propozycja dla obu stron:</b> obniż cenę do <b>"+zl(nowa)+"</b>. Ty dostaniesz o <b>"+zl(nowa-(c-prow))+"</b> więcej niż przez biuro, a kupujący zapłaci o <b>"+zl(c+pk-nowa)+"</b> mniej. Traci tylko pośrednik.";
+    } else $("winwin").innerHTML="";
   }
   ["cena","proc","kproc","vat","kup","koszt"].forEach(function(i){$(i).addEventListener("input",licz);$(i).addEventListener("change",licz)});
   $("cena").addEventListener("blur",function(){this.value=num(this.value).toLocaleString("pl-PL")});
