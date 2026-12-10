@@ -1,6 +1,0 @@
-<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Kingdom – grafika</title>
-<style>html,body{margin:0;height:100%;background:#1c1c22;overflow:hidden;font-family:system-ui}img{width:100vw;height:100vh;object-fit:contain;display:block}#s{position:fixed;left:10px;top:10px;color:#ffd42a;font-size:20px}</style></head>
-<body><div id="s">kliknij, aby skopiować</div><img id="g"><script>
-const n=location.hash.slice(1);document.getElementById('g').src=n+'.png';
-document.body.addEventListener('click',async()=>{const s=document.getElementById('s');try{const b=await fetch(n+'.png').then(r=>r.blob());await navigator.clipboard.write([new ClipboardItem({'image/png':b})]);s.textContent='SKOPIOWANO '+n}catch(e){s.textContent='BŁĄD '+e.message}});
-</script></body></html>
