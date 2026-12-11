@@ -57,4 +57,4 @@ Od czego zacząć:
 - [Sprzedaż krok po kroku](/poradnik/sprzedaz-nieruchomosci-krok-po-kroku/)
 - [Jak wypromować ogłoszenie lepiej niż agent](/poradnik/jak-wypromowac-ogloszenie-lepiej-niz-agent/)
 
-Sprzedajesz w Pile i okolicy? [Dodaj ogłoszenie do Kingdom Nieruchomości za darmo](/dodaj-ogloszenie/) – bez umowy i bez prowizji.
+Sprzedajesz w Wielkopolsce lub okolicy? [Dodaj ogłoszenie do Kingdom Nieruchomości za darmo](/dodaj-ogloszenie/) – bez umowy i bez prowizji.

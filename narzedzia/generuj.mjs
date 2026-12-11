@@ -24,6 +24,13 @@ const PORTALE = { olx: "OLX", otodom: "Otodom", gratka: "Gratka", morizon: "Mori
 // Strony lokalne. "slowa" – po czym rozpoznajemy, że oferta należy do obszaru (szukane w lokalizacji, tytule i parametrach).
 const OBSZARY = [
   {
+    slug: "nieruchomosci-poznan", nazwa: "Poznań", miejscownik: "w Poznaniu", slowa: ["poznań", "poznaniu", "poznański", "poznańskim"],
+    tekst: [
+      "Mieszkania, domy i działki w Poznaniu i powiecie poznańskim – od właścicieli, bez biur i bez prowizji. Kingdom Nieruchomości nie jest biurem: publikujemy za darmo ogłoszenia osób, które sprzedają same.",
+      "Sprzedajesz mieszkanie na Jeżycach, Grunwaldzie, Wildzie, Ratajach albo dom w Swarzędzu, Luboniu, Komornikach czy Suchym Lesie? Dodaj ogłoszenie za darmo – wklej link z innego portalu albo dodaj pełne ogłoszenie ze zdjęciami. Bez umowy, bez wyłączności i bez telefonów z biur.",
+    ],
+  },
+  {
     slug: "nieruchomosci-pila", nazwa: "Piła", miejscownik: "w Pile", slowa: ["piła", "pile", "pow. pilski", "powiat pilski"],
     tekst: [
       "Szukasz działki, domu albo mieszkania w Pile lub w okolicy? Kingdom Nieruchomości to lokalny serwis, który pomaga sprzedawać bez pośredników i bez prowizji – i zna rynek Piły oraz powiatu pilskiego od środka.",
@@ -119,7 +126,7 @@ function strona({ tytul, opis, sciezka, obraz, tresc, jsonld = [], skrypty = "",
   <meta property="og:image" content="${esc(abs(obraz || "/assets/logo-ciemny.png"))}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="geo.region" content="PL-30">
-  <meta name="geo.placename" content="Piła">
+  <meta name="geo.placename" content="Wielkopolska">
   <link rel="icon" type="image/png" href="/assets/znak.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/styl.css">
@@ -159,7 +166,7 @@ ${tresc}
         <p><a href="/manifest/">Nasz manifest</a><br><a href="/sprzedaj-bez-posrednika/">Sprzedaj bez pośrednika</a><br><a href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><br><a href="/dodaj-ogloszenie/#zdjecia">Zdjęcia wnętrz i z drona</a><br><a href="/oznacz-zdjecia/">Logo na zdjęcia za darmo</a><br><a href="/kalkulator-prowizji/">Kalkulator prowizji</a><br><a href="/kalkulator-podatku-od-sprzedazy/">Czy zapłacę podatek?</a><br><a href="/druki/">Druki do pobrania</a><br><a href="/poradnik/">Poradnik dla sprzedających</a><br><a href="/polityka-prywatnosci/">Polityka prywatności</a></p>
       </div>
     </div>
-    <p class="wrap copy">© ${new Date().getFullYear()} Kingdom Nieruchomości – nie jesteśmy biurem, pomagamy sprzedawać bez pośredników. Piła, Wałcz, Chodzież, Złotów, Trzcianka, Kaczory i okolice</p>
+    <p class="wrap copy">© ${new Date().getFullYear()} Kingdom Nieruchomości – nie jesteśmy biurem, pomagamy sprzedawać bez pośredników. Cała Wielkopolska i okolice</p>
   </footer>
   ${skrypty}
 </body>
@@ -206,7 +213,7 @@ const ORG = {
   ...(firma.email ? { email: firma.email } : {}),
   ...(firma.facebook ? { sameAs: [firma.facebook] } : {}),
   address: { "@type": "PostalAddress", addressLocality: "Piła", addressRegion: "wielkopolskie", addressCountry: "PL" },
-  areaServed: ["Piła", "Trzcianka", "Kaczory", "Wałcz", "Chodzież", "Złotów", "powiat pilski", "powiat czarnkowsko-trzcianecki", "powiat wałecki", "powiat chodzieski", "powiat złotowski"].map((n) => ({ "@type": "Place", name: n })),
+  areaServed: ["województwo wielkopolskie", "Poznań", "Piła", "Kalisz", "Konin", "Leszno", "Gniezno", "Ostrów Wielkopolski", "Wałcz", "Chodzież", "Złotów", "Trzcianka"].map((n) => ({ "@type": "Place", name: n })),
 };
 
 function okruszki(lista) {
@@ -319,7 +326,7 @@ function artykul(a) {
       </div>
       <h2 class="naglowek">Darmowe narzędzia dla sprzedających</h2>
       ${kafelkiNarzedzi(esc, "", (u) => /oznacz|kalkulator-prowizji|generator/.test(u))}
-      <p class="maly" style="margin-top:14px">Sprzedajesz sam w Pile, Wałczu, Chodzieży, Złotowie lub okolicy? Zobacz, <a href="/sprzedaj-bez-posrednika/">jak pomagamy sprzedać bez pośrednika i bez prowizji</a>.</p>
+      <p class="maly" style="margin-top:14px">Sprzedajesz sam w Wielkopolsce lub okolicy? Zobacz, <a href="/sprzedaj-bez-posrednika/">jak pomagamy sprzedać bez pośrednika i bez prowizji</a>.</p>
     </article>
     <section class="wrap" style="padding:8px 0 48px">
       <h2 class="naglowek">Czytaj też</h2>
@@ -335,7 +342,7 @@ const FAQ = [
   ["Po co logo Kingdom na moich zdjęciach?", "Agenci nieruchomości polują na ogłoszenia prywatne, których jeszcze nikt nie „przejął”. Logo Kingdom na zdjęciach pokazuje, że Twoim ogłoszeniem ktoś już się zajmuje, więc większość z nich odpuszcza. To prawda, a nie udawanie – ogłoszenie naprawdę jest u nas, tylko bez umowy i bez prowizji."],
   ["Czy logo całkowicie zatrzyma telefony od biur?", "Nie w stu procentach, ale wyraźnie je ogranicza. Gdy ktoś jednak zadzwoni, wystarczy powiedzieć, że ogłoszenie jest już opublikowane w Kingdom Nieruchomości."],
   ["Jak zmienić lub usunąć ogłoszenie?", "Napisz na adres ogloszenia@kingdom-nieruchomosci.pl z adresu e-mail podanego w zgłoszeniu. Zmienimy cenę, opis lub zdjęcia albo zarchiwizujemy ogłoszenie po sprzedaży."],
-  ["Jakie nieruchomości przyjmujecie?", "Domy, mieszkania, działki i lokale z Piły, Trzcianki, Kaczor i okolic. Każde zgłoszenie sprawdzamy przed publikacją."],
+  ["Jakie nieruchomości przyjmujecie?", "Domy, mieszkania, działki i lokale z całej Wielkopolski i okolic – dodać ogłoszenie może każdy. Każde zgłoszenie sprawdzamy przed publikacją."],
   ["Czy Kingdom to biuro nieruchomości?", "Nie. Nie pośredniczymy w Twojej sprzedaży i nie pobieramy od Ciebie prowizji. Jesteśmy po stronie sprzedających samodzielnie: publikujemy ogłoszenia, dajemy narzędzia i wiedzę. Zarabiamy tylko na usługach, które sam zamówisz, np. zdjęciach z drona."],
   ["Czym Kingdom różni się od zwykłego biura nieruchomości?", "Zwykłe biuro pobiera prowizję i zwykle chce umowy, często na wyłączność. U nas publikacja jest bezpłatna, nie podpisujesz umowy, kontakt prowadzi do Ciebie, a do tego dostajesz darmowe narzędzia: logo na zdjęcia, kalkulatory, generator ogłoszenia i druki. To unikatowe połączenie dla osób, które chcą sprzedać same."],
   ["Czy pomożecie ze zdjęciami?", "Tak. Robimy profesjonalne zdjęcia wnętrz i z drona. Koszt od 800 zł, zależnie od wielkości nieruchomości i dojazdu."],
@@ -344,8 +351,8 @@ const FAQ = [
 function usluga() {
   const art = (re) => ARTYKULY.filter((a) => re.test(a.slug));
   return strona({
-    tytul: "Sprzedaj nieruchomość bez pośrednika i bez prowizji – Piła i okolice | Kingdom",
-    opis: "Sprzedajesz dom, mieszkanie lub działkę sam? Darmowe ogłoszenie, bez umowy i bez prowizji, logo na zdjęcia przeciw telefonom od biur, zdjęcia z drona od 800 zł. Piła, Wałcz, Chodzież, Złotów, Trzcianka.",
+    tytul: "Sprzedaj nieruchomość bez pośrednika i bez prowizji – Wielkopolska | Kingdom",
+    opis: "Sprzedajesz dom, mieszkanie lub działkę sam? Darmowe ogłoszenie, bez umowy i bez prowizji, logo na zdjęcia przeciw telefonom od biur, zdjęcia z drona od 800 zł. Cała Wielkopolska.",
     sciezka: "/sprzedaj-bez-posrednika/",
     jsonld: [
       ORG,
@@ -468,15 +475,15 @@ const CTA = `<section class="wrap cta">
 
 function dodaj() {
   return strona({
-    tytul: "Dodaj ogłoszenie nieruchomości za darmo – Piła i okolice | Kingdom",
-    opis: "Sprzedajesz dom, mieszkanie lub działkę w Pile, Wałczu, Chodzieży, Złotowie, Trzciance lub okolicy? Wklej link do ogłoszenia z innego portalu albo dodaj pełne ogłoszenie ze zdjęciami tylko u nas – bezpłatnie.",
+    tytul: "Dodaj ogłoszenie nieruchomości za darmo – Wielkopolska | Kingdom",
+    opis: "Sprzedajesz dom, mieszkanie lub działkę w Wielkopolsce lub okolicy? Wklej link do ogłoszenia z innego portalu albo dodaj pełne ogłoszenie ze zdjęciami tylko u nas – bezpłatnie.",
     sciezka: "/dodaj-ogloszenie/",
     jsonld: [ORG, okruszki([["Strona główna", "/"], ["Dodaj ogłoszenie", "/dodaj-ogloszenie/"]])],
     tresc: `    <section class="hero hero-maly">
       <div class="wrap">
         <nav class="okruszki"><a href="/">Strona główna</a> › Dodaj ogłoszenie</nav>
-        <h1>Dodaj swoje ogłoszenie <span>– Piła i okolice</span></h1>
-        <p>Sprzedajesz dom, mieszkanie albo działkę? Dodaj ogłoszenie do naszej bazy nieruchomości z Piły, Wałcza, Chodzieży, Złotowa, Trzcianki i okolic. <strong>Bez opłat, bez umowy i bez prowizji.</strong></p>
+        <h1>Dodaj swoje ogłoszenie <span>– za darmo</span></h1>
+        <p>Sprzedajesz dom, mieszkanie albo działkę? Dodaj ogłoszenie do naszej bazy nieruchomości z Wielkopolski i okolic – przyjmujemy ogłoszenia od każdego. <strong>Bez opłat, bez umowy i bez prowizji.</strong></p>
       </div>
     </section>
     <section class="wrap dodaj">
@@ -533,14 +540,14 @@ function polityka() {
 function glowna() {
   const lokalne = OBSZARY.map((ob) => `<a href="/${ob.slug}/">${esc(ob.nazwa)}</a>`).join(" · ");
   return strona({
-    tytul: "Nieruchomości Piła i okolice – sprzedaj sam, bez prowizji | Kingdom",
-    opis: "Działki, domy i mieszkania na sprzedaż w Pile, Wałczu, Chodzieży, Złotowie, Trzciance i okolicach. Sprzedajesz sam? Dodaj ogłoszenie za darmo – bez umowy i bez prowizji.",
+    tytul: "Nieruchomości Wielkopolska – sprzedaj sam, bez prowizji | Kingdom",
+    opis: "Działki, domy i mieszkania na sprzedaż w Wielkopolsce i okolicach, prosto od właścicieli. Sprzedajesz sam? Dodaj ogłoszenie za darmo – bez umowy i bez prowizji.",
     sciezka: "/",
     jsonld: [ORG, { "@context": "https://schema.org", "@type": "WebSite", name: "Kingdom Nieruchomości", url: DOMENA + "/" }],
     tresc: `    <section class="hero">
       <div class="wrap">
-        <h1>Nieruchomości Piła i okolice <span>– bez biur i bez prowizji</span></h1>
-        <p>Nie jesteśmy biurem. Publikujemy ogłoszenia za darmo – bez umowy i bez prowizji – i pomagamy sprzedać samemu. Piła, Wałcz, Chodzież, Złotów, Trzcianka i okolice.</p>
+        <h1>Nieruchomości w Wielkopolsce <span>– bez biur i bez prowizji</span></h1>
+        <p>Nie jesteśmy biurem. Publikujemy ogłoszenia za darmo – bez umowy i bez prowizji – i pomagamy sprzedać samemu. Cała Wielkopolska i okolice – ogłoszenie może dodać każdy.</p>
         <p><a class="przycisk" style="display:inline-block;margin:6px 10px 0 0" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><a href="/manifest/" style="color:var(--zolty);font-weight:700">Przeczytaj nasz manifest →</a></p>
         <p class="lokalne">Oferty według miejscowości: ${lokalne}</p>
       </div>
@@ -607,7 +614,7 @@ function kontakt(o) {
 function oferta(o) {
   const zdj = o.zdjecia && o.zdjecia.length ? o.zdjecia : ["/assets/znak.png"];
   // najpierw konkretna miejscowość, Piła (cały powiat) na końcu
-  const ob = [...OBSZARY.slice(1), OBSZARY[0]].find((x) => wObszarze(o, x));
+  const ob = [...OBSZARY.filter((x) => x.slug !== "nieruchomosci-pila"), ...OBSZARY.filter((x) => x.slug === "nieruchomosci-pila")].find((x) => wObszarze(o, x));
   const wiersze = [
     ["Rodzaj", TYPY[o.typ] || o.typ],
     ["Lokalizacja", o.lokalizacja],

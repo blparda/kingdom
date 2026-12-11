@@ -68,4 +68,4 @@ Takie zdanie zamyka rozmowę bez kłótni, a jednocześnie nie odcina Cię od ag
 
 Sprzedaż bez pośrednika nie musi oznaczać kilku telefonów od biur dziennie. Dodaj ogłoszenie do Kingdom Nieruchomości za darmo, oznacz zdjęcia logo jednym kliknięciem i zostaw telefon dla tych, którzy naprawdę chcą kupić.
 
-Sprzedajesz w Pile, Trzciance, Kaczorach lub okolicy? [Dodaj ogłoszenie za darmo](/dodaj-ogloszenie/).
+Sprzedajesz w Wielkopolsce lub okolicy? [Dodaj ogłoszenie za darmo](/dodaj-ogloszenie/).

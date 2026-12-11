@@ -192,7 +192,7 @@ export function strefa(h) {
     <section class="wrap kalk">
       <div class="kalk-pola" id="gen">
         <label>Rodzaj<select id="g_typ"><option>Mieszkanie</option><option>Dom</option><option>Działka budowlana</option><option>Działka rolna</option><option>Lokal użytkowy</option></select></label>
-        <label>Miejscowość i dzielnica / ulica<input id="g_miejsce" placeholder="np. Piła, Górne"></label>
+        <label>Miejscowość i dzielnica / ulica<input id="g_miejsce" placeholder="np. Poznań, Jeżyce"></label>
         <div class="dwa"><label>Powierzchnia (m²)<input id="g_pow" inputmode="decimal" placeholder="np. 62"></label><label>Działka (m²)<input id="g_dz" inputmode="decimal" placeholder="np. 800"></label></div>
         <div class="dwa"><label>Pokoje<input id="g_pok" inputmode="numeric"></label><label>Piętro / kondygnacje<input id="g_pietro" placeholder="np. 2/4"></label></div>
         <div class="dwa"><label>Rok budowy<input id="g_rok" inputmode="numeric"></label><label>Cena (zł)<input id="g_cena" inputmode="numeric"></label></div>
