@@ -24,11 +24,15 @@ async function znakuj(buf) {
   const im = await Jimp.read(buf);
   if (Math.max(im.bitmap.width, im.bitmap.height) > 1600) im.scaleToFit({ w: 1600, h: 1600 });
   const W = im.bitmap.width, H = im.bitmap.height;
-  const lw = Math.round(Math.max(W * 0.22, 180));
+  // karty ofert przycinają zdjęcie do 4:3 na środku – logo stawiamy w tym obszarze,
+  // żeby było widać je i na liście ofert, i w galerii (pionowe zdjęcia też)
+  const sw = Math.min(W, Math.round(H * 4 / 3)), sh = Math.min(H, Math.round(W * 3 / 4));
+  const prawa = Math.round((W + sw) / 2), dol = Math.round((H + sh) / 2);
+  const lw = Math.min(Math.round(Math.max(sw * 0.22, 150)), Math.round(sw * 0.4));
   const l = logo.clone().resize({ w: lw });
   const c = cien.clone().resize({ w: lw });
-  const m = Math.round(Math.min(W, H) * 0.035);
-  const x = W - lw - m, y = H - l.bitmap.height - m;
+  const m = Math.round(Math.min(sw, sh) * 0.035);
+  const x = prawa - lw - m, y = dol - l.bitmap.height - m;
   im.composite(c, x + 2, y + 3);
   im.composite(l, x, y);
   const duze = await im.getBuffer("image/jpeg", { quality: 80 });
