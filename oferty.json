@@ -1,145 +1,191 @@
 {
-  "oferty": [
-    {
-      "id": "kaczory-sloneczna-3a",
-      "typ": "mieszkanie",
-      "tytul": "Mieszkanie 83 m² – całe piętro domu, ogród 360 m², garaż – Kaczory",
-      "lokalizacja": "Kaczory, ul. Słoneczna 3a",
-      "cena": 436000,
-      "powierzchnia": 83,
-      "pokoje": 4,
-      "dzialka": 360,
-      "status": "Nowość",
-      "opis": "Na sprzedaż mieszkanie o powierzchni 83 m², zajmujące całe piętro domu dwulokalowego przy ul. Słonecznej 3a w Kaczorach. To rozwiązanie zbliżone do bliźniaka: sąsiad zajmuje parter, a każdy z właścicieli ma własne, osobne wejście do domu oraz własne podwórko, garaż i budynki gospodarcze oddzielone ogrodzeniem.\n\nDo mieszkania przynależy działka o powierzchni 360 m².\n\nCo obejmuje oferta:\n• mieszkanie 83 m², 4 pokoje\n• piwnica ok. 24 m²\n• garaż i pomieszczenia gospodarcze ok. 35 m²\n• dodatkowe ok. 35 m² na piętrze budynku gospodarczego, idealne jako magazyn lub warsztat\n• własne, ogrodzone podwórko\n\nNajważniejsze informacje:\n• w budynku wszystkie media, w tym gaz\n• obecnie centralne ogrzewanie na drewno/węgiel; gaz jest w budynku, więc można rozważyć zmianę ogrzewania\n• w mieszkaniu zostają praktycznie wszystkie meble\n• mieszkanie nadaje się do odświeżenia\n\nOferta także dla inwestora: mieszkanie jest obecnie wynajęte, a najemcy są zainteresowani przedłużeniem umowy z nowym właścicielem. To gotowy przychód od pierwszego dnia.\n\nLokalizacja: spokojna ulica w Kaczorach, blisko basenu, szkoły, sklepu Dino i terenów zielonych.\n\nPo więcej zdjęć i informacji zapraszam do kontaktu.",
-      "parametry": {
-        "Budynek": "dom dwulokalowy, całe piętro, osobne wejście",
-        "Piwnica": "ok. 24 m²",
-        "Garaż i budynek gospodarczy": "ok. 35 m² + ok. 35 m² na piętrze",
-        "Ogrzewanie": "centralne, drewno/węgiel (gaz w budynku)",
-        "Media": "wszystkie, w tym gaz",
-        "Stan": "do odświeżenia",
-        "Umeblowanie": "meble zostają",
-        "Najem": "wynajęte, najemcy chcą kontynuować",
-        "Rynek": "wtórny",
-        "Województwo": "wielkopolskie, pow. pilski"
-      },
-      "zdjecia": [
-        "https://ireland.apollo.olxcdn.com/v1/files/w18wkh9beewi2-PL/image;s=1600x1600",
-        "https://ireland.apollo.olxcdn.com/v1/files/7ndppfk154rt3-PL/image;s=1600x1600",
-        "https://ireland.apollo.olxcdn.com/v1/files/grnh2z6o3r132-PL/image;s=1600x1600",
-        "https://ireland.apollo.olxcdn.com/v1/files/y5hw6vmgvw963-PL/image;s=1600x1600",
-        "https://ireland.apollo.olxcdn.com/v1/files/fj5vz5f042u91-PL/image;s=1600x1600",
-        "https://ireland.apollo.olxcdn.com/v1/files/bunwydq1pa7v2-PL/image;s=1600x1600",
-        "https://ireland.apollo.olxcdn.com/v1/files/pxcpsory51jd3-PL/image;s=1600x1600",
-        "https://ireland.apollo.olxcdn.com/v1/files/enecrh2kbrju2-PL/image;s=1600x1600"
-      ],
-      "linki": [
-        "https://www.olx.pl/d/oferta/mieszkanie-83-m-cale-pietro-domu-ogrod-360-m-garaz-kaczory-CID3-ID1dyzYx.html"
-      ],
-      "prywatne": true
-    },
-    {
-      "id": "poznan-jezyce-wawrzyniaka",
-      "typ": "mieszkanie",
-      "tytul": "Klimatyczne 2 pokoje 56,9 m² w ceglanej kamienicy – Poznań, Jeżyce",
-      "lokalizacja": "Poznań, Jeżyce, ul. Wawrzyniaka",
-      "cena": 739000,
-      "powierzchnia": 56.9,
-      "pokoje": 2,
-      "dzialka": null,
-      "status": "Nowość",
-      "opis": "Mieszkanie o powierzchni 56,9 m² na pierwszym piętrze ceglanej kamienicy przy ul. Wawrzyniaka na poznańskich Jeżycach. Dwa pokoje i oddzielna kuchnia.\n\n• gotowe do zamieszkania od zaraz\n• sprzedawane z meblami i sprzętem AGD\n• piwnica oraz pomieszczenie użytkowe\n• ogrzewanie gazowe\n• czynsz ok. 510 zł miesięcznie\n• pełna własność\n\nOkolica: sklepy, punkty usługowe, przystanki tramwajowe i autobusowe. Rynek Jeżycki ok. 240 m, Stare Zoo ok. 450 m. W pobliżu szkoły, przychodnie i restauracje.\n\nZapraszam do kontaktu i na prezentację mieszkania.",
-      "parametry": {
-        "Piętro": "1",
-        "Budynek": "kamienica, cegła",
-        "Kuchnia": "oddzielna",
-        "Ogrzewanie": "gazowe",
-        "Czynsz": "ok. 510 zł/mies.",
-        "Dodatkowo": "piwnica, pomieszczenie użytkowe",
-        "Umeblowanie": "meble i AGD zostają",
-        "Forma własności": "pełna własność",
-        "Rynek": "wtórny"
-      },
-      "zdjecia": [
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InowdzRwcjRueG5zNjEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.WyjxUiqXMGLR5DWiufpWl4uq4u7YCq-qlaOYDKZ9lxQ/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJlMXdtcjdoaHR5YzItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8ZXUqY_CR0y804XCNQIvrCOPPOi42e0DnhuNudzFolU/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImV1eWtqbmFyM3l5bjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.e9g2k1x5qoJjT0jqrNonv7wI08RD-MVy0V0VslyVKGA/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImQ5M2hzYzAwa29kaS1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.Nyz7Y0Gt3cFVvG_qA53CjjWF1-wA_nub04GpbDNi0s8/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNtZnB1M2pvcGU0OTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.SYNAheuGA3fl3a4KG-U_Nax70kEnKh3bHlGOshpCCVg/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ino3djdsOGJjeGk5cC1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.MDjGF0Kf2P5njF5DehjLS3iCcD0kes1M8lNvoerMupw/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjV5dmpuc3htcjR5bjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.l3D5MyfgdVSwKAfr3spPYx0VaBj71OGqrEA0ElqA99Y/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjR1dXp3dnV2MDFndjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.QfmzXRf2OeKgX_lvtOlBBvTGKHgfExRLHC6qf6dgLLw/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlvOHJleDJyMGVqcjEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.2GKnAaJPpOUHcczg27_uoe3SL4TS56YhMtF6IoshzzM/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZqa2MxYnl4NDh2dDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Xyk9w3qzkxwMSKO6igkHGdY48d4mOc_bWZVsrlK6g2s/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjBxcmQyMWhrajAyMjEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.grgRAKCcabrXLpV_5Pshm0tUjon6VtABeE0rYn4Nqeg/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImxvZWc3c3psZWcwZC1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.DqcKGvOJnOVhmDT1OV9za1C5wHVzmEIHAIvnvJDApVU/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjBoNHFqeTFpdGgzdDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.P4bAwr_obO3Rlu497hTr2DJo4dWX2e8ComGug2piRAk/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZ6MDV5eG1wYTRyazItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Elo5k9ZuBzYooqExYH9vTf-ScyA5BZcn2myU776DWT8/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im9pMjFlamxhcnVkMzEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.XpNM2Omikg7RvJfoEzMcTuv6K3TiltsqFZ7_VDE4hEM/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjRmdmI5bXNzaXhjcTMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.q1BJoCdkVdNYmoZMZRi09uSp40EYdYd5FDwMta4GxUg/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRuMTA0cGp3Y2R5ZTItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.H4DZMpcr2Mxz8LT8WYE4D7vtVTy5bwD3dlQuPQbyx3M/image",
-        "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im13bnRyYXRtejl4ejItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.jeRYbjh945urorGSR_tilWwrtqQGTBWPkmb-RoBEhjc/image"
-      ],
-      "linki": [
-        "https://www.otodom.pl/pl/oferta/klimatyczne-2-pokoje-56-9m-w-kamienicy-cegla-bez-prowizji-jezyce-ID45AcM"
-      ],
-      "prywatne": true
-    },
-    {
-      "id": "runowo-334-6",
-      "typ": "dzialka",
-      "tytul": "Działka rolna 0,62 ha, klasa IIIb – Runowo",
-      "lokalizacja": "Runowo, gm. Trzcianka",
-      "cena": 115000,
-      "powierzchnia": 6191,
-      "status": "Nowość",
-      "opis": "Działka rolna nr 334/6 o powierzchni 6 191 m² (0,62 ha) w miejscowości Runowo, gmina Trzcianka.\n\n• w całości grunt orny klasy IIIb, dobra jakość gleby\n• regularny, prostokątny kształt\n• położona przy zabudowie wsi, w sąsiedztwie zabudowy zagrodowej\n• w pobliskiej drodze we wsi przebiegają sieci wodociągowa, kanalizacyjna i energetyczna\n• dojazd drogą gruntową\n\nDziałka dobrze sprawdzi się do powiększenia gospodarstwa rolnego.\n\nTeren był przeznaczony pod wielofunkcyjną zabudowę wiejską, w tym zagrodową (MR). Od 1 września 2026 r. obowiązuje plan ogólny gminy, w którym działka leży w strefie otwartej. W Sejmie trwają prace nad poselskim projektem ustawy (druk nr 2883) – jeśli zostanie uchwalony, rolnicy indywidualni prowadzący gospodarstwo większe od średniej w gminie mogliby realizować zabudowę zagrodową także poza obszarami uzupełnienia zabudowy.\n\nW sprzedaży jest również druga działka w Runowie (nr 390/4, 0,52 ha). Możliwy zakup obu działek razem lub osobno.",
-      "parametry": {
-        "Numer działki": "334/6",
-        "Przeznaczenie": "rolna",
-        "Klasa gruntu": "IIIb (grunt orny)",
-        "Kształt": "prostokątny",
-        "Media": "wodociąg, kanalizacja, prąd w drodze we wsi",
-        "Dojazd": "droga gruntowa",
-        "Województwo": "wielkopolskie, pow. czarnkowsko-trzcianecki"
-      },
-      "zdjecia": [
-        "/zdjecia/runowo-334-6/2.jpg",
-        "/zdjecia/runowo-334-6/1.jpg",
-        "/zdjecia/runowo-334-6/3.jpg",
-        "/zdjecia/runowo-334-6/4.jpg"
-      ],
-      "linki": [
-        "https://www.olx.pl/d/oferta/dzialka-rolna-0-62-ha-klasa-iiib-runowo-gm-trzcianka-CID3-ID1dauV2.html"
-      ],
-      "prywatne": true
-    },
-    {
-      "id": "runowo-390-4",
-      "typ": "dzialka",
-      "tytul": "Działka rolna 0,52 ha – Runowo",
-      "lokalizacja": "Runowo, gm. Trzcianka",
-      "cena": 45000,
-      "powierzchnia": 5200,
-      "status": "Nowość",
-      "opis": "Działka rolna nr 390/4 o powierzchni 5 200 m² (0,52 ha) w miejscowości Runowo, gmina Trzcianka.\n\n• klasy gruntu: ok. 38% klasy IIIb, ok. 18% klasy IVa i ok. 44% klasy V\n• wydłużony, regularny kształt\n• dojazd od drogi polnej\n\nW sprzedaży jest również druga działka w Runowie (nr 334/6, 0,62 ha, klasa IIIb). Możliwy zakup obu działek razem lub osobno.",
-      "parametry": {
-        "Numer działki": "390/4",
-        "Przeznaczenie": "rolna",
-        "Klasa gruntu": "IIIb ~38%, IVa ~18%, V ~44%",
-        "Dojazd": "droga polna",
-        "Województwo": "wielkopolskie, pow. czarnkowsko-trzcianecki"
-      },
-      "zdjecia": [
-        "/zdjecia/runowo-390-4/1.jpg",
-        "/zdjecia/runowo-390-4/2.jpg",
-        "/zdjecia/runowo-390-4/3.jpg",
-        "/zdjecia/runowo-390-4/4.jpg"
-      ],
-      "linki": [
-        "https://www.olx.pl/d/oferta/dzialka-rolna-0-62-ha-klasa-iiib-runowo-gm-trzcianka-CID3-ID1dauV2.html"
-      ],
-      "prywatne": true
-    }
-  ]
+ "oferty": [
+  {
+   "id": "pila-staromiejska-38",
+   "typ": "mieszkanie",
+   "tytul": "Mieszkanie 2 pokoje 37,5 m² po remoncie, z balkonem – Piła, ul. Staromiejska",
+   "lokalizacja": "Piła, ul. Staromiejska 38",
+   "cena": 299000,
+   "powierzchnia": 37.5,
+   "pokoje": 2,
+   "dzialka": null,
+   "status": "Nowość",
+   "opis": "Mieszkanie po generalnym remoncie, gotowe do zamieszkania od zaraz.\n\nW ramach remontu wymieniono instalację elektryczną i hydrauliczną, wykonano nowe podłogi, nową kuchnię oraz całkowicie nową łazienkę. Mieszkanie ma nowe sprzęty AGD.\n\nW skład mieszkania wchodzą:\n• salon z wyjściem na balkon\n• sypialnia\n• otwarta kuchnia\n• łazienka\n• przedpokój\n• piwnica 2,86 m²\n\nNajważniejsze informacje:\n• 1. piętro w 4-piętrowym bloku z cegły\n• księga wieczysta – możliwy zakup na kredyt\n• darmowy parking obok klatki\n• w 2027 roku balkony w budynku będą wymieniane na większe\n• czynsz: 553,36 zł\n• cena 299 000 zł do negocjacji\n\nW najbliższej okolicy są przedszkola, szkoły podstawowe i średnie, sklepy praktycznie pod blokiem, a rynek w niedalekiej odległości. Nieopodal znajduje się kościół, ale okna wychodzą na drugą stronę.",
+   "parametry": {
+    "Piętro": "1 z 4",
+    "Budynek": "blok, cegła",
+    "Rok budowy": "1971",
+    "Stan": "do zamieszkania, po generalnym remoncie",
+    "Kuchnia": "aneks",
+    "Czynsz": "553,36 zł/mies.",
+    "Dodatkowo": "balkon (w 2027 wymiana na większy), piwnica 2,86 m²",
+    "Księga wieczysta": "tak, możliwy kredyt",
+    "Parking": "darmowy, obok klatki",
+    "Rynek": "wtórny"
+   },
+   "zdjecia": [
+    "https://st-lento.pl/adpics/large/10_2026/11/341547_sprzedaz-pila-ul-staromiejska-37-5-m-2-pokoje-zdjecia.jpg",
+    "https://st-lento.pl/adpics/large/10_2026/11/219ceb_sprzedaz-pila-ul-staromiejska-37-5-m-2-pokoje-zdjecia.jpg",
+    "https://st-lento.pl/adpics/large/10_2026/11/332c23_sprzedaz-pila-ul-staromiejska-37-5-m-2-pokoje-zdjecia.jpg",
+    "https://st-lento.pl/adpics/large/10_2026/11/6029fa_sprzedaz-pila-ul-staromiejska-37-5-m-2-pokoje-zdjecia.jpg",
+    "https://st-lento.pl/adpics/large/10_2026/11/8930f4_sprzedaz-pila-ul-staromiejska-37-5-m-2-pokoje-zdjecia.jpg",
+    "https://st-lento.pl/adpics/large/10_2026/11/742e15_sprzedaz-pila-ul-staromiejska-37-5-m-2-pokoje-zdjecia.jpg",
+    "https://st-lento.pl/adpics/large/10_2026/11/ad07bc_sprzedaz-pila-ul-staromiejska-37-5-m-2-pokoje-zdjecia.jpg",
+    "https://st-lento.pl/adpics/large/10_2026/11/c19fd8_sprzedaz-pila-ul-staromiejska-37-5-m-2-pokoje-zdjecia.jpg",
+    "https://st-lento.pl/adpics/large/10_2026/11/472e40_sprzedaz-pila-ul-staromiejska-37-5-m-2-pokoje-zdjecia.jpg",
+    "https://st-lento.pl/adpics/large/10_2026/11/ec7796_sprzedaz-pila-ul-staromiejska-37-5-m-2-pokoje-zdjecia.jpg",
+    "https://st-lento.pl/adpics/large/10_2026/11/1fe341_sprzedaz-pila-ul-staromiejska-37-5-m-2-pokoje-zdjecia.jpg"
+   ],
+   "linki": [
+    "https://pila.lento.pl/sprzedaz-pila-ul-staromiejska-37-5,16238744.html"
+   ],
+   "prywatne": true,
+   "kontakt": {
+    "telefon": "609 411 704",
+    "imie": "Kinga"
+   },
+   "data": "2026-12-11"
+  },
+  {
+   "id": "kaczory-sloneczna-3a",
+   "typ": "mieszkanie",
+   "tytul": "Mieszkanie 83 m² – całe piętro domu, ogród 360 m², garaż – Kaczory",
+   "lokalizacja": "Kaczory, ul. Słoneczna 3a",
+   "cena": 436000,
+   "powierzchnia": 83,
+   "pokoje": 4,
+   "dzialka": 360,
+   "status": "Nowość",
+   "opis": "Na sprzedaż mieszkanie o powierzchni 83 m², zajmujące całe piętro domu dwulokalowego przy ul. Słonecznej 3a w Kaczorach. To rozwiązanie zbliżone do bliźniaka: sąsiad zajmuje parter, a każdy z właścicieli ma własne, osobne wejście do domu oraz własne podwórko, garaż i budynki gospodarcze oddzielone ogrodzeniem.\n\nDo mieszkania przynależy działka o powierzchni 360 m².\n\nCo obejmuje oferta:\n• mieszkanie 83 m², 4 pokoje\n• piwnica ok. 24 m²\n• garaż i pomieszczenia gospodarcze ok. 35 m²\n• dodatkowe ok. 35 m² na piętrze budynku gospodarczego, idealne jako magazyn lub warsztat\n• własne, ogrodzone podwórko\n\nNajważniejsze informacje:\n• w budynku wszystkie media, w tym gaz\n• obecnie centralne ogrzewanie na drewno/węgiel; gaz jest w budynku, więc można rozważyć zmianę ogrzewania\n• w mieszkaniu zostają praktycznie wszystkie meble\n• mieszkanie nadaje się do odświeżenia\n\nOferta także dla inwestora: mieszkanie jest obecnie wynajęte, a najemcy są zainteresowani przedłużeniem umowy z nowym właścicielem. To gotowy przychód od pierwszego dnia.\n\nLokalizacja: spokojna ulica w Kaczorach, blisko basenu, szkoły, sklepu Dino i terenów zielonych.\n\nPo więcej zdjęć i informacji zapraszam do kontaktu.",
+   "parametry": {
+    "Budynek": "dom dwulokalowy, całe piętro, osobne wejście",
+    "Piwnica": "ok. 24 m²",
+    "Garaż i budynek gospodarczy": "ok. 35 m² + ok. 35 m² na piętrze",
+    "Ogrzewanie": "centralne, drewno/węgiel (gaz w budynku)",
+    "Media": "wszystkie, w tym gaz",
+    "Stan": "do odświeżenia",
+    "Umeblowanie": "meble zostają",
+    "Najem": "wynajęte, najemcy chcą kontynuować",
+    "Rynek": "wtórny",
+    "Województwo": "wielkopolskie, pow. pilski"
+   },
+   "zdjecia": [
+    "https://ireland.apollo.olxcdn.com/v1/files/w18wkh9beewi2-PL/image;s=1600x1600",
+    "https://ireland.apollo.olxcdn.com/v1/files/7ndppfk154rt3-PL/image;s=1600x1600",
+    "https://ireland.apollo.olxcdn.com/v1/files/grnh2z6o3r132-PL/image;s=1600x1600",
+    "https://ireland.apollo.olxcdn.com/v1/files/y5hw6vmgvw963-PL/image;s=1600x1600",
+    "https://ireland.apollo.olxcdn.com/v1/files/fj5vz5f042u91-PL/image;s=1600x1600",
+    "https://ireland.apollo.olxcdn.com/v1/files/bunwydq1pa7v2-PL/image;s=1600x1600",
+    "https://ireland.apollo.olxcdn.com/v1/files/pxcpsory51jd3-PL/image;s=1600x1600",
+    "https://ireland.apollo.olxcdn.com/v1/files/enecrh2kbrju2-PL/image;s=1600x1600"
+   ],
+   "linki": [
+    "https://www.olx.pl/d/oferta/mieszkanie-83-m-cale-pietro-domu-ogrod-360-m-garaz-kaczory-CID3-ID1dyzYx.html"
+   ],
+   "prywatne": true
+  },
+  {
+   "id": "poznan-jezyce-wawrzyniaka",
+   "typ": "mieszkanie",
+   "tytul": "Klimatyczne 2 pokoje 56,9 m² w ceglanej kamienicy – Poznań, Jeżyce",
+   "lokalizacja": "Poznań, Jeżyce, ul. Wawrzyniaka",
+   "cena": 739000,
+   "powierzchnia": 56.9,
+   "pokoje": 2,
+   "dzialka": null,
+   "status": "Nowość",
+   "opis": "Mieszkanie o powierzchni 56,9 m² na pierwszym piętrze ceglanej kamienicy przy ul. Wawrzyniaka na poznańskich Jeżycach. Dwa pokoje i oddzielna kuchnia.\n\n• gotowe do zamieszkania od zaraz\n• sprzedawane z meblami i sprzętem AGD\n• piwnica oraz pomieszczenie użytkowe\n• ogrzewanie gazowe\n• czynsz ok. 510 zł miesięcznie\n• pełna własność\n\nOkolica: sklepy, punkty usługowe, przystanki tramwajowe i autobusowe. Rynek Jeżycki ok. 240 m, Stare Zoo ok. 450 m. W pobliżu szkoły, przychodnie i restauracje.\n\nZapraszam do kontaktu i na prezentację mieszkania.",
+   "parametry": {
+    "Piętro": "1",
+    "Budynek": "kamienica, cegła",
+    "Kuchnia": "oddzielna",
+    "Ogrzewanie": "gazowe",
+    "Czynsz": "ok. 510 zł/mies.",
+    "Dodatkowo": "piwnica, pomieszczenie użytkowe",
+    "Umeblowanie": "meble i AGD zostają",
+    "Forma własności": "pełna własność",
+    "Rynek": "wtórny"
+   },
+   "zdjecia": [
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InowdzRwcjRueG5zNjEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.WyjxUiqXMGLR5DWiufpWl4uq4u7YCq-qlaOYDKZ9lxQ/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJlMXdtcjdoaHR5YzItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8ZXUqY_CR0y804XCNQIvrCOPPOi42e0DnhuNudzFolU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImV1eWtqbmFyM3l5bjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.e9g2k1x5qoJjT0jqrNonv7wI08RD-MVy0V0VslyVKGA/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImQ5M2hzYzAwa29kaS1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.Nyz7Y0Gt3cFVvG_qA53CjjWF1-wA_nub04GpbDNi0s8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNtZnB1M2pvcGU0OTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.SYNAheuGA3fl3a4KG-U_Nax70kEnKh3bHlGOshpCCVg/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ino3djdsOGJjeGk5cC1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.MDjGF0Kf2P5njF5DehjLS3iCcD0kes1M8lNvoerMupw/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjV5dmpuc3htcjR5bjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.l3D5MyfgdVSwKAfr3spPYx0VaBj71OGqrEA0ElqA99Y/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjR1dXp3dnV2MDFndjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.QfmzXRf2OeKgX_lvtOlBBvTGKHgfExRLHC6qf6dgLLw/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlvOHJleDJyMGVqcjEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.2GKnAaJPpOUHcczg27_uoe3SL4TS56YhMtF6IoshzzM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZqa2MxYnl4NDh2dDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Xyk9w3qzkxwMSKO6igkHGdY48d4mOc_bWZVsrlK6g2s/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjBxcmQyMWhrajAyMjEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.grgRAKCcabrXLpV_5Pshm0tUjon6VtABeE0rYn4Nqeg/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImxvZWc3c3psZWcwZC1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.DqcKGvOJnOVhmDT1OV9za1C5wHVzmEIHAIvnvJDApVU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjBoNHFqeTFpdGgzdDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.P4bAwr_obO3Rlu497hTr2DJo4dWX2e8ComGug2piRAk/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZ6MDV5eG1wYTRyazItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Elo5k9ZuBzYooqExYH9vTf-ScyA5BZcn2myU776DWT8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im9pMjFlamxhcnVkMzEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.XpNM2Omikg7RvJfoEzMcTuv6K3TiltsqFZ7_VDE4hEM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjRmdmI5bXNzaXhjcTMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.q1BJoCdkVdNYmoZMZRi09uSp40EYdYd5FDwMta4GxUg/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRuMTA0cGp3Y2R5ZTItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.H4DZMpcr2Mxz8LT8WYE4D7vtVTy5bwD3dlQuPQbyx3M/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im13bnRyYXRtejl4ejItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.jeRYbjh945urorGSR_tilWwrtqQGTBWPkmb-RoBEhjc/image"
+   ],
+   "linki": [
+    "https://www.otodom.pl/pl/oferta/klimatyczne-2-pokoje-56-9m-w-kamienicy-cegla-bez-prowizji-jezyce-ID45AcM"
+   ],
+   "prywatne": true
+  },
+  {
+   "id": "runowo-334-6",
+   "typ": "dzialka",
+   "tytul": "Działka rolna 0,62 ha, klasa IIIb – Runowo",
+   "lokalizacja": "Runowo, gm. Trzcianka",
+   "cena": 115000,
+   "powierzchnia": 6191,
+   "status": "Nowość",
+   "opis": "Działka rolna nr 334/6 o powierzchni 6 191 m² (0,62 ha) w miejscowości Runowo, gmina Trzcianka.\n\n• w całości grunt orny klasy IIIb, dobra jakość gleby\n• regularny, prostokątny kształt\n• położona przy zabudowie wsi, w sąsiedztwie zabudowy zagrodowej\n• w pobliskiej drodze we wsi przebiegają sieci wodociągowa, kanalizacyjna i energetyczna\n• dojazd drogą gruntową\n\nDziałka dobrze sprawdzi się do powiększenia gospodarstwa rolnego.\n\nTeren był przeznaczony pod wielofunkcyjną zabudowę wiejską, w tym zagrodową (MR). Od 1 września 2026 r. obowiązuje plan ogólny gminy, w którym działka leży w strefie otwartej. W Sejmie trwają prace nad poselskim projektem ustawy (druk nr 2883) – jeśli zostanie uchwalony, rolnicy indywidualni prowadzący gospodarstwo większe od średniej w gminie mogliby realizować zabudowę zagrodową także poza obszarami uzupełnienia zabudowy.\n\nW sprzedaży jest również druga działka w Runowie (nr 390/4, 0,52 ha). Możliwy zakup obu działek razem lub osobno.",
+   "parametry": {
+    "Numer działki": "334/6",
+    "Przeznaczenie": "rolna",
+    "Klasa gruntu": "IIIb (grunt orny)",
+    "Kształt": "prostokątny",
+    "Media": "wodociąg, kanalizacja, prąd w drodze we wsi",
+    "Dojazd": "droga gruntowa",
+    "Województwo": "wielkopolskie, pow. czarnkowsko-trzcianecki"
+   },
+   "zdjecia": [
+    "/zdjecia/runowo-334-6/2.jpg",
+    "/zdjecia/runowo-334-6/1.jpg",
+    "/zdjecia/runowo-334-6/3.jpg",
+    "/zdjecia/runowo-334-6/4.jpg"
+   ],
+   "linki": [
+    "https://www.olx.pl/d/oferta/dzialka-rolna-0-62-ha-klasa-iiib-runowo-gm-trzcianka-CID3-ID1dauV2.html"
+   ],
+   "prywatne": true
+  },
+  {
+   "id": "runowo-390-4",
+   "typ": "dzialka",
+   "tytul": "Działka rolna 0,52 ha – Runowo",
+   "lokalizacja": "Runowo, gm. Trzcianka",
+   "cena": 45000,
+   "powierzchnia": 5200,
+   "status": "Nowość",
+   "opis": "Działka rolna nr 390/4 o powierzchni 5 200 m² (0,52 ha) w miejscowości Runowo, gmina Trzcianka.\n\n• klasy gruntu: ok. 38% klasy IIIb, ok. 18% klasy IVa i ok. 44% klasy V\n• wydłużony, regularny kształt\n• dojazd od drogi polnej\n\nW sprzedaży jest również druga działka w Runowie (nr 334/6, 0,62 ha, klasa IIIb). Możliwy zakup obu działek razem lub osobno.",
+   "parametry": {
+    "Numer działki": "390/4",
+    "Przeznaczenie": "rolna",
+    "Klasa gruntu": "IIIb ~38%, IVa ~18%, V ~44%",
+    "Dojazd": "droga polna",
+    "Województwo": "wielkopolskie, pow. czarnkowsko-trzcianecki"
+   },
+   "zdjecia": [
+    "/zdjecia/runowo-390-4/1.jpg",
+    "/zdjecia/runowo-390-4/2.jpg",
+    "/zdjecia/runowo-390-4/3.jpg",
+    "/zdjecia/runowo-390-4/4.jpg"
+   ],
+   "linki": [
+    "https://www.olx.pl/d/oferta/dzialka-rolna-0-62-ha-klasa-iiib-runowo-gm-trzcianka-CID3-ID1dauV2.html"
+   ],
+   "prywatne": true
+  }
+ ]
 }
