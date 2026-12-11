@@ -1,12 +1,17 @@
-// Konfiguracja Cloudflare Workers (tylko pliki statyczne).
+// Konfiguracja Cloudflare Workers: pliki statyczne z dist/ + mały Worker (src/worker.js)
+// do wysyłki powiadomień z ogloszenia@kingdom-nieruchomosci.pl (Cloudflare Email Sending).
 // Przed wdrożeniem Cloudflare uruchamia generator, który buduje dist/ z oferty.json.
 {
   "name": "kingdom",
+  "main": "src/worker.js",
   "compatibility_date": "2026-11-27",
   "build": { "command": "node narzedzia/generuj.mjs" },
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
-  }
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "send_email": [{ "name": "EMAIL" }]
 }

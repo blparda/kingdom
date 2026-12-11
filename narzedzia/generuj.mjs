@@ -692,7 +692,7 @@ document.querySelectorAll(".miniatury img").forEach(function (im) {
 // ---------- budowanie ----------
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
-const POMIN = new Set(["dist", "narzedzia", "artykuly", "node_modules", ".git", ".github", "wrangler.jsonc", "README.md", "index.html", ".gitignore", ".assetsignore", "package.json", "package-lock.json"]);
+const POMIN = new Set(["dist", "narzedzia", "artykuly", "node_modules", ".git", ".github", "wrangler.jsonc", "README.md", "index.html", ".gitignore", ".assetsignore", "package.json", "package-lock.json", "src"]);
 for (const f of fs.readdirSync(ROOT)) if (!POMIN.has(f) && !f.startsWith(".")) fs.cpSync(path.join(ROOT, f), path.join(DIST, f), { recursive: true });
 await zdjeciaZewnetrzne(oferty, ROOT, DIST);
 
