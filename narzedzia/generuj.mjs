@@ -490,7 +490,7 @@ function dodaj() {
       <ol class="kroki">
         <li><strong>Wybierz sposób:</strong> wklej link do ogłoszenia z OLX, Otodom, Gratki lub Facebooka <em>albo</em> dodaj pełne ogłoszenie tylko u nas – tytuł, cenę, opis i zdjęcia.</li>
         <li><strong>Potwierdź</strong>, że to Twoja nieruchomość i zgadzasz się na publikację.</li>
-        <li><strong>Gotowe</strong> – sprawdzimy zgłoszenie i opublikujemy ogłoszenie, zwykle w ciągu 1–2 dni roboczych.</li>
+        <li><strong>Gotowe</strong> – zgłoszenia sprawdzamy w południe i wieczorem, więc ogłoszenie pojawi się zwykle tego samego lub następnego dnia.</li>
       </ol>
       <div class="formularz">
         <iframe data-tally-src="https://tally.so/embed/Vp0gDJ?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="1600" frameborder="0" marginheight="0" marginwidth="0" title="Dodaj swoje ogłoszenie – Piła i okolice"></iframe>
@@ -544,12 +544,23 @@ function glowna() {
     opis: "Działki, domy i mieszkania na sprzedaż w Wielkopolsce i okolicach, prosto od właścicieli. Sprzedajesz sam? Dodaj ogłoszenie za darmo – bez umowy i bez prowizji.",
     sciezka: "/",
     jsonld: [ORG, { "@context": "https://schema.org", "@type": "WebSite", name: "Kingdom Nieruchomości", url: DOMENA + "/" }],
-    tresc: `    <section class="hero">
-      <div class="wrap">
+    tresc: `    <section class="hero hero-glowny">
+      <div class="wrap hero-siatka">
+        <div>
         <h1>Nieruchomości w Wielkopolsce <span>– bez biur i bez prowizji</span></h1>
         <p>Nie jesteśmy biurem. Publikujemy ogłoszenia za darmo – bez umowy i bez prowizji – i pomagamy sprzedać samemu. Cała Wielkopolska i okolice – ogłoszenie może dodać każdy.</p>
         <p><a class="przycisk" style="display:inline-block;margin:6px 10px 0 0" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><a href="/manifest/" style="color:var(--zolty);font-weight:700">Przeczytaj nasz manifest →</a></p>
         <p class="lokalne">Oferty według miejscowości: ${lokalne}</p>
+        </div>
+        <aside class="hero-karta">
+          <div class="hero-liczby"><div><b>0 zł</b>za ogłoszenie</div><div><b>0%</b>prowizji</div><div><b>0</b>umów</div></div>
+          <ol>
+            <li><b>Dodaj ogłoszenie</b> – wklej link z OLX lub Otodom albo opisz nieruchomość i dodaj zdjęcia.</li>
+            <li><b>Publikujemy tego samego lub następnego dnia</b> – z logo Kingdom na zdjęciach, które odstrasza biura.</li>
+            <li><b>Kupujący dzwoni do Ciebie</b> – sam ustalasz cenę i warunki.</li>
+          </ol>
+          <a class="przycisk" href="/dodaj-ogloszenie/">Zacznij za darmo</a>
+        </aside>
       </div>
     </section>
     <section class="wrap" id="oferty">

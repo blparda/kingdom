@@ -233,3 +233,17 @@ a { color: inherit; }
 .winwin { background: #2b2b33; border-left: 4px solid var(--zolty); border-radius: 0 10px 10px 0; padding: 12px 14px; color: #e6e6ea; margin-top: 10px; line-height: 1.5; }
 .winwin:empty { display: none; }
 .winwin b { color: var(--zolty); }
+
+/* hero strony głównej: dwie kolumny na komputerze */
+.hero-siatka { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.hero-glowny h1 { max-width: 20ch; }
+.hero-glowny p { max-width: 60ch; }
+.hero-karta { background: #2a2a31; border: 1px solid #3a3a43; border-radius: 18px; padding: 26px 28px; color: #e6e6ea; }
+.hero-liczby { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px; text-align: center; }
+.hero-liczby div { background: #1f1f24; border-radius: 12px; padding: 12px 6px; font-size: .85rem; color: #b8b8c2; }
+.hero-liczby b { display: block; font-size: 1.6rem; color: var(--zolty); line-height: 1.1; }
+.hero-karta ol { margin: 0 0 18px; padding-left: 20px; }
+.hero-karta li { margin: 0 0 10px; line-height: 1.45; }
+.hero-karta li b { color: #fff; }
+.hero-karta .przycisk { display: block; text-align: center; }
+@media (max-width: 900px) { .hero-siatka { grid-template-columns: 1fr; gap: 28px; } .hero-karta .przycisk { display: none; } .hero-karta ol { margin-bottom: 0; } }
