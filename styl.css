@@ -246,4 +246,14 @@ a { color: inherit; }
 .hero-karta li { margin: 0 0 10px; line-height: 1.45; }
 .hero-karta li b { color: #fff; }
 .hero-karta .przycisk { display: block; text-align: center; }
-@media (max-width: 900px) { .hero-siatka { grid-template-columns: 1fr; gap: 28px; } }
+@media (max-width: 900px) { .hero-siatka { grid-template-columns: 1fr; gap: 28px; } .hero-karta { display: none; } }
+
+/* lokalizacje na stronie głównej */
+.lokalizacje { padding-top: 8px; padding-bottom: 8px; }
+.lokalizacje-siatka { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.lokalizacje-siatka > div { background: #fff; border-radius: 14px; padding: 18px 22px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.lokalizacje-siatka h3 { margin: 0 0 10px; font-size: 1.05rem; }
+.lokalizacje-siatka ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px 18px; }
+.lokalizacje-siatka li { margin: 0; }
+.lokalizacje .dopisek { margin-top: 14px; }
+.lokalizacje-siatka li span { display: inline-block; min-width: 1.6em; padding: 0 6px; border-radius: 99px; background: var(--zolty); color: #1f1f24; font-size: .8rem; font-weight: 700; text-align: center; }

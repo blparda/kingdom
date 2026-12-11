@@ -24,49 +24,49 @@ const PORTALE = { olx: "OLX", otodom: "Otodom", gratka: "Gratka", morizon: "Mori
 // Strony lokalne. "slowa" – po czym rozpoznajemy, że oferta należy do obszaru (szukane w lokalizacji, tytule i parametrach).
 const OBSZARY = [
   {
-    slug: "nieruchomosci-poznan", nazwa: "Poznań", miejscownik: "w Poznaniu", slowa: ["poznań", "poznaniu", "poznański", "poznańskim"],
+    slug: "nieruchomosci-poznan", region: "Poznań i okolice", nazwa: "Poznań", miejscownik: "w Poznaniu", slowa: ["poznań", "poznaniu", "poznański", "poznańskim"],
     tekst: [
       "Mieszkania, domy i działki w Poznaniu i powiecie poznańskim – od właścicieli, bez biur i bez prowizji. Kingdom Nieruchomości nie jest biurem: publikujemy za darmo ogłoszenia osób, które sprzedają same.",
       "Sprzedajesz mieszkanie na Jeżycach, Grunwaldzie, Wildzie, Ratajach albo dom w Swarzędzu, Luboniu, Komornikach czy Suchym Lesie? Dodaj ogłoszenie za darmo – wklej link z innego portalu albo dodaj pełne ogłoszenie ze zdjęciami. Bez umowy, bez wyłączności i bez telefonów z biur.",
     ],
   },
   {
-    slug: "nieruchomosci-pila", nazwa: "Piła", miejscownik: "w Pile", slowa: ["piła", "pile", "pow. pilski", "powiat pilski"],
+    slug: "nieruchomosci-pila", region: "Północna Wielkopolska i okolice", nazwa: "Piła", miejscownik: "w Pile", slowa: ["piła", "pile", "pow. pilski", "powiat pilski"],
     tekst: [
       "Szukasz działki, domu albo mieszkania w Pile lub w okolicy? Kingdom Nieruchomości to lokalny serwis, który pomaga sprzedawać bez pośredników i bez prowizji – i zna rynek Piły oraz powiatu pilskiego od środka.",
       "Pomagamy w sprzedaży i zakupie nieruchomości w Pile oraz w pobliskich gminach – Kaczorach, Szydłowie, Ujściu, Wyrzysku czy Białośliwiu. Przygotowujemy zdjęcia (także z drona) i ogłoszenia na portalach, a kupującym pomagamy znaleźć odpowiednią nieruchomość.",
     ],
   },
   {
-    slug: "nieruchomosci-trzcianka", nazwa: "Trzcianka", miejscownik: "w Trzciance", slowa: ["trzcianka", "trzciance", "czarnkowsko-trzcianecki"],
+    slug: "nieruchomosci-trzcianka", region: "Północna Wielkopolska i okolice", nazwa: "Trzcianka", miejscownik: "w Trzciance", slowa: ["trzcianka", "trzciance", "czarnkowsko-trzcianecki"],
     tekst: [
       "Nieruchomości w Trzciance i gminie Trzcianka: działki budowlane i rolne, domy i mieszkania. Kingdom Nieruchomości działa lokalnie w powiecie czarnkowsko-trzcianeckim.",
       "Obsługujemy samą Trzciankę oraz okoliczne miejscowości gminy, m.in. Runowo, Siedlisko czy Straduń. Sprzedajesz działkę lub dom w tej okolicy? Dodaj ogłoszenie za darmo – bez umowy i bez prowizji.",
     ],
   },
   {
-    slug: "nieruchomosci-kaczory", nazwa: "Kaczory", miejscownik: "w Kaczorach", slowa: ["kaczory", "kaczorach", "gm. kaczory"],
+    slug: "nieruchomosci-kaczory", region: "Północna Wielkopolska i okolice", nazwa: "Kaczory", miejscownik: "w Kaczorach", slowa: ["kaczory", "kaczorach", "gm. kaczory"],
     tekst: [
       "Domy, mieszkania i działki w Kaczorach i gminie Kaczory w powiecie pilskim. Spokojna okolica blisko Piły, z dobrym dojazdem drogą krajową nr 10.",
       "Kingdom Nieruchomości pomaga kupić i sprzedać nieruchomości w Kaczorach oraz w pobliskich miejscowościach gminy, m.in. Rzadkowie, Dziembowie, Krzewinie, Morzewie czy Śmiłowie.",
     ],
   },
   {
-    slug: "nieruchomosci-walcz", nazwa: "Wałcz", miejscownik: "w Wałczu", slowa: ["wałcz", "wałczu", "wałecki", "wałeckim"],
+    slug: "nieruchomosci-walcz", region: "Północna Wielkopolska i okolice", nazwa: "Wałcz", miejscownik: "w Wałczu", slowa: ["wałcz", "wałczu", "wałecki", "wałeckim"],
     tekst: [
       "Domy, mieszkania i działki w Wałczu i powiecie wałeckim – bez biur i bez prowizji. Kingdom Nieruchomości publikuje za darmo ogłoszenia osób, które sprzedają same, a kupującym daje bezpośredni kontakt z właścicielem.",
       "Sprzedajesz nieruchomość w Wałczu, Człopie, Mirosławcu, Tucznie albo w gminie Wałcz? Dodaj ogłoszenie u nas – możesz wkleić link z innego portalu albo dodać pełne ogłoszenie ze zdjęciami tylko u nas. Bez umowy, bez wyłączności i bez telefonów z biur.",
     ],
   },
   {
-    slug: "nieruchomosci-chodziez", nazwa: "Chodzież", miejscownik: "w Chodzieży", slowa: ["chodzież", "chodzieży", "chodzieski", "chodzieskim"],
+    slug: "nieruchomosci-chodziez", region: "Północna Wielkopolska i okolice", nazwa: "Chodzież", miejscownik: "w Chodzieży", slowa: ["chodzież", "chodzieży", "chodzieski", "chodzieskim"],
     tekst: [
       "Nieruchomości w Chodzieży i powiecie chodzieskim: domy, mieszkania i działki od właścicieli, bez pośredników. Kupujesz bezpośrednio od sprzedającego, więc nie płacisz prowizji biuru.",
       "Mieszkasz w Chodzieży, Margoninie, Szamocinie, Budzyniu albo w gminie Chodzież i chcesz sprzedać sam? Dodaj ogłoszenie za darmo – podlinkuj swoje ogłoszenie z portalu albo dodaj pełny opis i zdjęcia tylko u nas.",
     ],
   },
   {
-    slug: "nieruchomosci-zlotow", nazwa: "Złotów", miejscownik: "w Złotowie", slowa: ["złotów", "złotowie", "złotowski", "złotowskim"],
+    slug: "nieruchomosci-zlotow", region: "Północna Wielkopolska i okolice", nazwa: "Złotów", miejscownik: "w Złotowie", slowa: ["złotów", "złotowie", "złotowski", "złotowskim"],
     tekst: [
       "Działki, domy i mieszkania w Złotowie i powiecie złotowskim – prosto od właścicieli, bez prowizji. Kingdom Nieruchomości nie jest biurem: pomagamy ludziom sprzedawać samodzielnie.",
       "Sprzedajesz nieruchomość w Złotowie, Jastrowiu, Krajence, Okonku, Lipce czy Zakrzewie? Dodaj bezpłatne ogłoszenie – z linkiem z innego portalu albo pełne ogłoszenie ze zdjęciami tylko u nas. Bez umowy i bez wyłączności.",
@@ -99,6 +99,7 @@ function wObszarze(o, ob) {
   const t = [o.lokalizacja, o.tytul, ...(Object.values(o.parametry || {}))].join(" ").toLowerCase();
   return ob.slowa.some((s) => t.includes(s));
 }
+const ileOfert = (ob) => oferty.filter((o) => wObszarze(o, ob)).length;
 const miejscowosc = (o) => String(o.lokalizacja || "").split(",")[0].trim();
 
 // ---------- szablon ----------
@@ -538,7 +539,8 @@ function polityka() {
 }
 
 function glowna() {
-  const lokalne = OBSZARY.map((ob) => `<a href="/${ob.slug}/">${esc(ob.nazwa)}</a>`).join(" · ");
+  const regiony = [...new Set(OBSZARY.map((ob) => ob.region))];
+  const lokalne = regiony.map((r) => `<div><h3>${esc(r)}</h3><ul>${OBSZARY.filter((ob) => ob.region === r).map((ob) => { const n = ileOfert(ob); return `<li><a href="/${ob.slug}/">Nieruchomości ${esc(ob.nazwa)}</a>${n ? ` <span>${n}</span>` : ""}</li>`; }).join("")}</ul></div>`).join("\n        ");
   return strona({
     tytul: "Nieruchomości Wielkopolska – sprzedaj sam, bez prowizji | Kingdom",
     opis: "Działki, domy i mieszkania na sprzedaż w Wielkopolsce i okolicach, prosto od właścicieli. Sprzedajesz sam? Dodaj ogłoszenie za darmo – bez umowy i bez prowizji.",
@@ -550,7 +552,6 @@ function glowna() {
         <h1>Nieruchomości w Wielkopolsce <span>– bez biur i bez prowizji</span></h1>
         <p>Nie jesteśmy biurem. Publikujemy ogłoszenia za darmo – bez umowy i bez prowizji – i pomagamy sprzedać samemu. Cała Wielkopolska i okolice – ogłoszenie może dodać każdy.</p>
         <p><a class="przycisk" style="display:inline-block;margin:6px 10px 0 0" href="/dodaj-ogloszenie/">Dodaj ogłoszenie za darmo</a><a href="/manifest/" style="color:var(--zolty);font-weight:700">Przeczytaj nasz manifest →</a></p>
-        <p class="lokalne">Oferty według miejscowości: ${lokalne}</p>
         </div>
         <aside class="hero-karta">
           <div class="hero-liczby"><div><b>0 zł</b>za ogłoszenie</div><div><b>0%</b>prowizji</div><div><b>0</b>umów</div></div>
@@ -566,6 +567,13 @@ function glowna() {
       <h2 class="sr">Aktualne oferty</h2>
       ${FILTRY}
       ${siatka(oferty, "Nowe oferty pojawią się wkrótce. Zapraszamy do kontaktu!")}
+    </section>
+    <section class="wrap lokalizacje">
+      <h2 class="naglowek">Nieruchomości według lokalizacji</h2>
+      <div class="lokalizacje-siatka">
+        ${lokalne}
+      </div>
+      <p class="dopisek">Twojej miejscowości nie ma na liście? Ogłoszenie z całej Wielkopolski i okolic możesz <a href="/dodaj-ogloszenie/">dodać za darmo</a>, a nowe miejscowości dopisujemy na bieżąco.</p>
     </section>
     ${CTA}
     <section class="wrap" style="padding-bottom:48px">
@@ -587,6 +595,7 @@ function lokalna(ob) {
     opis: krotko(`Nieruchomości ${ob.miejscownik} i okolicy: ${typy.length ? typy.join(", ").toLowerCase() : "działki, domy, mieszkania"} na sprzedaż. ${ob.tekst[0]}`),
     sciezka: `/${ob.slug}/`,
     obraz: tu[0]?.zdjecia?.[0],
+    robots: tu.length ? "" : "noindex,follow",
     jsonld: [ORG, okruszki([["Strona główna", "/"], [`Nieruchomości ${ob.nazwa}`, `/${ob.slug}/`]])],
     tresc: `    <section class="hero hero-maly">
       <div class="wrap">
@@ -712,7 +721,7 @@ zapisz("404.html", strona({ tytul: "Nie znaleziono strony | Kingdom Nieruchomoś
   tresc: `    <section class="wrap" style="padding:60px 0"><h1>Nie znaleziono strony</h1><p>Ta oferta mogła zostać już sprzedana. <a href="/">Zobacz aktualne oferty</a>.</p></section>` }));
 
 const dzis = new Date().toISOString().slice(0, 10);
-const adresy = ["/", "/manifest/", "/sprzedaj-bez-posrednika/", ...STREFA.map(([sc]) => sc), "/dodaj-ogloszenie/", "/oznacz-zdjecia/", "/poradnik/", ...ARTYKULY.map((a) => `/poradnik/${a.slug}/`), ...OBSZARY.map((ob) => `/${ob.slug}/`), ...oferty.map((o) => `/oferty/${encodeURIComponent(o.id)}/`)];
+const adresy = ["/", "/manifest/", "/sprzedaj-bez-posrednika/", ...STREFA.map(([sc]) => sc), "/dodaj-ogloszenie/", "/oznacz-zdjecia/", "/poradnik/", ...ARTYKULY.map((a) => `/poradnik/${a.slug}/`), ...OBSZARY.filter((ob) => ileOfert(ob)).map((ob) => `/${ob.slug}/`), ...oferty.map((o) => `/oferty/${encodeURIComponent(o.id)}/`)];
 zapisz("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${adresy.map((u) => `  <url><loc>${DOMENA}${u}</loc><lastmod>${dzis}</lastmod></url>`).join("\n")}
