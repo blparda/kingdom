@@ -9,6 +9,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { strefa, kafelkiNarzedzi } from "./strefa.mjs";
+import { zdjeciaZewnetrzne } from "./zdjecia-zewn.mjs";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = path.join(ROOT, "dist");
 const DOMENA = "https://kingdom-nieruchomosci.pl";
@@ -171,7 +172,7 @@ function mini(u) {
   const m = /^\/zdjecia\/([^/]+)\/([^/]+)$/.exec(u || "");
   if (!m) return u;
   const alt = `/zdjecia/${m[1]}/m/${m[2]}`;
-  return fs.existsSync(path.join(ROOT, alt)) ? alt : u;
+  return fs.existsSync(path.join(ROOT, alt)) || fs.existsSync(path.join(DIST, alt)) ? alt : u;
 }
 
 function karta(o) {
@@ -673,8 +674,9 @@ document.querySelectorAll(".miniatury img").forEach(function (im) {
 // ---------- budowanie ----------
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
-const POMIN = new Set(["dist", "narzedzia", "artykuly", "node_modules", ".git", ".github", "wrangler.jsonc", "README.md", "index.html", ".gitignore", ".assetsignore"]);
+const POMIN = new Set(["dist", "narzedzia", "artykuly", "node_modules", ".git", ".github", "wrangler.jsonc", "README.md", "index.html", ".gitignore", ".assetsignore", "package.json", "package-lock.json"]);
 for (const f of fs.readdirSync(ROOT)) if (!POMIN.has(f) && !f.startsWith(".")) fs.cpSync(path.join(ROOT, f), path.join(DIST, f), { recursive: true });
+await zdjeciaZewnetrzne(oferty, ROOT, DIST);
 
 const zapisz = (p, html) => { const f = path.join(DIST, p); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 zapisz("index.html", glowna());

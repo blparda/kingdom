@@ -1,0 +1,7 @@
+{
+  "name": "kingdom-nieruchomosci",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node narzedzia/generuj.mjs" },
+  "dependencies": { "jimp": "^1.6.0" }
+}
