@@ -1,6 +1,25 @@
 {
   "oferty": [
     {
+      "id": "gniezno-dom-x5zeqjj",
+      "typ": "dom",
+      "tytul": "TEST automatu – dom 100 m2 Gniezno",
+      "lokalizacja": "Gniezno",
+      "cena": 450000,
+      "powierzchnia": 100,
+      "pokoje": 4,
+      "dzialka": 600,
+      "status": "Nowość",
+      "opis": "Ogloszenie testowe sprawdzajace automatyczna publikacje. Dom wolnostojacy, ogrzewanie gazowe, spokojna okolica. Zostanie usuniete.",
+      "zdjecia": [
+        "https://storage.tally.so/private/test.jpg?id=WWo1vQ&accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IldXbzF2USIsImZvcm1JZCI6IlZwMGdESiIsImlhdCI6MTc5NzAxMDE2M30.FYTKy5DieLLTvt7NTEM8DjirvRoNubxQ2bMfu_AdESw&signature=aa90cc9db381cc2d9bee2d3e204ce66f04d28a423de62d715efa8988689430a9"
+      ],
+      "prywatne": true,
+      "data": "2026-12-11",
+      "zrodlo": "tally:X5ZEQjj",
+      "automat": true
+    },
+    {
       "id": "pila-staromiejska-38",
       "typ": "mieszkanie",
       "tytul": "Mieszkanie 2 pokoje 37,5 m² po remoncie, z balkonem – Piła, ul. Staromiejska",
