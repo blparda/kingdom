@@ -559,7 +559,6 @@ function glowna() {
             <li><b>Publikujemy tego samego lub następnego dnia</b> – z logo Kingdom na zdjęciach, które odstrasza biura.</li>
             <li><b>Kupujący dzwoni do Ciebie</b> – sam ustalasz cenę i warunki.</li>
           </ol>
-          <a class="przycisk" href="/dodaj-ogloszenie/">Zacznij za darmo</a>
         </aside>
       </div>
     </section>
