@@ -4,3 +4,6 @@
   Cache-Control: no-cache
 /logo/*
   X-Robots-Tag: noindex, nofollow
+/assets/fb/*
+  Access-Control-Allow-Origin: *
+  X-Robots-Tag: noindex
