@@ -170,6 +170,7 @@ ${tresc}
     <p class="wrap copy">© ${new Date().getFullYear()} Kingdom Nieruchomości – nie jesteśmy biurem, pomagamy sprzedawać bez pośredników. Cała Wielkopolska i okolice</p>
   </footer>
   ${skrypty}
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f79f825286ff49ff984723c17029fcc9"}'></script>
 </body>
 </html>
 `;
@@ -534,6 +535,7 @@ function polityka() {
       <p>Masz prawo dostępu do danych, ich poprawienia, usunięcia, ograniczenia przetwarzania, przeniesienia oraz wycofania zgody w dowolnym momencie (bez wpływu na wcześniejsze przetwarzanie). Wystarczy napisać na ${firma.email ? `<a href="mailto:${esc(firma.email)}">${esc(firma.email)}</a>` : "nasz adres e-mail"}. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.</p>
       <h2>Pliki cookies</h2>
       <p>Strona nie używa własnych plików cookies do śledzenia ani reklam. Formularz Tally może używać plików niezbędnych do jego działania.</p>
+      <p>Do anonimowych statystyk odwiedzin używamy Cloudflare Web Analytics, które nie zapisuje plików cookies i nie śledzi odwiedzających między stronami.</p>
     </section>`,
   });
 }
